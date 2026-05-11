@@ -1,0 +1,2880 @@
+GameId,Date,Venue,HomeTeam,AwayTeam
+2012R0101,3/24/2012,Stadium Australia,Greater Western Sydney,Sydney
+2012R0102,3/29/2012,MCG,Richmond,Carlton
+2012R0103,3/30/2012,MCG,Hawthorn,Collingwood
+2012R0104,3/31/2012,MCG,Melbourne,Brisbane
+2012R0105,3/31/2012,Carrara,Gold Coast,Adelaide
+2012R0106,3/31/2012,Subiaco,Fremantle,Geelong
+2012R0107,3/31/2012,Docklands,North Melbourne,Essendon
+2012R0108,4/1/2012,Docklands,Western Bulldogs,West Coast
+2012R0109,4/1/2012,Football Park,Port Adelaide,St Kilda
+2012R0201,4/5/2012,Gabba,Brisbane,Carlton
+2012R0202,4/7/2012,Docklands,Essendon,Port Adelaide
+2012R0203,4/7/2012,SCG,Sydney,Fremantle
+2012R0204,4/7/2012,Subiaco,West Coast,Melbourne
+2012R0205,4/7/2012,Football Park,Adelaide,Western Bulldogs
+2012R0206,4/7/2012,MCG,Collingwood,Richmond
+2012R0207,4/8/2012,Bellerive Oval,North Melbourne,Greater Western Sydney
+2012R0208,4/8/2012,Docklands,St Kilda,Gold Coast
+2012R0209,4/9/2012,MCG,Geelong,Hawthorn
+2012R0301,4/13/2012,MCG,Carlton,Collingwood
+2012R0302,4/14/2012,MCG,Richmond,Melbourne
+2012R0303,4/14/2012,Football Park,Port Adelaide,Sydney
+2012R0304,4/14/2012,Subiaco,Fremantle,Brisbane
+2012R0305,4/14/2012,Carrara,Gold Coast,Essendon
+2012R0306,4/14/2012,Docklands,Western Bulldogs,St Kilda
+2012R0307,4/15/2012,Blacktown,Greater Western Sydney,West Coast
+2012R0308,4/15/2012,MCG,Hawthorn,Adelaide
+2012R0309,4/15/2012,Docklands,North Melbourne,Geelong
+2012R0401,4/20/2012,Docklands,St Kilda,Fremantle
+2012R0402,4/21/2012,MCG,Carlton,Essendon
+2012R0403,4/21/2012,Docklands,Collingwood,Port Adelaide
+2012R0404,4/21/2012,Football Park,Adelaide,Greater Western Sydney
+2012R0405,4/21/2012,Subiaco,West Coast,Hawthorn
+2012R0406,4/21/2012,Gabba,Brisbane,Gold Coast
+2012R0407,4/22/2012,Kardinia Park,Geelong,Richmond
+2012R0408,4/22/2012,SCG,Sydney,North Melbourne
+2012R0409,4/22/2012,MCG,Melbourne,Western Bulldogs
+2012R0501,4/25/2012,MCG,Collingwood,Essendon
+2012R0502,4/27/2012,Subiaco,Fremantle,Carlton
+2012R0503,4/28/2012,Manuka Oval,Greater Western Sydney,Western Bulldogs
+2012R0504,4/28/2012,Docklands,North Melbourne,Gold Coast
+2012R0505,4/28/2012,MCG,Melbourne,St Kilda
+2012R0506,4/28/2012,Gabba,Brisbane,Geelong
+2012R0507,4/29/2012,York Park,Hawthorn,Sydney
+2012R0508,4/29/2012,Docklands,Richmond,West Coast
+2012R0509,4/29/2012,Football Park,Adelaide,Port Adelaide
+2012R0601,5/4/2012,Docklands,Western Bulldogs,Collingwood
+2012R0602,5/5/2012,Docklands,Essendon,Brisbane
+2012R0603,5/5/2012,Kardinia Park,Geelong,Melbourne
+2012R0604,5/5/2012,Carrara,Gold Coast,Fremantle
+2012R0605,5/5/2012,SCG,Sydney,Adelaide
+2012R0606,5/5/2012,MCG,St Kilda,Hawthorn
+2012R0607,5/6/2012,Docklands,Carlton,Greater Western Sydney
+2012R0608,5/6/2012,Football Park,Port Adelaide,Richmond
+2012R0609,5/6/2012,Subiaco,West Coast,North Melbourne
+2012R0701,5/11/2012,MCG,Melbourne,Hawthorn
+2012R0702,5/12/2012,Football Park,Adelaide,Geelong
+2012R0703,5/12/2012,Manuka Oval,Greater Western Sydney,Gold Coast
+2012R0704,5/12/2012,MCG,Richmond,Sydney
+2012R0705,5/12/2012,Gabba,Brisbane,Collingwood
+2012R0706,5/12/2012,Docklands,Essendon,West Coast
+2012R0707,5/13/2012,Docklands,North Melbourne,Western Bulldogs
+2012R0708,5/13/2012,Subiaco,Fremantle,Port Adelaide
+2012R0709,5/14/2012,Docklands,St Kilda,Carlton
+2012R0801,5/18/2012,MCG,Collingwood,Geelong
+2012R0802,5/19/2012,Football Park,Port Adelaide,North Melbourne
+2012R0803,5/19/2012,York Park,Hawthorn,Fremantle
+2012R0804,5/19/2012,SCG,Sydney,Melbourne
+2012R0805,5/19/2012,Marrara Oval,Western Bulldogs,Gold Coast
+2012R0806,5/19/2012,MCG,Essendon,Richmond
+2012R0807,5/20/2012,Gabba,Brisbane,Greater Western Sydney
+2012R0808,5/20/2012,Docklands,Carlton,Adelaide
+2012R0809,5/20/2012,Subiaco,West Coast,St Kilda
+2012R0901,5/25/2012,Docklands,Western Bulldogs,Geelong
+2012R0902,5/26/2012,MCG,Richmond,Hawthorn
+2012R0903,5/26/2012,Carrara,Gold Coast,Port Adelaide
+2012R0904,5/26/2012,Docklands,St Kilda,Sydney
+2012R0905,5/26/2012,Football Park,Adelaide,Collingwood
+2012R0906,5/26/2012,Sydney Showground,Greater Western Sydney,Essendon
+2012R0907,5/27/2012,Docklands,North Melbourne,Brisbane
+2012R0908,5/27/2012,MCG,Carlton,Melbourne
+2012R0909,5/27/2012,Subiaco,West Coast,Fremantle
+2012R1001,6/1/2012,Docklands,St Kilda,Richmond
+2012R1002,6/2/2012,Kardinia Park,Geelong,Greater Western Sydney
+2012R1003,6/2/2012,York Park,Hawthorn,North Melbourne
+2012R1004,6/2/2012,Subiaco,Fremantle,Adelaide
+2012R1005,6/2/2012,Football Park,Port Adelaide,Carlton
+2012R1006,6/2/2012,MCG,Essendon,Melbourne
+2012R1007,6/3/2012,Gabba,Brisbane,West Coast
+2012R1008,6/3/2012,SCG,Sydney,Western Bulldogs
+2012R1009,6/3/2012,MCG,Collingwood,Gold Coast
+2012R1101,6/8/2012,Docklands,Carlton,Geelong
+2012R1102,6/9/2012,MCG,Richmond,Fremantle
+2012R1103,6/9/2012,Carrara,Gold Coast,St Kilda
+2012R1104,6/9/2012,Docklands,Essendon,Sydney
+2012R1105,6/10/2012,Football Park,Port Adelaide,Hawthorn
+2012R1106,6/11/2012,MCG,Melbourne,Collingwood
+2012R1201,6/14/2012,Subiaco,West Coast,Carlton
+2012R1202,6/15/2012,Football Park,Adelaide,St Kilda
+2012R1203,6/16/2012,Sydney Showground,Greater Western Sydney,Richmond
+2012R1204,6/16/2012,Carrara,Gold Coast,North Melbourne
+2012R1205,6/17/2012,MCG,Hawthorn,Brisbane
+2012R1206,6/17/2012,Docklands,Western Bulldogs,Port Adelaide
+2012R1301,6/22/2012,SCG,Sydney,Geelong
+2012R1302,6/23/2012,Docklands,Western Bulldogs,Brisbane
+2012R1303,6/23/2012,MCG,Collingwood,West Coast
+2012R1304,6/23/2012,Subiaco,Fremantle,Essendon
+2012R1305,6/24/2012,MCG,Melbourne,Greater Western Sydney
+2012R1306,6/24/2012,Docklands,North Melbourne,Adelaide
+2012R1401,6/29/2012,MCG,Carlton,Hawthorn
+2012R1402,6/30/2012,MCG,Collingwood,Fremantle
+2012R1403,6/30/2012,Football Park,Adelaide,Richmond
+2012R1404,6/30/2012,Subiaco,West Coast,Gold Coast
+2012R1405,6/30/2012,Docklands,Essendon,Western Bulldogs
+2012R1406,6/30/2012,Stadium Australia,Sydney,Greater Western Sydney
+2012R1407,7/1/2012,Kardinia Park,Geelong,Port Adelaide
+2012R1408,7/1/2012,Gabba,Brisbane,Melbourne
+2012R1409,7/1/2012,Docklands,St Kilda,North Melbourne
+2012R1501,7/6/2012,MCG,Collingwood,Carlton
+2012R1502,7/7/2012,Bellerive Oval,North Melbourne,West Coast
+2012R1503,7/7/2012,MCG,Melbourne,Richmond
+2012R1504,7/7/2012,SCG,Sydney,Brisbane
+2012R1505,7/7/2012,Football Park,Port Adelaide,Adelaide
+2012R1506,7/7/2012,Docklands,St Kilda,Essendon
+2012R1507,7/8/2012,MCG,Hawthorn,Greater Western Sydney
+2012R1508,7/8/2012,Carrara,Gold Coast,Geelong
+2012R1509,7/8/2012,Subiaco,Fremantle,Western Bulldogs
+2012R1601,7/13/2012,Docklands,North Melbourne,Carlton
+2012R1602,7/14/2012,Docklands,Melbourne,Fremantle
+2012R1603,7/14/2012,Football Park,Port Adelaide,Essendon
+2012R1604,7/14/2012,Cazaly's Stadium,Richmond,Gold Coast
+2012R1605,7/14/2012,MCG,Geelong,Collingwood
+2012R1606,7/14/2012,Gabba,Brisbane,St Kilda
+2012R1607,7/15/2012,Sydney Showground,Greater Western Sydney,Adelaide
+2012R1608,7/15/2012,Docklands,Western Bulldogs,Hawthorn
+2012R1609,7/15/2012,Subiaco,West Coast,Sydney
+2012R1701,7/20/2012,Docklands,Geelong,Essendon
+2012R1702,7/21/2012,MCG,Collingwood,Hawthorn
+2012R1703,7/21/2012,Football Park,Adelaide,West Coast
+2012R1704,7/21/2012,Carrara,Gold Coast,Brisbane
+2012R1705,7/21/2012,Marrara Oval,Melbourne,Port Adelaide
+2012R1706,7/21/2012,Docklands,Western Bulldogs,Carlton
+2012R1707,7/22/2012,SCG,Sydney,St Kilda
+2012R1708,7/22/2012,MCG,Richmond,North Melbourne
+2012R1709,7/22/2012,Subiaco,Fremantle,Greater Western Sydney
+2012R1801,7/27/2012,Docklands,Essendon,Hawthorn
+2012R1802,7/28/2012,Kardinia Park,Geelong,Adelaide
+2012R1803,7/28/2012,Docklands,North Melbourne,Melbourne
+2012R1804,7/28/2012,Sydney Showground,Greater Western Sydney,Collingwood
+2012R1805,7/28/2012,MCG,Carlton,Richmond
+2012R1806,7/28/2012,Carrara,Gold Coast,Sydney
+2012R1807,7/29/2012,Football Park,Port Adelaide,Fremantle
+2012R1808,7/29/2012,Docklands,St Kilda,Western Bulldogs
+2012R1809,7/29/2012,Subiaco,West Coast,Brisbane
+2012R1901,8/3/2012,MCG,Hawthorn,Geelong
+2012R1902,8/4/2012,Docklands,Western Bulldogs,North Melbourne
+2012R1903,8/4/2012,Sydney Showground,Greater Western Sydney,Port Adelaide
+2012R1904,8/4/2012,Subiaco,Fremantle,West Coast
+2012R1905,8/4/2012,MCG,Collingwood,St Kilda
+2012R1906,8/4/2012,Gabba,Brisbane,Richmond
+2012R1907,8/5/2012,MCG,Melbourne,Gold Coast
+2012R1908,8/5/2012,Docklands,Carlton,Sydney
+2012R1909,8/5/2012,Football Park,Adelaide,Essendon
+2012R2001,8/10/2012,Subiaco,West Coast,Geelong
+2012R2002,8/11/2012,MCG,St Kilda,Melbourne
+2012R2003,8/11/2012,Football Park,Adelaide,Fremantle
+2012R2004,8/11/2012,Carrara,Gold Coast,Greater Western Sydney
+2012R2005,8/11/2012,Docklands,Carlton,Brisbane
+2012R2006,8/11/2012,Stadium Australia,Sydney,Collingwood
+2012R2007,8/12/2012,York Park,Hawthorn,Port Adelaide
+2012R2008,8/12/2012,MCG,Richmond,Western Bulldogs
+2012R2009,8/12/2012,Docklands,Essendon,North Melbourne
+2012R2101,8/17/2012,Docklands,Geelong,St Kilda
+2012R2102,8/18/2012,MCG,Essendon,Carlton
+2012R2103,8/18/2012,Manuka Oval,Greater Western Sydney,Melbourne
+2012R2104,8/18/2012,Subiaco,Fremantle,Richmond
+2012R2105,8/18/2012,Gabba,Brisbane,Adelaide
+2012R2106,8/18/2012,Docklands,Collingwood,North Melbourne
+2012R2107,8/19/2012,Football Park,Port Adelaide,West Coast
+2012R2108,8/19/2012,Docklands,Western Bulldogs,Sydney
+2012R2109,8/19/2012,MCG,Hawthorn,Gold Coast
+2012R2201,8/24/2012,MCG,Richmond,Essendon
+2012R2202,8/25/2012,Docklands,St Kilda,Greater Western Sydney
+2012R2203,8/25/2012,Football Park,Port Adelaide,Brisbane
+2012R2204,8/25/2012,SCG,Sydney,Hawthorn
+2012R2205,8/25/2012,Subiaco,West Coast,Collingwood
+2012R2206,8/25/2012,Carrara,Gold Coast,Carlton
+2012R2207,8/26/2012,Kardinia Park,Geelong,Western Bulldogs
+2012R2208,8/26/2012,Docklands,North Melbourne,Fremantle
+2012R2209,8/26/2012,MCG,Melbourne,Adelaide
+2012R2301,8/31/2012,MCG,Hawthorn,West Coast
+2012R2302,9/1/2012,Kardinia Park,Geelong,Sydney
+2012R2303,9/1/2012,Football Park,Adelaide,Gold Coast
+2012R2304,9/1/2012,Sydney Showground,Greater Western Sydney,North Melbourne
+2012R2305,9/1/2012,Subiaco,Fremantle,Melbourne
+2012R2306,9/1/2012,MCG,Essendon,Collingwood
+2012R2307,9/2/2012,Docklands,Carlton,St Kilda
+2012R2308,9/2/2012,MCG,Richmond,Port Adelaide
+2012R2309,9/2/2012,Gabba,Brisbane,Western Bulldogs
+2012QF01,9/7/2012,MCG,Hawthorn,Collingwood
+2012EF01,9/8/2012,MCG,Geelong,Fremantle
+2012QF02,9/8/2012,Football Park,Adelaide,Sydney
+2012EF02,9/9/2012,Subiaco,West Coast,North Melbourne
+2012SF01,9/14/2012,Football Park,Adelaide,Fremantle
+2012SF02,9/15/2012,MCG,Collingwood,West Coast
+2012PF01,9/21/2012,Stadium Australia,Sydney,Collingwood
+2012PF02,9/22/2012,MCG,Hawthorn,Adelaide
+2012GF01,9/29/2012,MCG,Hawthorn,Sydney
+2013R0101,3/22/2013,Football Park,Adelaide,Essendon
+2013R0102,3/23/2013,Subiaco,Fremantle,West Coast
+2013R0103,3/28/2013,MCG,Carlton,Richmond
+2013R0104,3/30/2013,Docklands,Western Bulldogs,Brisbane
+2013R0105,3/30/2013,Stadium Australia,Greater Western Sydney,Sydney
+2013R0106,3/30/2013,Carrara,Gold Coast,St Kilda
+2013R0107,3/31/2013,MCG,Melbourne,Port Adelaide
+2013R0108,3/31/2013,Docklands,North Melbourne,Collingwood
+2013R0109,4/1/2013,MCG,Hawthorn,Geelong
+2013R0201,4/5/2013,MCG,St Kilda,Richmond
+2013R0202,4/6/2013,SCG,Sydney,Gold Coast
+2013R0203,4/6/2013,Docklands,Western Bulldogs,Fremantle
+2013R0204,4/6/2013,Gabba,Brisbane,Adelaide
+2013R0205,4/6/2013,Football Park,Port Adelaide,Greater Western Sydney
+2013R0206,4/6/2013,MCG,Essendon,Melbourne
+2013R0207,4/7/2013,Docklands,Geelong,North Melbourne
+2013R0208,4/7/2013,MCG,Collingwood,Carlton
+2013R0209,4/7/2013,Subiaco,West Coast,Hawthorn
+2013R0301,4/12/2013,Subiaco,Fremantle,Essendon
+2013R0302,4/13/2013,Bellerive Oval,North Melbourne,Sydney
+2013R0303,4/13/2013,MCG,Melbourne,West Coast
+2013R0304,4/13/2013,Manuka Oval,Greater Western Sydney,St Kilda
+2013R0305,4/13/2013,Docklands,Geelong,Carlton
+2013R0306,4/13/2013,Carrara,Gold Coast,Brisbane
+2013R0307,4/14/2013,Docklands,Richmond,Western Bulldogs
+2013R0308,4/14/2013,MCG,Collingwood,Hawthorn
+2013R0309,4/14/2013,Football Park,Port Adelaide,Adelaide
+2013R0401,4/19/2013,SCG,Sydney,Geelong
+2013R0402,4/20/2013,York Park,Hawthorn,Fremantle
+2013R0403,4/20/2013,MCG,Richmond,Collingwood
+2013R0404,4/20/2013,Docklands,St Kilda,Essendon
+2013R0405,4/20/2013,Subiaco,West Coast,Carlton
+2013R0406,4/20/2013,Carrara,Gold Coast,Port Adelaide
+2013R0407,4/21/2013,MCG,Melbourne,Greater Western Sydney
+2013R0408,4/21/2013,Football Park,Adelaide,Western Bulldogs
+2013R0409,4/21/2013,Docklands,North Melbourne,Brisbane
+2013R0501,4/25/2013,MCG,Essendon,Collingwood
+2013R0502,4/25/2013,Wellington,St Kilda,Sydney
+2013R0503,4/26/2013,Subiaco,Fremantle,Richmond
+2013R0504,4/27/2013,Manuka Oval,Greater Western Sydney,Gold Coast
+2013R0505,4/27/2013,MCG,Carlton,Adelaide
+2013R0506,4/27/2013,Docklands,Western Bulldogs,Geelong
+2013R0507,4/27/2013,Football Park,Port Adelaide,West Coast
+2013R0508,4/28/2013,Gabba,Brisbane,Melbourne
+2013R0509,4/28/2013,MCG,Hawthorn,North Melbourne
+2013R0601,5/3/2013,Docklands,Collingwood,St Kilda
+2013R0602,5/4/2013,Docklands,Essendon,Greater Western Sydney
+2013R0603,5/4/2013,Bellerive Oval,North Melbourne,Port Adelaide
+2013R0604,5/4/2013,Football Park,Adelaide,Hawthorn
+2013R0605,5/4/2013,Carrara,Gold Coast,Fremantle
+2013R0606,5/4/2013,MCG,Richmond,Geelong
+2013R0607,5/5/2013,SCG,Sydney,Brisbane
+2013R0608,5/5/2013,MCG,Carlton,Melbourne
+2013R0609,5/5/2013,Subiaco,West Coast,Western Bulldogs
+2013R0701,5/10/2013,Docklands,Geelong,Essendon
+2013R0702,5/11/2013,Football Park,Port Adelaide,Richmond
+2013R0703,5/11/2013,Gabba,Brisbane,West Coast
+2013R0704,5/11/2013,Docklands,Western Bulldogs,North Melbourne
+2013R0705,5/11/2013,Subiaco,Fremantle,Collingwood
+2013R0706,5/11/2013,MCG,Hawthorn,Sydney
+2013R0707,5/12/2013,Sydney Showground,Greater Western Sydney,Adelaide
+2013R0708,5/12/2013,MCG,Melbourne,Gold Coast
+2013R0709,5/13/2013,Docklands,St Kilda,Carlton
+2013R0801,5/17/2013,Subiaco,West Coast,North Melbourne
+2013R0802,5/18/2013,Docklands,Essendon,Brisbane
+2013R0803,5/18/2013,York Park,Hawthorn,Greater Western Sydney
+2013R0804,5/18/2013,Carrara,Gold Coast,Western Bulldogs
+2013R0805,5/18/2013,MCG,Collingwood,Geelong
+2013R0806,5/18/2013,SCG,Sydney,Fremantle
+2013R0807,5/19/2013,Docklands,Carlton,Port Adelaide
+2013R0808,5/19/2013,MCG,Richmond,Melbourne
+2013R0809,5/19/2013,Football Park,Adelaide,St Kilda
+2013R0901,5/24/2013,MCG,Collingwood,Sydney
+2013R0902,5/25/2013,Football Park,Port Adelaide,Geelong
+2013R0903,5/25/2013,Sydney Showground,Greater Western Sydney,West Coast
+2013R0904,5/25/2013,Docklands,St Kilda,Western Bulldogs
+2013R0905,5/25/2013,Gabba,Brisbane,Carlton
+2013R0906,5/25/2013,MCG,Richmond,Essendon
+2013R0907,5/26/2013,MCG,Hawthorn,Gold Coast
+2013R0908,5/26/2013,Docklands,North Melbourne,Adelaide
+2013R0909,5/26/2013,Subiaco,Fremantle,Melbourne
+2013R1001,5/31/2013,Gabba,Brisbane,Collingwood
+2013R1002,6/1/2013,Docklands,Carlton,Greater Western Sydney
+2013R1003,6/1/2013,Football Park,Adelaide,Fremantle
+2013R1004,6/1/2013,SCG,Sydney,Essendon
+2013R1005,6/1/2013,Marrara Oval,Western Bulldogs,Port Adelaide
+2013R1006,6/1/2013,Kardinia Park,Geelong,Gold Coast
+2013R1007,6/2/2013,MCG,Melbourne,Hawthorn
+2013R1008,6/2/2013,Docklands,North Melbourne,St Kilda
+2013R1009,6/3/2013,Subiaco,West Coast,Richmond
+2013R1101,6/7/2013,MCG,Essendon,Carlton
+2013R1102,6/8/2013,Sydney Showground,Greater Western Sydney,Geelong
+2013R1103,6/8/2013,Football Park,Adelaide,Sydney
+2013R1104,6/8/2013,Carrara,Gold Coast,North Melbourne
+2013R1105,6/9/2013,Docklands,St Kilda,West Coast
+2013R1106,6/10/2013,MCG,Melbourne,Collingwood
+2013R1201,6/14/2013,Docklands,Carlton,Hawthorn
+2013R1202,6/15/2013,MCG,Richmond,Adelaide
+2013R1203,6/15/2013,Subiaco,Fremantle,Brisbane
+2013R1204,6/15/2013,Docklands,Essendon,Gold Coast
+2013R1205,6/16/2013,Sydney Showground,Greater Western Sydney,Port Adelaide
+2013R1206,6/16/2013,Docklands,Collingwood,Western Bulldogs
+2013R1301,6/21/2013,Docklands,Hawthorn,West Coast
+2013R1302,6/22/2013,Football Park,Port Adelaide,Sydney
+2013R1303,6/22/2013,MCG,St Kilda,Melbourne
+2013R1304,6/22/2013,Docklands,Western Bulldogs,Richmond
+2013R1305,6/23/2013,Subiaco,Fremantle,North Melbourne
+2013R1306,6/23/2013,Gabba,Brisbane,Geelong
+2013R1401,6/27/2013,Subiaco,West Coast,Essendon
+2013R1402,6/28/2013,SCG,Sydney,Carlton
+2013R1403,6/29/2013,Carrara,Gold Coast,Adelaide
+2013R1404,6/29/2013,Football Park,Port Adelaide,Collingwood
+2013R1405,6/29/2013,MCG,Melbourne,Western Bulldogs
+2013R1406,6/29/2013,Kardinia Park,Geelong,Fremantle
+2013R1407,6/30/2013,York Park,Hawthorn,Brisbane
+2013R1408,6/30/2013,Docklands,North Melbourne,Greater Western Sydney
+2013R1409,6/30/2013,MCG,Richmond,St Kilda
+2013R1501,7/5/2013,MCG,Carlton,Collingwood
+2013R1502,7/6/2013,Manuka Oval,Greater Western Sydney,Western Bulldogs
+2013R1503,7/6/2013,Docklands,North Melbourne,Richmond
+2013R1504,7/6/2013,Gabba,Brisbane,Gold Coast
+2013R1505,7/6/2013,Football Park,Adelaide,West Coast
+2013R1506,7/6/2013,MCG,Geelong,Hawthorn
+2013R1507,7/7/2013,MCG,Melbourne,Sydney
+2013R1508,7/7/2013,Subiaco,Fremantle,St Kilda
+2013R1509,7/7/2013,Docklands,Essendon,Port Adelaide
+2013R1601,7/12/2013,MCG,Collingwood,Adelaide
+2013R1602,7/13/2013,Football Park,Port Adelaide,Hawthorn
+2013R1603,7/13/2013,Kardinia Park,Geelong,Melbourne
+2013R1604,7/13/2013,Cazaly's Stadium,Richmond,Gold Coast
+2013R1605,7/13/2013,Docklands,Carlton,St Kilda
+2013R1606,7/13/2013,Gabba,Brisbane,North Melbourne
+2013R1607,7/14/2013,SCG,Sydney,Greater Western Sydney
+2013R1608,7/14/2013,Docklands,Western Bulldogs,Essendon
+2013R1609,7/14/2013,Subiaco,West Coast,Fremantle
+2013R1701,7/19/2013,Docklands,North Melbourne,Carlton
+2013R1702,7/20/2013,York Park,Hawthorn,Western Bulldogs
+2013R1703,7/20/2013,Sydney Showground,Greater Western Sydney,Essendon
+2013R1704,7/20/2013,Carrara,Gold Coast,Collingwood
+2013R1705,7/20/2013,Marrara Oval,Melbourne,Brisbane
+2013R1706,7/20/2013,Docklands,St Kilda,Port Adelaide
+2013R1707,7/21/2013,MCG,Richmond,Fremantle
+2013R1708,7/21/2013,Football Park,Adelaide,Geelong
+2013R1709,7/21/2013,Subiaco,West Coast,Sydney
+2013R1801,7/26/2013,Docklands,Essendon,Hawthorn
+2013R1802,7/27/2013,Carrara,Gold Coast,Carlton
+2013R1803,7/27/2013,Docklands,Melbourne,North Melbourne
+2013R1804,7/27/2013,MCG,Collingwood,Greater Western Sydney
+2013R1805,7/27/2013,Subiaco,Fremantle,Adelaide
+2013R1806,7/27/2013,Kardinia Park,Geelong,St Kilda
+2013R1807,7/28/2013,Football Park,Port Adelaide,Brisbane
+2013R1808,7/28/2013,Docklands,Western Bulldogs,West Coast
+2013R1809,7/28/2013,SCG,Sydney,Richmond
+2013R1901,8/2/2013,Docklands,North Melbourne,Geelong
+2013R1902,8/3/2013,Sydney Showground,Greater Western Sydney,Melbourne
+2013R1903,8/3/2013,MCG,Hawthorn,Richmond
+2013R1904,8/3/2013,Subiaco,West Coast,Gold Coast
+2013R1905,8/3/2013,Docklands,Carlton,Fremantle
+2013R1906,8/3/2013,Gabba,Brisbane,St Kilda
+2013R1907,8/4/2013,Docklands,Western Bulldogs,Sydney
+2013R1908,8/4/2013,Football Park,Adelaide,Port Adelaide
+2013R1909,8/4/2013,MCG,Collingwood,Essendon
+2013R2001,8/9/2013,Docklands,St Kilda,Hawthorn
+2013R2002,8/10/2013,MCG,Richmond,Brisbane
+2013R2003,8/10/2013,Kardinia Park,Geelong,Port Adelaide
+2013R2004,8/10/2013,Docklands,Carlton,Western Bulldogs
+2013R2005,8/10/2013,Stadium Australia,Sydney,Collingwood
+2013R2006,8/10/2013,Carrara,Gold Coast,Melbourne
+2013R2007,8/11/2013,Docklands,Essendon,West Coast
+2013R2008,8/11/2013,Football Park,Adelaide,North Melbourne
+2013R2009,8/11/2013,Subiaco,Fremantle,Greater Western Sydney
+2013R2101,8/16/2013,MCG,Hawthorn,Collingwood
+2013R2102,8/17/2013,MCG,Richmond,Carlton
+2013R2103,8/17/2013,Football Park,Port Adelaide,Gold Coast
+2013R2104,8/17/2013,Docklands,Essendon,North Melbourne
+2013R2105,8/17/2013,Subiaco,West Coast,Geelong
+2013R2106,8/17/2013,Gabba,Brisbane,Greater Western Sydney
+2013R2107,8/18/2013,MCG,Melbourne,Fremantle
+2013R2108,8/18/2013,SCG,Sydney,St Kilda
+2013R2109,8/18/2013,Docklands,Western Bulldogs,Adelaide
+2013R2201,8/23/2013,MCG,Collingwood,West Coast
+2013R2202,8/24/2013,Football Park,Adelaide,Melbourne
+2013R2203,8/24/2013,Docklands,North Melbourne,Hawthorn
+2013R2204,8/24/2013,Kardinia Park,Geelong,Sydney
+2013R2205,8/24/2013,Subiaco,Fremantle,Port Adelaide
+2013R2206,8/24/2013,MCG,Carlton,Essendon
+2013R2207,8/25/2013,Docklands,St Kilda,Gold Coast
+2013R2208,8/25/2013,Sydney Showground,Greater Western Sydney,Richmond
+2013R2209,8/25/2013,Gabba,Brisbane,Western Bulldogs
+2013R2301,8/30/2013,Stadium Australia,Sydney,Hawthorn
+2013R2302,8/31/2013,Docklands,St Kilda,Fremantle
+2013R2303,8/31/2013,Kardinia Park,Geelong,Brisbane
+2013R2304,8/31/2013,Football Park,Port Adelaide,Carlton
+2013R2305,8/31/2013,MCG,Essendon,Richmond
+2013R2306,8/31/2013,Subiaco,West Coast,Adelaide
+2013R2307,9/1/2013,Carrara,Gold Coast,Greater Western Sydney
+2013R2308,9/1/2013,MCG,Collingwood,North Melbourne
+2013R2309,9/1/2013,Docklands,Western Bulldogs,Melbourne
+2013QF01,9/6/2013,MCG,Hawthorn,Sydney
+2013EF01,9/7/2013,MCG,Collingwood,Port Adelaide
+2013QF02,9/7/2013,Kardinia Park,Geelong,Fremantle
+2013EF02,9/8/2013,MCG,Richmond,Carlton
+2013SF01,9/13/2013,MCG,Geelong,Port Adelaide
+2013SF02,9/14/2013,Stadium Australia,Sydney,Carlton
+2013PF01,9/20/2013,MCG,Hawthorn,Geelong
+2013PF02,9/21/2013,Subiaco,Fremantle,Sydney
+2013GF01,9/28/2013,MCG,Hawthorn,Fremantle
+2014R0101,3/14/2014,Docklands,Collingwood,Fremantle
+2014R0102,3/15/2014,Sydney Showground,Greater Western Sydney,Sydney
+2014R0103,3/15/2014,Carrara,Gold Coast,Richmond
+2014R0104,3/16/2014,Docklands,Carlton,Port Adelaide
+2014R0105,3/20/2014,Kardinia Park,Geelong,Adelaide
+2014R0106,3/21/2014,Docklands,North Melbourne,Essendon
+2014R0107,3/22/2014,York Park,Hawthorn,Brisbane
+2014R0108,3/22/2014,Docklands,St Kilda,Melbourne
+2014R0109,3/23/2014,Subiaco,West Coast,Western Bulldogs
+2014R0201,3/27/2014,MCG,Richmond,Carlton
+2014R0202,3/28/2014,Docklands,Essendon,Hawthorn
+2014R0203,3/29/2014,Docklands,St Kilda,Greater Western Sydney
+2014R0204,3/29/2014,Adelaide Oval,Port Adelaide,Adelaide
+2014R0205,3/29/2014,Subiaco,Fremantle,Gold Coast
+2014R0206,3/29/2014,Stadium Australia,Sydney,Collingwood
+2014R0207,3/30/2014,Gabba,Brisbane,Geelong
+2014R0208,3/30/2014,MCG,Melbourne,West Coast
+2014R0209,3/30/2014,Docklands,Western Bulldogs,North Melbourne
+2014R0301,4/4/2014,MCG,Hawthorn,Fremantle
+2014R0302,4/5/2014,Docklands,Western Bulldogs,Richmond
+2014R0303,4/5/2014,Adelaide Oval,Adelaide,Sydney
+2014R0304,4/5/2014,Carrara,Gold Coast,Brisbane
+2014R0305,4/5/2014,Subiaco,West Coast,St Kilda
+2014R0306,4/5/2014,MCG,Collingwood,Geelong
+2014R0307,4/6/2014,Sydney Showground,Greater Western Sydney,Melbourne
+2014R0308,4/6/2014,Docklands,North Melbourne,Port Adelaide
+2014R0309,4/6/2014,MCG,Essendon,Carlton
+2014R0401,4/11/2014,MCG,Richmond,Collingwood
+2014R0402,4/12/2014,MCG,Carlton,Melbourne
+2014R0403,4/12/2014,Adelaide Oval,Port Adelaide,Brisbane
+2014R0404,4/12/2014,Manuka Oval,Greater Western Sydney,Western Bulldogs
+2014R0405,4/12/2014,Kardinia Park,Geelong,West Coast
+2014R0406,4/12/2014,Carrara,Gold Coast,Hawthorn
+2014R0407,4/13/2014,SCG,Sydney,North Melbourne
+2014R0408,4/13/2014,Docklands,St Kilda,Adelaide
+2014R0409,4/13/2014,Subiaco,Fremantle,Essendon
+2014R0501,4/17/2014,Gabba,Brisbane,Richmond
+2014R0502,4/19/2014,MCG,Collingwood,North Melbourne
+2014R0503,4/19/2014,SCG,Sydney,Fremantle
+2014R0504,4/19/2014,Subiaco,West Coast,Port Adelaide
+2014R0505,4/19/2014,Docklands,Essendon,St Kilda
+2014R0506,4/20/2014,Adelaide Oval,Adelaide,Greater Western Sydney
+2014R0507,4/20/2014,MCG,Melbourne,Gold Coast
+2014R0508,4/20/2014,Docklands,Western Bulldogs,Carlton
+2014R0509,4/21/2014,MCG,Geelong,Hawthorn
+2014R0601,4/25/2014,MCG,Collingwood,Essendon
+2014R0602,4/25/2014,Wellington,St Kilda,Brisbane
+2014R0603,4/25/2014,Subiaco,Fremantle,North Melbourne
+2014R0604,4/26/2014,Carrara,Gold Coast,Greater Western Sydney
+2014R0605,4/26/2014,Docklands,Carlton,West Coast
+2014R0606,4/26/2014,MCG,Melbourne,Sydney
+2014R0607,4/27/2014,Docklands,Western Bulldogs,Adelaide
+2014R0608,4/27/2014,MCG,Richmond,Hawthorn
+2014R0609,4/27/2014,Adelaide Oval,Port Adelaide,Geelong
+2014R0701,5/2/2014,MCG,Carlton,Collingwood
+2014R0702,5/3/2014,MCG,Hawthorn,St Kilda
+2014R0703,5/3/2014,Manuka Oval,Greater Western Sydney,Port Adelaide
+2014R0704,5/3/2014,Adelaide Oval,Adelaide,Melbourne
+2014R0705,5/3/2014,Docklands,Essendon,Western Bulldogs
+2014R0706,5/3/2014,Gabba,Brisbane,Sydney
+2014R0707,5/4/2014,Docklands,North Melbourne,Gold Coast
+2014R0708,5/4/2014,MCG,Geelong,Richmond
+2014R0709,5/4/2014,Subiaco,West Coast,Fremantle
+2014R0801,5/9/2014,Stadium Australia,Sydney,Hawthorn
+2014R0802,5/10/2014,Adelaide Oval,Port Adelaide,Fremantle
+2014R0803,5/10/2014,Gabba,Brisbane,Essendon
+2014R0804,5/10/2014,MCG,Melbourne,Western Bulldogs
+2014R0805,5/11/2014,Subiaco,West Coast,Greater Western Sydney
+2014R0806,5/12/2014,Docklands,St Kilda,Carlton
+2014R0901,5/15/2014,Adelaide Oval,Adelaide,Collingwood
+2014R0902,5/16/2014,Docklands,Essendon,Sydney
+2014R0903,5/17/2014,MCG,Richmond,Melbourne
+2014R0904,5/17/2014,Docklands,North Melbourne,Brisbane
+2014R0905,5/17/2014,Subiaco,Fremantle,Geelong
+2014R0906,5/18/2014,Docklands,St Kilda,Gold Coast
+2014R1001,5/23/2014,Kardinia Park,Geelong,North Melbourne
+2014R1002,5/24/2014,Sydney Showground,Greater Western Sydney,Richmond
+2014R1003,5/24/2014,MCG,Collingwood,West Coast
+2014R1004,5/24/2014,Adelaide Oval,Port Adelaide,Hawthorn
+2014R1005,5/25/2014,Carrara,Gold Coast,Western Bulldogs
+2014R1006,5/25/2014,MCG,Carlton,Adelaide
+2014R1101,5/29/2014,SCG,Sydney,Geelong
+2014R1102,5/30/2014,Docklands,St Kilda,Collingwood
+2014R1103,5/31/2014,Traeger Park,Melbourne,Port Adelaide
+2014R1104,5/31/2014,Gabba,Brisbane,Carlton
+2014R1105,5/31/2014,MCG,Essendon,Richmond
+2014R1106,6/1/2014,Adelaide Oval,Adelaide,Gold Coast
+2014R1107,6/1/2014,Docklands,Western Bulldogs,Fremantle
+2014R1108,6/1/2014,MCG,Hawthorn,Greater Western Sydney
+2014R1109,6/1/2014,Subiaco,West Coast,North Melbourne
+2014R1201,6/6/2014,Docklands,Geelong,Carlton
+2014R1202,6/7/2014,York Park,Hawthorn,West Coast
+2014R1203,6/7/2014,Adelaide Oval,Port Adelaide,St Kilda
+2014R1204,6/7/2014,Sydney Showground,Greater Western Sydney,Essendon
+2014R1205,6/7/2014,Docklands,Western Bulldogs,Brisbane
+2014R1206,6/8/2014,Carrara,Gold Coast,Sydney
+2014R1207,6/8/2014,Subiaco,Fremantle,Adelaide
+2014R1208,6/8/2014,Docklands,North Melbourne,Richmond
+2014R1209,6/9/2014,MCG,Melbourne,Collingwood
+2014R1301,6/13/2014,MCG,Carlton,Hawthorn
+2014R1302,6/14/2014,MCG,Richmond,Fremantle
+2014R1303,6/14/2014,SCG,Sydney,Port Adelaide
+2014R1304,6/14/2014,Subiaco,West Coast,Gold Coast
+2014R1305,6/14/2014,Adelaide Oval,Adelaide,North Melbourne
+2014R1306,6/14/2014,Gabba,Brisbane,Greater Western Sydney
+2014R1307,6/15/2014,Kardinia Park,Geelong,St Kilda
+2014R1308,6/15/2014,Docklands,Collingwood,Western Bulldogs
+2014R1309,6/15/2014,MCG,Essendon,Melbourne
+2014R1401,6/20/2014,MCG,Richmond,Sydney
+2014R1402,6/21/2014,Adelaide Oval,Port Adelaide,Western Bulldogs
+2014R1403,6/21/2014,MCG,Hawthorn,Collingwood
+2014R1404,6/21/2014,Carrara,Gold Coast,Geelong
+2014R1405,6/21/2014,Subiaco,Fremantle,Brisbane
+2014R1406,6/21/2014,Docklands,Essendon,Adelaide
+2014R1407,6/22/2014,Sydney Showground,Greater Western Sydney,Carlton
+2014R1408,6/22/2014,Docklands,St Kilda,West Coast
+2014R1409,6/22/2014,MCG,Melbourne,North Melbourne
+2014R1501,6/27/2014,Docklands,Geelong,Essendon
+2014R1502,6/28/2014,York Park,Hawthorn,Gold Coast
+2014R1503,6/28/2014,Docklands,St Kilda,Richmond
+2014R1504,6/28/2014,Subiaco,Fremantle,West Coast
+2014R1505,6/28/2014,Gabba,Brisbane,North Melbourne
+2014R1506,6/28/2014,SCG,Sydney,Greater Western Sydney
+2014R1507,6/29/2014,Docklands,Western Bulldogs,Melbourne
+2014R1508,6/29/2014,Adelaide Oval,Adelaide,Port Adelaide
+2014R1509,6/29/2014,MCG,Collingwood,Carlton
+2014R1601,7/4/2014,Docklands,North Melbourne,Hawthorn
+2014R1602,7/5/2014,MCG,Richmond,Brisbane
+2014R1603,7/5/2014,Sydney Showground,Greater Western Sydney,Adelaide
+2014R1604,7/5/2014,Carrara,Gold Coast,Collingwood
+2014R1605,7/5/2014,Adelaide Oval,Port Adelaide,Essendon
+2014R1606,7/5/2014,Marrara Oval,Melbourne,Fremantle
+2014R1607,7/6/2014,Docklands,Carlton,St Kilda
+2014R1608,7/6/2014,Subiaco,West Coast,Sydney
+2014R1609,7/6/2014,Kardinia Park,Geelong,Western Bulldogs
+2014R1701,7/11/2014,Adelaide Oval,Adelaide,Hawthorn
+2014R1702,7/12/2014,MCG,Melbourne,Geelong
+2014R1703,7/12/2014,Bellerive Oval,North Melbourne,St Kilda
+2014R1704,7/12/2014,Cazaly's Stadium,Western Bulldogs,Gold Coast
+2014R1705,7/12/2014,SCG,Sydney,Carlton
+2014R1706,7/12/2014,Gabba,Brisbane,West Coast
+2014R1707,7/13/2014,Docklands,Richmond,Port Adelaide
+2014R1708,7/13/2014,MCG,Essendon,Collingwood
+2014R1709,7/13/2014,Subiaco,Fremantle,Greater Western Sydney
+2014R1801,7/18/2014,Docklands,Carlton,North Melbourne
+2014R1802,7/19/2014,Docklands,St Kilda,Fremantle
+2014R1803,7/19/2014,Sydney Showground,Greater Western Sydney,Geelong
+2014R1804,7/20/2014,Adelaide Oval,Port Adelaide,Melbourne
+2014R1805,7/20/2014,Docklands,Western Bulldogs,Essendon
+2014R1806,7/25/2014,Subiaco,West Coast,Richmond
+2014R1807,7/26/2014,Gabba,Brisbane,Gold Coast
+2014R1808,7/26/2014,MCG,Hawthorn,Sydney
+2014R1809,7/27/2014,MCG,Collingwood,Adelaide
+2014R1901,7/31/2014,Subiaco,Fremantle,Carlton
+2014R1902,8/1/2014,SCG,Sydney,Essendon
+2014R1903,8/2/2014,Adelaide Oval,Adelaide,West Coast
+2014R1904,8/2/2014,MCG,Richmond,Greater Western Sydney
+2014R1905,8/2/2014,Docklands,North Melbourne,Geelong
+2014R1906,8/2/2014,Carrara,Gold Coast,St Kilda
+2014R1907,8/3/2014,Docklands,Melbourne,Brisbane
+2014R1908,8/3/2014,York Park,Hawthorn,Western Bulldogs
+2014R1909,8/3/2014,MCG,Collingwood,Port Adelaide
+2014R2001,8/8/2014,MCG,Richmond,Essendon
+2014R2002,8/9/2014,Manuka Oval,Greater Western Sydney,North Melbourne
+2014R2003,8/9/2014,Docklands,Carlton,Gold Coast
+2014R2004,8/9/2014,MCG,Hawthorn,Melbourne
+2014R2005,8/9/2014,Adelaide Oval,Port Adelaide,Sydney
+2014R2006,8/9/2014,Kardinia Park,Geelong,Fremantle
+2014R2007,8/10/2014,Gabba,Brisbane,Adelaide
+2014R2008,8/10/2014,Docklands,St Kilda,Western Bulldogs
+2014R2009,8/10/2014,Subiaco,West Coast,Collingwood
+2014R2101,8/15/2014,Docklands,Carlton,Geelong
+2014R2102,8/16/2014,SCG,Sydney,St Kilda
+2014R2103,8/16/2014,Carrara,Gold Coast,Port Adelaide
+2014R2104,8/16/2014,Docklands,Essendon,West Coast
+2014R2105,8/16/2014,Adelaide Oval,Adelaide,Richmond
+2014R2106,8/16/2014,MCG,Collingwood,Brisbane
+2014R2107,8/17/2014,Docklands,North Melbourne,Western Bulldogs
+2014R2108,8/17/2014,MCG,Melbourne,Greater Western Sydney
+2014R2109,8/17/2014,Subiaco,Fremantle,Hawthorn
+2014R2201,8/22/2014,Adelaide Oval,Port Adelaide,Carlton
+2014R2202,8/23/2014,Bellerive Oval,North Melbourne,Adelaide
+2014R2203,8/23/2014,Docklands,Essendon,Gold Coast
+2014R2204,8/23/2014,Sydney Showground,Greater Western Sydney,Collingwood
+2014R2205,8/23/2014,Subiaco,West Coast,Melbourne
+2014R2206,8/23/2014,MCG,Hawthorn,Geelong
+2014R2207,8/24/2014,Gabba,Brisbane,Fremantle
+2014R2208,8/24/2014,Docklands,Western Bulldogs,Sydney
+2014R2209,8/24/2014,MCG,Richmond,St Kilda
+2014R2301,8/29/2014,MCG,Collingwood,Hawthorn
+2014R2302,8/30/2014,MCG,Carlton,Essendon
+2014R2303,8/30/2014,Subiaco,Fremantle,Port Adelaide
+2014R2304,8/30/2014,Stadium Australia,Sydney,Richmond
+2014R2305,8/30/2014,Kardinia Park,Geelong,Brisbane
+2014R2306,8/30/2014,Docklands,North Melbourne,Melbourne
+2014R2307,8/31/2014,Carrara,Gold Coast,West Coast
+2014R2308,8/31/2014,Adelaide Oval,Adelaide,St Kilda
+2014R2309,8/31/2014,Docklands,Western Bulldogs,Greater Western Sydney
+2014QF01,9/5/2014,MCG,Hawthorn,Geelong
+2014EF01,9/6/2014,MCG,North Melbourne,Essendon
+2014QF02,9/6/2014,Stadium Australia,Sydney,Fremantle
+2014EF02,9/7/2014,Adelaide Oval,Port Adelaide,Richmond
+2014SF01,9/12/2014,MCG,Geelong,North Melbourne
+2014SF02,9/13/2014,Subiaco,Fremantle,Port Adelaide
+2014PF01,9/19/2014,Stadium Australia,Sydney,North Melbourne
+2014PF02,9/20/2014,MCG,Hawthorn,Port Adelaide
+2014GF01,9/27/2014,MCG,Sydney,Hawthorn
+2015R0101,4/2/2015,MCG,Carlton,Richmond
+2015R0102,4/4/2015,MCG,Melbourne,Gold Coast
+2015R0103,4/4/2015,Stadium Australia,Sydney,Essendon
+2015R0104,4/4/2015,Gabba,Brisbane,Collingwood
+2015R0105,4/4/2015,Docklands,Western Bulldogs,West Coast
+2015R0106,4/5/2015,Docklands,St Kilda,Greater Western Sydney
+2015R0107,4/5/2015,Adelaide Oval,Adelaide,North Melbourne
+2015R0108,4/5/2015,Subiaco,Fremantle,Port Adelaide
+2015R0109,4/6/2015,MCG,Hawthorn,Geelong
+2015R0201,4/10/2015,Subiaco,West Coast,Carlton
+2015R0202,4/11/2015,MCG,Richmond,Western Bulldogs
+2015R0203,4/11/2015,Manuka Oval,Greater Western Sydney,Melbourne
+2015R0204,4/11/2015,Docklands,Collingwood,Adelaide
+2015R0205,4/11/2015,Carrara,Gold Coast,St Kilda
+2015R0206,4/11/2015,Adelaide Oval,Port Adelaide,Sydney
+2015R0207,4/12/2015,Kardinia Park,Geelong,Fremantle
+2015R0208,4/12/2015,MCG,Essendon,Hawthorn
+2015R0209,4/12/2015,Docklands,North Melbourne,Brisbane
+2015R0301,4/17/2015,MCG,Collingwood,St Kilda
+2015R0302,4/18/2015,MCG,Carlton,Essendon
+2015R0303,4/18/2015,Adelaide Oval,Adelaide,Melbourne
+2015R0304,4/18/2015,SCG,Sydney,Greater Western Sydney
+2015R0305,4/18/2015,Docklands,North Melbourne,Port Adelaide
+2015R0306,4/18/2015,Gabba,Brisbane,Richmond
+2015R0307,4/19/2015,York Park,Hawthorn,Western Bulldogs
+2015R0308,4/19/2015,Kardinia Park,Geelong,Gold Coast
+2015R0309,4/19/2015,Subiaco,West Coast,Fremantle
+2015R0401,4/24/2015,MCG,Richmond,Melbourne
+2015R0402,4/25/2015,Wellington,St Kilda,Carlton
+2015R0403,4/25/2015,MCG,Essendon,Collingwood
+2015R0404,4/25/2015,Manuka Oval,Greater Western Sydney,Gold Coast
+2015R0405,4/25/2015,Adelaide Oval,Port Adelaide,Hawthorn
+2015R0406,4/25/2015,Subiaco,Fremantle,Sydney
+2015R0407,4/26/2015,Gabba,Brisbane,West Coast
+2015R0408,4/26/2015,Kardinia Park,Geelong,North Melbourne
+2015R0409,4/26/2015,Docklands,Western Bulldogs,Adelaide
+2015R0501,5/1/2015,MCG,Carlton,Collingwood
+2015R0502,5/2/2015,MCG,Richmond,Geelong
+2015R0503,5/2/2015,SCG,Sydney,Western Bulldogs
+2015R0504,5/2/2015,Carrara,Gold Coast,Brisbane
+2015R0505,5/2/2015,Docklands,North Melbourne,Hawthorn
+2015R0506,5/2/2015,Subiaco,West Coast,Greater Western Sydney
+2015R0507,5/3/2015,MCG,Melbourne,Fremantle
+2015R0508,5/3/2015,Docklands,St Kilda,Essendon
+2015R0509,5/3/2015,Adelaide Oval,Adelaide,Port Adelaide
+2015R0601,5/8/2015,MCG,Collingwood,Geelong
+2015R0602,5/9/2015,Bellerive Oval,North Melbourne,Richmond
+2015R0603,5/9/2015,Docklands,Western Bulldogs,St Kilda
+2015R0604,5/9/2015,Sydney Showground,Greater Western Sydney,Hawthorn
+2015R0605,5/9/2015,Carrara,Gold Coast,Adelaide
+2015R0606,5/9/2015,MCG,Melbourne,Sydney
+2015R0607,5/9/2015,Subiaco,Fremantle,Essendon
+2015R0608,5/10/2015,Docklands,Carlton,Brisbane
+2015R0609,5/10/2015,Adelaide Oval,Port Adelaide,West Coast
+2015R0701,5/15/2015,Docklands,Essendon,North Melbourne
+2015R0702,5/16/2015,Adelaide Oval,Adelaide,St Kilda
+2015R0703,5/16/2015,MCG,Hawthorn,Melbourne
+2015R0704,5/16/2015,Docklands,Carlton,Greater Western Sydney
+2015R0705,5/16/2015,Stadium Australia,Sydney,Geelong
+2015R0706,5/16/2015,Subiaco,West Coast,Gold Coast
+2015R0707,5/17/2015,Docklands,Western Bulldogs,Fremantle
+2015R0708,5/17/2015,MCG,Richmond,Collingwood
+2015R0709,5/17/2015,Gabba,Brisbane,Port Adelaide
+2015R0801,5/22/2015,Docklands,Geelong,Carlton
+2015R0802,5/23/2015,Docklands,St Kilda,West Coast
+2015R0803,5/23/2015,Sydney Showground,Greater Western Sydney,Adelaide
+2015R0804,5/23/2015,Carrara,Gold Coast,Collingwood
+2015R0805,5/23/2015,MCG,Hawthorn,Sydney
+2015R0806,5/23/2015,Subiaco,Fremantle,North Melbourne
+2015R0807,5/24/2015,Docklands,Essendon,Brisbane
+2015R0808,5/24/2015,MCG,Melbourne,Western Bulldogs
+2015R0809,5/24/2015,Adelaide Oval,Port Adelaide,Richmond
+2015R0901,5/29/2015,SCG,Sydney,Carlton
+2015R0902,5/30/2015,York Park,Hawthorn,Gold Coast
+2015R0903,5/30/2015,Traeger Park,Melbourne,Port Adelaide
+2015R0904,5/30/2015,Docklands,Western Bulldogs,Greater Western Sydney
+2015R0905,5/30/2015,MCG,Richmond,Essendon
+2015R0906,5/30/2015,Adelaide Oval,Adelaide,Fremantle
+2015R0907,5/31/2015,Gabba,Brisbane,St Kilda
+2015R0908,5/31/2015,MCG,Collingwood,North Melbourne
+2015R0909,5/31/2015,Subiaco,West Coast,Geelong
+2015R1001,6/5/2015,Subiaco,Fremantle,Richmond
+2015R1002,6/6/2015,MCG,Carlton,Adelaide
+2015R1003,6/6/2015,Carrara,Gold Coast,Sydney
+2015R1004,6/6/2015,Docklands,Essendon,Geelong
+2015R1005,6/6/2015,Adelaide Oval,Port Adelaide,Western Bulldogs
+2015R1006,6/7/2015,Sydney Showground,Greater Western Sydney,Brisbane
+2015R1007,6/7/2015,Bellerive Oval,North Melbourne,West Coast
+2015R1008,6/7/2015,Docklands,St Kilda,Hawthorn
+2015R1009,6/8/2015,MCG,Melbourne,Collingwood
+2015R1101,6/12/2015,Adelaide Oval,Port Adelaide,Geelong
+2015R1102,6/13/2015,Carrara,Gold Coast,Fremantle
+2015R1103,6/13/2015,Subiaco,West Coast,Essendon
+2015R1104,6/13/2015,Docklands,North Melbourne,Sydney
+2015R1105,6/14/2015,MCG,Collingwood,Greater Western Sydney
+2015R1106,6/14/2015,Docklands,St Kilda,Melbourne
+2015R1201,6/18/2015,Adelaide Oval,Adelaide,Hawthorn
+2015R1202,6/19/2015,MCG,Richmond,West Coast
+2015R1203,6/20/2015,MCG,Carlton,Port Adelaide
+2015R1204,6/20/2015,Sydney Showground,Greater Western Sydney,North Melbourne
+2015R1205,6/20/2015,Docklands,Western Bulldogs,Brisbane
+2015R1206,6/21/2015,Kardinia Park,Geelong,Melbourne
+2015R1301,6/25/2015,Subiaco,Fremantle,Collingwood
+2015R1302,6/26/2015,SCG,Sydney,Richmond
+2015R1303,6/27/2015,MCG,Hawthorn,Essendon
+2015R1304,6/27/2015,Gabba,Brisbane,Adelaide
+2015R1305,6/27/2015,Docklands,St Kilda,Western Bulldogs
+2015R1306,6/28/2015,Docklands,Carlton,Gold Coast
+2015R1401,7/2/2015,SCG,Sydney,Port Adelaide
+2015R1402,7/3/2015,MCG,Collingwood,Hawthorn
+2015R1403,7/4/2015,MCG,Richmond,Greater Western Sydney
+2015R1404,7/4/2015,Carrara,Gold Coast,North Melbourne
+2015R1405,7/4/2015,Docklands,Western Bulldogs,Carlton
+2015R1406,7/4/2015,Marrara Oval,Melbourne,West Coast
+2015R1407,7/5/2015,Docklands,Essendon,St Kilda
+2015R1408,7/5/2015,Subiaco,Fremantle,Brisbane
+2015R1501,7/9/2015,Adelaide Oval,Port Adelaide,Collingwood
+2015R1502,7/10/2015,MCG,Richmond,Carlton
+2015R1503,7/11/2015,MCG,Essendon,Melbourne
+2015R1504,7/11/2015,Cazaly's Stadium,Western Bulldogs,Gold Coast
+2015R1505,7/11/2015,Docklands,North Melbourne,Geelong
+2015R1506,7/11/2015,Subiaco,West Coast,Adelaide
+2015R1507,7/12/2015,Sydney Showground,Greater Western Sydney,St Kilda
+2015R1508,7/12/2015,York Park,Hawthorn,Fremantle
+2015R1509,7/12/2015,Gabba,Brisbane,Sydney
+2015R1601,7/17/2015,Docklands,North Melbourne,Essendon
+2015R1602,7/18/2015,Kardinia Park,Geelong,Western Bulldogs
+2015R1603,7/18/2015,Carrara,Gold Coast,Greater Western Sydney
+2015R1604,7/18/2015,Docklands,Collingwood,West Coast
+2015R1605,7/18/2015,Stadium Australia,Sydney,Hawthorn
+2015R1606,7/18/2015,Subiaco,Fremantle,Carlton
+2015R1607,7/19/2015,MCG,Melbourne,Brisbane
+2015R1608,7/19/2015,Adelaide Oval,Port Adelaide,Adelaide
+2015R1609,7/19/2015,Docklands,St Kilda,Richmond
+2015R1701,7/24/2015,Docklands,Carlton,Hawthorn
+2015R1702,7/25/2015,Manuka Oval,Greater Western Sydney,Geelong
+2015R1703,7/25/2015,Adelaide Oval,Adelaide,Gold Coast
+2015R1704,7/25/2015,MCG,Richmond,Fremantle
+2015R1705,7/25/2015,Docklands,Essendon,Port Adelaide
+2015R1706,7/25/2015,Gabba,Brisbane,North Melbourne
+2015R1707,7/26/2015,Docklands,Western Bulldogs,Collingwood
+2015R1708,7/26/2015,MCG,Melbourne,St Kilda
+2015R1709,7/26/2015,Subiaco,West Coast,Sydney
+2015R1801,7/31/2015,MCG,Hawthorn,Richmond
+2015R1802,8/1/2015,Kardinia Park,Geelong,Brisbane
+2015R1803,8/1/2015,MCG,Collingwood,Melbourne
+2015R1804,8/1/2015,SCG,Sydney,Adelaide
+2015R1805,8/1/2015,Docklands,Carlton,North Melbourne
+2015R1806,8/1/2015,Carrara,Gold Coast,West Coast
+2015R1807,8/2/2015,Adelaide Oval,Port Adelaide,St Kilda
+2015R1808,8/2/2015,Docklands,Essendon,Western Bulldogs
+2015R1809,8/2/2015,Subiaco,Fremantle,Greater Western Sydney
+2015R1901,8/7/2015,Adelaide Oval,Adelaide,Richmond
+2015R1902,8/8/2015,MCG,Collingwood,Carlton
+2015R1903,8/8/2015,Docklands,Western Bulldogs,Port Adelaide
+2015R1904,8/8/2015,Gabba,Brisbane,Gold Coast
+2015R1905,8/8/2015,Kardinia Park,Geelong,Sydney
+2015R1906,8/8/2015,Subiaco,West Coast,Hawthorn
+2015R1907,8/9/2015,MCG,Melbourne,North Melbourne
+2015R1908,8/9/2015,Sydney Showground,Greater Western Sydney,Essendon
+2015R1909,8/9/2015,Docklands,St Kilda,Fremantle
+2015R2001,8/14/2015,SCG,Sydney,Collingwood
+2015R2002,8/15/2015,Docklands,Essendon,Adelaide
+2015R2003,8/15/2015,Bellerive Oval,North Melbourne,St Kilda
+2015R2004,8/15/2015,Adelaide Oval,Port Adelaide,Greater Western Sydney
+2015R2005,8/15/2015,Gabba,Brisbane,Carlton
+2015R2006,8/15/2015,MCG,Geelong,Hawthorn
+2015R2007,8/16/2015,MCG,Richmond,Gold Coast
+2015R2008,8/16/2015,Docklands,Western Bulldogs,Melbourne
+2015R2009,8/16/2015,Subiaco,Fremantle,West Coast
+2015R2101,8/21/2015,Docklands,Hawthorn,Port Adelaide
+2015R2102,8/22/2015,MCG,Collingwood,Richmond
+2015R2103,8/22/2015,Sydney Showground,Greater Western Sydney,Sydney
+2015R2104,8/22/2015,Carrara,Gold Coast,Essendon
+2015R2105,8/22/2015,Docklands,St Kilda,Geelong
+2015R2106,8/22/2015,Adelaide Oval,Adelaide,Brisbane
+2015R2107,8/23/2015,Docklands,North Melbourne,Fremantle
+2015R2108,8/23/2015,MCG,Carlton,Melbourne
+2015R2109,8/23/2015,Subiaco,West Coast,Western Bulldogs
+2015R2201,8/28/2015,MCG,Geelong,Collingwood
+2015R2202,8/29/2015,Sydney Showground,Greater Western Sydney,Carlton
+2015R2203,8/29/2015,York Park,Hawthorn,Brisbane
+2015R2204,8/29/2015,Docklands,North Melbourne,Western Bulldogs
+2015R2205,8/29/2015,MCG,Essendon,Richmond
+2015R2206,8/29/2015,Carrara,Gold Coast,Port Adelaide
+2015R2207,8/30/2015,Adelaide Oval,Adelaide,West Coast
+2015R2208,8/30/2015,Docklands,St Kilda,Sydney
+2015R2209,8/30/2015,Subiaco,Fremantle,Melbourne
+2015R2301,9/4/2015,Docklands,Richmond,North Melbourne
+2015R2302,9/5/2015,Kardinia Park,Geelong,Adelaide
+2015R2303,9/5/2015,Gabba,Brisbane,Western Bulldogs
+2015R2304,9/5/2015,Adelaide Oval,Port Adelaide,Fremantle
+2015R2305,9/5/2015,MCG,Hawthorn,Carlton
+2015R2306,9/5/2015,SCG,Sydney,Gold Coast
+2015R2307,9/5/2015,Subiaco,West Coast,St Kilda
+2015R2308,9/6/2015,Docklands,Melbourne,Greater Western Sydney
+2015R2309,9/6/2015,MCG,Collingwood,Essendon
+2015QF01,9/11/2015,Subiaco,West Coast,Hawthorn
+2015EF01,9/12/2015,MCG,Western Bulldogs,Adelaide
+2015QF02,9/12/2015,Subiaco,Fremantle,Sydney
+2015EF02,9/13/2015,MCG,Richmond,North Melbourne
+2015SF01,9/18/2015,MCG,Hawthorn,Adelaide
+2015SF02,9/19/2015,Stadium Australia,Sydney,North Melbourne
+2015PF01,9/25/2015,Subiaco,Fremantle,Hawthorn
+2015PF02,9/26/2015,Subiaco,West Coast,North Melbourne
+2015GF01,10/3/2015,MCG,West Coast,Hawthorn
+2016R0101,3/24/2016,MCG,Richmond,Carlton
+2016R0102,3/26/2016,MCG,Melbourne,Greater Western Sydney
+2016R0103,3/26/2016,Carrara,Gold Coast,Essendon
+2016R0104,3/26/2016,Docklands,North Melbourne,Adelaide
+2016R0105,3/26/2016,SCG,Sydney,Collingwood
+2016R0106,3/27/2016,Docklands,Western Bulldogs,Fremantle
+2016R0107,3/27/2016,Adelaide Oval,Port Adelaide,St Kilda
+2016R0108,3/27/2016,Subiaco,West Coast,Brisbane
+2016R0109,3/28/2016,MCG,Geelong,Hawthorn
+2016R0201,4/1/2016,MCG,Collingwood,Richmond
+2016R0202,4/2/2016,Adelaide Oval,Adelaide,Port Adelaide
+2016R0203,4/2/2016,MCG,Essendon,Melbourne
+2016R0204,4/2/2016,Gabba,Brisbane,North Melbourne
+2016R0205,4/2/2016,Docklands,St Kilda,Western Bulldogs
+2016R0206,4/2/2016,Subiaco,Fremantle,Gold Coast
+2016R0207,4/3/2016,Manuka Oval,Greater Western Sydney,Geelong
+2016R0208,4/3/2016,MCG,Hawthorn,West Coast
+2016R0209,4/3/2016,Docklands,Carlton,Sydney
+2016R0301,4/8/2016,Adelaide Oval,Port Adelaide,Essendon
+2016R0302,4/9/2016,MCG,St Kilda,Collingwood
+2016R0303,4/9/2016,Docklands,Richmond,Adelaide
+2016R0304,4/9/2016,SCG,Sydney,Greater Western Sydney
+2016R0305,4/9/2016,Carrara,Gold Coast,Carlton
+2016R0306,4/9/2016,Subiaco,West Coast,Fremantle
+2016R0307,4/10/2016,Bellerive Oval,North Melbourne,Melbourne
+2016R0308,4/10/2016,Docklands,Western Bulldogs,Hawthorn
+2016R0309,4/10/2016,Kardinia Park,Geelong,Brisbane
+2016R0401,4/15/2016,Subiaco,West Coast,Richmond
+2016R0402,4/16/2016,MCG,Essendon,Geelong
+2016R0403,4/16/2016,York Park,Hawthorn,St Kilda
+2016R0404,4/16/2016,Gabba,Brisbane,Gold Coast
+2016R0405,4/16/2016,Docklands,Carlton,Western Bulldogs
+2016R0406,4/16/2016,Adelaide Oval,Adelaide,Sydney
+2016R0407,4/17/2016,Manuka Oval,Greater Western Sydney,Port Adelaide
+2016R0408,4/17/2016,MCG,Collingwood,Melbourne
+2016R0409,4/17/2016,Docklands,North Melbourne,Fremantle
+2016R0501,4/22/2016,MCG,Hawthorn,Adelaide
+2016R0502,4/23/2016,SCG,Sydney,West Coast
+2016R0503,4/23/2016,Carrara,Gold Coast,North Melbourne
+2016R0504,4/23/2016,Docklands,Western Bulldogs,Brisbane
+2016R0505,4/23/2016,Adelaide Oval,Port Adelaide,Geelong
+2016R0506,4/24/2016,Docklands,St Kilda,Greater Western Sydney
+2016R0507,4/24/2016,Subiaco,Fremantle,Carlton
+2016R0508,4/24/2016,MCG,Melbourne,Richmond
+2016R0509,4/25/2016,MCG,Collingwood,Essendon
+2016R0601,4/29/2016,Docklands,North Melbourne,Western Bulldogs
+2016R0602,4/30/2016,Docklands,Melbourne,St Kilda
+2016R0603,4/30/2016,Adelaide Oval,Adelaide,Fremantle
+2016R0604,4/30/2016,Sydney Showground,Greater Western Sydney,Hawthorn
+2016R0605,4/30/2016,Kardinia Park,Geelong,Gold Coast
+2016R0606,4/30/2016,MCG,Richmond,Port Adelaide
+2016R0607,5/1/2016,Gabba,Brisbane,Sydney
+2016R0608,5/1/2016,MCG,Carlton,Essendon
+2016R0609,5/1/2016,Subiaco,West Coast,Collingwood
+2016R0701,5/6/2016,MCG,Richmond,Hawthorn
+2016R0702,5/7/2016,MCG,Collingwood,Carlton
+2016R0703,5/7/2016,Kardinia Park,Geelong,West Coast
+2016R0704,5/7/2016,SCG,Sydney,Essendon
+2016R0705,5/7/2016,Carrara,Gold Coast,Melbourne
+2016R0706,5/7/2016,Docklands,Western Bulldogs,Adelaide
+2016R0707,5/7/2016,Subiaco,Fremantle,Greater Western Sydney
+2016R0708,5/8/2016,Docklands,St Kilda,North Melbourne
+2016R0709,5/8/2016,Adelaide Oval,Port Adelaide,Brisbane
+2016R0801,5/13/2016,Adelaide Oval,Adelaide,Geelong
+2016R0802,5/14/2016,Docklands,Essendon,North Melbourne
+2016R0803,5/14/2016,York Park,Hawthorn,Fremantle
+2016R0804,5/14/2016,Sydney Showground,Greater Western Sydney,Gold Coast
+2016R0805,5/14/2016,Gabba,Brisbane,Collingwood
+2016R0806,5/14/2016,MCG,Richmond,Sydney
+2016R0807,5/15/2016,Docklands,Carlton,Port Adelaide
+2016R0808,5/15/2016,MCG,Melbourne,Western Bulldogs
+2016R0809,5/15/2016,Subiaco,West Coast,St Kilda
+2016R0901,5/20/2016,MCG,Hawthorn,Sydney
+2016R0902,5/21/2016,MCG,Collingwood,Geelong
+2016R0903,5/21/2016,Carrara,Gold Coast,Adelaide
+2016R0904,5/21/2016,Adelaide Oval,Port Adelaide,West Coast
+2016R0905,5/21/2016,Docklands,North Melbourne,Carlton
+2016R0906,5/21/2016,Subiaco,Fremantle,Richmond
+2016R0907,5/22/2016,MCG,Melbourne,Brisbane
+2016R0908,5/22/2016,Sydney Showground,Greater Western Sydney,Western Bulldogs
+2016R0909,5/22/2016,Docklands,St Kilda,Essendon
+2016R1001,5/27/2016,SCG,Sydney,North Melbourne
+2016R1002,5/28/2016,Gabba,Brisbane,Hawthorn
+2016R1003,5/28/2016,Traeger Park,Melbourne,Port Adelaide
+2016R1004,5/28/2016,Docklands,St Kilda,Fremantle
+2016R1005,5/28/2016,MCG,Essendon,Richmond
+2016R1006,5/28/2016,Adelaide Oval,Adelaide,Greater Western Sydney
+2016R1007,5/29/2016,Docklands,Carlton,Geelong
+2016R1008,5/29/2016,MCG,Collingwood,Western Bulldogs
+2016R1009,5/29/2016,Subiaco,West Coast,Gold Coast
+2016R1101,6/3/2016,Bellerive Oval,North Melbourne,Richmond
+2016R1102,6/4/2016,MCG,Hawthorn,Melbourne
+2016R1103,6/4/2016,Docklands,Carlton,Brisbane
+2016R1104,6/4/2016,Kardinia Park,Geelong,Greater Western Sydney
+2016R1105,6/4/2016,Carrara,Gold Coast,Sydney
+2016R1106,6/4/2016,Subiaco,Fremantle,Essendon
+2016R1107,6/5/2016,MCG,Collingwood,Port Adelaide
+2016R1108,6/5/2016,Docklands,Western Bulldogs,West Coast
+2016R1109,6/5/2016,Adelaide Oval,Adelaide,St Kilda
+2016R1201,6/10/2016,Docklands,Essendon,Hawthorn
+2016R1202,6/11/2016,Adelaide Oval,Port Adelaide,Western Bulldogs
+2016R1203,6/11/2016,Gabba,Brisbane,Fremantle
+2016R1204,6/11/2016,Docklands,Geelong,North Melbourne
+2016R1205,6/11/2016,Subiaco,West Coast,Adelaide
+2016R1206,6/12/2016,Docklands,St Kilda,Carlton
+2016R1207,6/12/2016,MCG,Richmond,Gold Coast
+2016R1208,6/12/2016,Sydney Showground,Greater Western Sydney,Sydney
+2016R1209,6/13/2016,MCG,Melbourne,Collingwood
+2016R1301,6/17/2016,Docklands,North Melbourne,Hawthorn
+2016R1302,6/18/2016,Gabba,Brisbane,West Coast
+2016R1303,6/18/2016,Subiaco,Fremantle,Port Adelaide
+2016R1304,6/18/2016,Docklands,Western Bulldogs,Geelong
+2016R1305,6/19/2016,SCG,Sydney,Melbourne
+2016R1306,6/19/2016,Docklands,Essendon,Greater Western Sydney
+2016R1401,6/23/2016,Adelaide Oval,Adelaide,North Melbourne
+2016R1402,6/24/2016,MCG,Collingwood,Fremantle
+2016R1403,6/25/2016,MCG,Richmond,Brisbane
+2016R1404,6/25/2016,Sydney Showground,Greater Western Sydney,Carlton
+2016R1405,6/25/2016,Docklands,St Kilda,Geelong
+2016R1406,6/26/2016,York Park,Hawthorn,Gold Coast
+2016R1501,6/30/2016,Subiaco,West Coast,Essendon
+2016R1502,7/1/2016,Adelaide Oval,Port Adelaide,Richmond
+2016R1503,7/2/2016,Carrara,Gold Coast,St Kilda
+2016R1504,7/2/2016,SCG,Sydney,Western Bulldogs
+2016R1505,7/2/2016,MCG,Carlton,Collingwood
+2016R1506,7/3/2016,MCG,Melbourne,Adelaide
+2016R1601,7/7/2016,Adelaide Oval,Port Adelaide,Hawthorn
+2016R1602,7/8/2016,Kardinia Park,Geelong,Sydney
+2016R1603,7/9/2016,Sydney Showground,Greater Western Sydney,Collingwood
+2016R1604,7/9/2016,Carrara,Gold Coast,Brisbane
+2016R1605,7/9/2016,Docklands,Western Bulldogs,Richmond
+2016R1606,7/9/2016,Marrara Oval,Melbourne,Fremantle
+2016R1607,7/10/2016,MCG,Carlton,Adelaide
+2016R1608,7/10/2016,Subiaco,West Coast,North Melbourne
+2016R1609,7/10/2016,Docklands,Essendon,St Kilda
+2016R1701,7/14/2016,SCG,Sydney,Hawthorn
+2016R1702,7/15/2016,Subiaco,Fremantle,Geelong
+2016R1703,7/16/2016,MCG,Richmond,Essendon
+2016R1704,7/16/2016,Docklands,North Melbourne,Port Adelaide
+2016R1705,7/16/2016,Cazaly's Stadium,Western Bulldogs,Gold Coast
+2016R1706,7/16/2016,Adelaide Oval,Adelaide,Collingwood
+2016R1707,7/17/2016,MCG,Carlton,West Coast
+2016R1708,7/17/2016,Docklands,St Kilda,Melbourne
+2016R1709,7/17/2016,Gabba,Brisbane,Greater Western Sydney
+2016R1801,7/22/2016,Docklands,Collingwood,North Melbourne
+2016R1802,7/23/2016,SCG,Sydney,Carlton
+2016R1803,7/23/2016,Carrara,Gold Coast,Fremantle
+2016R1804,7/23/2016,Subiaco,West Coast,Melbourne
+2016R1805,7/23/2016,Kardinia Park,Geelong,Adelaide
+2016R1806,7/23/2016,Docklands,Western Bulldogs,St Kilda
+2016R1807,7/24/2016,Docklands,Essendon,Brisbane
+2016R1808,7/24/2016,MCG,Hawthorn,Richmond
+2016R1809,7/24/2016,Adelaide Oval,Port Adelaide,Greater Western Sydney
+2016R1901,7/29/2016,Kardinia Park,Geelong,Western Bulldogs
+2016R1902,7/30/2016,Manuka Oval,Greater Western Sydney,Richmond
+2016R1903,7/30/2016,York Park,Hawthorn,Carlton
+2016R1904,7/30/2016,MCG,Collingwood,West Coast
+2016R1905,7/30/2016,Docklands,North Melbourne,St Kilda
+2016R1906,7/30/2016,Gabba,Brisbane,Port Adelaide
+2016R1907,7/31/2016,MCG,Melbourne,Gold Coast
+2016R1908,7/31/2016,Subiaco,Fremantle,Sydney
+2016R1909,7/31/2016,Adelaide Oval,Adelaide,Essendon
+2016R2001,8/5/2016,MCG,Richmond,Collingwood
+2016R2002,8/6/2016,SCG,Sydney,Port Adelaide
+2016R2003,8/6/2016,MCG,Melbourne,Hawthorn
+2016R2004,8/6/2016,Carrara,Gold Coast,Greater Western Sydney
+2016R2005,8/6/2016,Docklands,Western Bulldogs,North Melbourne
+2016R2006,8/6/2016,Adelaide Oval,Adelaide,Brisbane
+2016R2007,8/7/2016,MCG,Carlton,St Kilda
+2016R2008,8/7/2016,Docklands,Geelong,Essendon
+2016R2009,8/7/2016,Subiaco,Fremantle,West Coast
+2016R2101,8/12/2016,Docklands,Western Bulldogs,Collingwood
+2016R2102,8/13/2016,Gabba,Brisbane,Carlton
+2016R2103,8/13/2016,MCG,Hawthorn,North Melbourne
+2016R2104,8/13/2016,Sydney Showground,Greater Western Sydney,West Coast
+2016R2105,8/13/2016,Docklands,St Kilda,Sydney
+2016R2106,8/13/2016,Adelaide Oval,Port Adelaide,Melbourne
+2016R2107,8/14/2016,Docklands,Essendon,Gold Coast
+2016R2108,8/14/2016,MCG,Richmond,Geelong
+2016R2109,8/14/2016,Subiaco,Fremantle,Adelaide
+2016R2201,8/19/2016,Subiaco,West Coast,Hawthorn
+2016R2202,8/20/2016,Bellerive Oval,North Melbourne,Sydney
+2016R2203,8/20/2016,MCG,Richmond,St Kilda
+2016R2204,8/20/2016,Sydney Showground,Greater Western Sydney,Fremantle
+2016R2205,8/20/2016,Docklands,Collingwood,Gold Coast
+2016R2206,8/20/2016,Adelaide Oval,Port Adelaide,Adelaide
+2016R2207,8/21/2016,MCG,Carlton,Melbourne
+2016R2208,8/21/2016,Gabba,Brisbane,Geelong
+2016R2209,8/21/2016,Docklands,Essendon,Western Bulldogs
+2016R2301,8/26/2016,Adelaide Oval,Adelaide,West Coast
+2016R2302,8/27/2016,Kardinia Park,Geelong,Melbourne
+2016R2303,8/27/2016,MCG,Essendon,Carlton
+2016R2304,8/27/2016,SCG,Sydney,Richmond
+2016R2305,8/27/2016,Docklands,North Melbourne,Greater Western Sydney
+2016R2306,8/27/2016,Carrara,Gold Coast,Port Adelaide
+2016R2307,8/28/2016,Docklands,St Kilda,Brisbane
+2016R2308,8/28/2016,MCG,Hawthorn,Collingwood
+2016R2309,8/28/2016,Subiaco,Fremantle,Western Bulldogs
+2016EF01,9/8/2016,Subiaco,West Coast,Western Bulldogs
+2016QF01,9/9/2016,MCG,Geelong,Hawthorn
+2016EF02,9/10/2016,Adelaide Oval,Adelaide,North Melbourne
+2016QF02,9/10/2016,Stadium Australia,Sydney,Greater Western Sydney
+2016SF01,9/16/2016,MCG,Hawthorn,Western Bulldogs
+2016SF02,9/17/2016,SCG,Sydney,Adelaide
+2016PF01,9/23/2016,MCG,Geelong,Sydney
+2016PF02,9/24/2016,Sydney Showground,Greater Western Sydney,Western Bulldogs
+2016GF01,10/1/2016,MCG,Sydney,Western Bulldogs
+2017R0101,3/23/2017,MCG,Carlton,Richmond
+2017R0102,3/24/2017,MCG,Collingwood,Western Bulldogs
+2017R0103,3/25/2017,Docklands,St Kilda,Melbourne
+2017R0104,3/25/2017,SCG,Sydney,Port Adelaide
+2017R0105,3/25/2017,MCG,Essendon,Hawthorn
+2017R0106,3/25/2017,Carrara,Gold Coast,Brisbane
+2017R0107,3/26/2017,Docklands,North Melbourne,West Coast
+2017R0108,3/26/2017,Adelaide Oval,Adelaide,Greater Western Sydney
+2017R0109,3/26/2017,Subiaco,Fremantle,Geelong
+2017R0201,3/30/2017,MCG,Richmond,Collingwood
+2017R0202,3/31/2017,Docklands,Western Bulldogs,Sydney
+2017R0203,4/1/2017,MCG,Hawthorn,Adelaide
+2017R0204,4/1/2017,Sydney Showground,Greater Western Sydney,Gold Coast
+2017R0205,4/1/2017,Gabba,Brisbane,Essendon
+2017R0206,4/1/2017,Subiaco,West Coast,St Kilda
+2017R0207,4/2/2017,Docklands,Geelong,North Melbourne
+2017R0208,4/2/2017,MCG,Melbourne,Carlton
+2017R0209,4/2/2017,Adelaide Oval,Port Adelaide,Fremantle
+2017R0301,4/7/2017,SCG,Sydney,Collingwood
+2017R0302,4/8/2017,Bellerive Oval,North Melbourne,Greater Western Sydney
+2017R0303,4/8/2017,MCG,Richmond,West Coast
+2017R0304,4/8/2017,Docklands,Geelong,Melbourne
+2017R0305,4/8/2017,Subiaco,Fremantle,Western Bulldogs
+2017R0306,4/8/2017,Adelaide Oval,Port Adelaide,Adelaide
+2017R0307,4/9/2017,Docklands,St Kilda,Brisbane
+2017R0308,4/9/2017,MCG,Carlton,Essendon
+2017R0309,4/9/2017,Carrara,Gold Coast,Hawthorn
+2017R0401,4/13/2017,Subiaco,West Coast,Sydney
+2017R0402,4/14/2017,Docklands,North Melbourne,Western Bulldogs
+2017R0403,4/15/2017,MCG,Melbourne,Fremantle
+2017R0404,4/15/2017,Manuka Oval,Greater Western Sydney,Port Adelaide
+2017R0405,4/15/2017,Docklands,Carlton,Gold Coast
+2017R0406,4/15/2017,Adelaide Oval,Adelaide,Essendon
+2017R0407,4/16/2017,Docklands,Collingwood,St Kilda
+2017R0408,4/16/2017,Gabba,Brisbane,Richmond
+2017R0409,4/17/2017,MCG,Hawthorn,Geelong
+2017R0501,4/21/2017,Adelaide Oval,Port Adelaide,Carlton
+2017R0502,4/22/2017,Docklands,Western Bulldogs,Brisbane
+2017R0503,4/22/2017,Carrara,Gold Coast,Adelaide
+2017R0504,4/22/2017,SCG,Sydney,Greater Western Sydney
+2017R0505,4/22/2017,Subiaco,Fremantle,North Melbourne
+2017R0506,4/23/2017,Docklands,St Kilda,Geelong
+2017R0507,4/23/2017,MCG,Hawthorn,West Coast
+2017R0508,4/24/2017,MCG,Richmond,Melbourne
+2017R0509,4/25/2017,MCG,Essendon,Collingwood
+2017R0601,4/28/2017,Manuka Oval,Greater Western Sydney,Western Bulldogs
+2017R0602,4/29/2017,York Park,Hawthorn,St Kilda
+2017R0603,4/29/2017,MCG,Carlton,Sydney
+2017R0604,4/29/2017,Gabba,Brisbane,Port Adelaide
+2017R0605,4/29/2017,Docklands,North Melbourne,Gold Coast
+2017R0606,4/29/2017,Subiaco,West Coast,Fremantle
+2017R0607,4/30/2017,Docklands,Essendon,Melbourne
+2017R0608,4/30/2017,MCG,Geelong,Collingwood
+2017R0609,4/30/2017,Adelaide Oval,Adelaide,Richmond
+2017R0701,5/5/2017,Docklands,St Kilda,Greater Western Sydney
+2017R0702,5/6/2017,Bellerive Oval,North Melbourne,Adelaide
+2017R0703,5/6/2017,MCG,Collingwood,Carlton
+2017R0704,5/6/2017,Adelaide Oval,Port Adelaide,West Coast
+2017R0705,5/6/2017,Docklands,Western Bulldogs,Richmond
+2017R0706,5/6/2017,Carrara,Gold Coast,Geelong
+2017R0707,5/7/2017,SCG,Sydney,Brisbane
+2017R0708,5/7/2017,MCG,Melbourne,Hawthorn
+2017R0709,5/7/2017,Subiaco,Fremantle,Essendon
+2017R0801,5/12/2017,Subiaco,West Coast,Western Bulldogs
+2017R0802,5/13/2017,York Park,Hawthorn,Brisbane
+2017R0803,5/13/2017,Docklands,St Kilda,Carlton
+2017R0804,5/13/2017,Sydney Showground,Greater Western Sydney,Collingwood
+2017R0805,5/13/2017,MCG,Essendon,Geelong
+2017R0806,5/13/2017,Adelaide Oval,Adelaide,Melbourne
+2017R0807,5/14/2017,MCG,Richmond,Fremantle
+2017R0808,5/14/2017,Jiangwan Stadium,Gold Coast,Port Adelaide
+2017R0809,5/14/2017,Docklands,North Melbourne,Sydney
+2017R0901,5/19/2017,Kardinia Park,Geelong,Western Bulldogs
+2017R0902,5/20/2017,Docklands,St Kilda,Sydney
+2017R0903,5/20/2017,Sydney Showground,Greater Western Sydney,Richmond
+2017R0904,5/20/2017,Gabba,Brisbane,Adelaide
+2017R0905,5/20/2017,MCG,Collingwood,Hawthorn
+2017R0906,5/21/2017,Docklands,Essendon,West Coast
+2017R0907,5/21/2017,MCG,Melbourne,North Melbourne
+2017R0908,5/21/2017,Subiaco,Fremantle,Carlton
+2017R1001,5/25/2017,Kardinia Park,Geelong,Port Adelaide
+2017R1002,5/26/2017,SCG,Sydney,Hawthorn
+2017R1003,5/27/2017,Docklands,Western Bulldogs,St Kilda
+2017R1004,5/27/2017,Traeger Park,Melbourne,Gold Coast
+2017R1005,5/27/2017,MCG,Richmond,Essendon
+2017R1006,5/27/2017,Adelaide Oval,Adelaide,Fremantle
+2017R1007,5/28/2017,MCG,Collingwood,Brisbane
+2017R1008,5/28/2017,Docklands,Carlton,North Melbourne
+2017R1009,5/28/2017,Subiaco,West Coast,Greater Western Sydney
+2017R1101,6/1/2017,Adelaide Oval,Port Adelaide,Hawthorn
+2017R1102,6/2/2017,Kardinia Park,Geelong,Adelaide
+2017R1103,6/3/2017,Carrara,Gold Coast,West Coast
+2017R1104,6/3/2017,Sydney Showground,Greater Western Sydney,Essendon
+2017R1105,6/3/2017,Docklands,North Melbourne,Richmond
+2017R1106,6/4/2017,Subiaco,Fremantle,Collingwood
+2017R1201,6/8/2017,SCG,Sydney,Western Bulldogs
+2017R1202,6/9/2017,Adelaide Oval,Adelaide,St Kilda
+2017R1203,6/10/2017,MCG,Hawthorn,Gold Coast
+2017R1204,6/10/2017,Gabba,Brisbane,Fremantle
+2017R1205,6/10/2017,Docklands,Essendon,Port Adelaide
+2017R1206,6/11/2017,Docklands,Carlton,Greater Western Sydney
+2017R1207,6/12/2017,MCG,Melbourne,Collingwood
+2017R1301,6/15/2017,Subiaco,West Coast,Geelong
+2017R1302,6/16/2017,Docklands,North Melbourne,St Kilda
+2017R1303,6/17/2017,MCG,Richmond,Sydney
+2017R1304,6/17/2017,Adelaide Oval,Port Adelaide,Brisbane
+2017R1305,6/17/2017,Carrara,Gold Coast,Carlton
+2017R1306,6/18/2017,Docklands,Western Bulldogs,Melbourne
+2017R1401,6/22/2017,Adelaide Oval,Adelaide,Hawthorn
+2017R1402,6/23/2017,SCG,Sydney,Essendon
+2017R1403,6/24/2017,MCG,Collingwood,Port Adelaide
+2017R1404,6/24/2017,Gabba,Brisbane,Greater Western Sydney
+2017R1405,6/24/2017,Docklands,Western Bulldogs,North Melbourne
+2017R1406,6/24/2017,Subiaco,West Coast,Melbourne
+2017R1407,6/25/2017,Kardinia Park,Geelong,Fremantle
+2017R1408,6/25/2017,MCG,Richmond,Carlton
+2017R1409,6/25/2017,Docklands,St Kilda,Gold Coast
+2017R1501,6/30/2017,MCG,Melbourne,Sydney
+2017R1502,7/1/2017,Docklands,Western Bulldogs,West Coast
+2017R1503,7/1/2017,MCG,Carlton,Adelaide
+2017R1504,7/1/2017,Carrara,Gold Coast,North Melbourne
+2017R1505,7/1/2017,Sydney Showground,Greater Western Sydney,Geelong
+2017R1506,7/1/2017,Adelaide Oval,Port Adelaide,Richmond
+2017R1507,7/2/2017,Docklands,Essendon,Brisbane
+2017R1508,7/2/2017,MCG,Hawthorn,Collingwood
+2017R1509,7/2/2017,Subiaco,Fremantle,St Kilda
+2017R1601,7/7/2017,Adelaide Oval,Adelaide,Western Bulldogs
+2017R1602,7/8/2017,York Park,Hawthorn,Greater Western Sydney
+2017R1603,7/8/2017,MCG,Collingwood,Essendon
+2017R1604,7/8/2017,SCG,Sydney,Gold Coast
+2017R1605,7/8/2017,Gabba,Brisbane,Geelong
+2017R1606,7/8/2017,Docklands,St Kilda,Richmond
+2017R1607,7/9/2017,Docklands,North Melbourne,Fremantle
+2017R1608,7/9/2017,MCG,Carlton,Melbourne
+2017R1609,7/9/2017,Subiaco,West Coast,Port Adelaide
+2017R1701,7/14/2017,Docklands,St Kilda,Essendon
+2017R1702,7/15/2017,MCG,Geelong,Hawthorn
+2017R1703,7/15/2017,Adelaide Oval,Port Adelaide,North Melbourne
+2017R1704,7/15/2017,Carrara,Gold Coast,Collingwood
+2017R1705,7/15/2017,Sydney Showground,Greater Western Sydney,Sydney
+2017R1706,7/15/2017,Marrara Oval,Melbourne,Adelaide
+2017R1707,7/16/2017,Docklands,Richmond,Brisbane
+2017R1708,7/16/2017,MCG,Carlton,Western Bulldogs
+2017R1709,7/16/2017,Subiaco,Fremantle,West Coast
+2017R1801,7/21/2017,Adelaide Oval,Adelaide,Geelong
+2017R1802,7/22/2017,Docklands,Essendon,North Melbourne
+2017R1803,7/22/2017,MCG,Melbourne,Port Adelaide
+2017R1804,7/22/2017,Cazaly's Stadium,Western Bulldogs,Gold Coast
+2017R1805,7/22/2017,SCG,Sydney,St Kilda
+2017R1806,7/22/2017,Subiaco,Fremantle,Hawthorn
+2017R1807,7/23/2017,MCG,Richmond,Greater Western Sydney
+2017R1808,7/23/2017,Docklands,Collingwood,West Coast
+2017R1809,7/23/2017,Gabba,Brisbane,Carlton
+2017R1901,7/28/2017,MCG,Hawthorn,Sydney
+2017R1902,7/29/2017,Bellerive Oval,North Melbourne,Melbourne
+2017R1903,7/29/2017,Sydney Showground,Greater Western Sydney,Fremantle
+2017R1904,7/29/2017,Adelaide Oval,Port Adelaide,St Kilda
+2017R1905,7/29/2017,Docklands,Carlton,Geelong
+2017R1906,7/29/2017,Carrara,Gold Coast,Richmond
+2017R1907,7/30/2017,Docklands,Western Bulldogs,Essendon
+2017R1908,7/30/2017,MCG,Collingwood,Adelaide
+2017R1909,7/30/2017,Subiaco,West Coast,Brisbane
+2017R2001,8/4/2017,Kardinia Park,Geelong,Sydney
+2017R2002,8/5/2017,Manuka Oval,Greater Western Sydney,Melbourne
+2017R2003,8/5/2017,MCG,Essendon,Carlton
+2017R2004,8/5/2017,Gabba,Brisbane,Western Bulldogs
+2017R2005,8/5/2017,Docklands,North Melbourne,Collingwood
+2017R2006,8/5/2017,Subiaco,Fremantle,Gold Coast
+2017R2007,8/6/2017,Docklands,St Kilda,West Coast
+2017R2008,8/6/2017,MCG,Richmond,Hawthorn
+2017R2009,8/6/2017,Adelaide Oval,Adelaide,Port Adelaide
+2017R2101,8/11/2017,Docklands,Western Bulldogs,Greater Western Sydney
+2017R2102,8/12/2017,SCG,Sydney,Fremantle
+2017R2103,8/12/2017,Kardinia Park,Geelong,Richmond
+2017R2104,8/12/2017,Gabba,Brisbane,Gold Coast
+2017R2105,8/12/2017,Docklands,Essendon,Adelaide
+2017R2106,8/12/2017,Subiaco,West Coast,Carlton
+2017R2107,8/13/2017,MCG,Melbourne,St Kilda
+2017R2108,8/13/2017,York Park,Hawthorn,North Melbourne
+2017R2109,8/13/2017,Adelaide Oval,Port Adelaide,Collingwood
+2017R2201,8/18/2017,Adelaide Oval,Adelaide,Sydney
+2017R2202,8/19/2017,Eureka Stadium,Western Bulldogs,Port Adelaide
+2017R2203,8/19/2017,MCG,Collingwood,Geelong
+2017R2204,8/19/2017,Sydney Showground,Greater Western Sydney,West Coast
+2017R2205,8/19/2017,Docklands,Carlton,Hawthorn
+2017R2206,8/19/2017,Carrara,Gold Coast,Essendon
+2017R2207,8/20/2017,MCG,Melbourne,Brisbane
+2017R2208,8/20/2017,Docklands,St Kilda,North Melbourne
+2017R2209,8/20/2017,Subiaco,Fremantle,Richmond
+2017R2301,8/25/2017,Docklands,Hawthorn,Western Bulldogs
+2017R2302,8/26/2017,MCG,Collingwood,Melbourne
+2017R2303,8/26/2017,Gabba,Brisbane,North Melbourne
+2017R2304,8/26/2017,SCG,Sydney,Carlton
+2017R2305,8/26/2017,Kardinia Park,Geelong,Greater Western Sydney
+2017R2306,8/26/2017,Adelaide Oval,Port Adelaide,Gold Coast
+2017R2307,8/27/2017,Docklands,Essendon,Fremantle
+2017R2308,8/27/2017,MCG,Richmond,St Kilda
+2017R2309,8/27/2017,Subiaco,West Coast,Adelaide
+2017QF01,9/7/2017,Adelaide Oval,Adelaide,Greater Western Sydney
+2017QF02,9/8/2017,MCG,Geelong,Richmond
+2017EF01,9/9/2017,SCG,Sydney,Essendon
+2017EF02,9/9/2017,Adelaide Oval,Port Adelaide,West Coast
+2017SF01,9/15/2017,MCG,Geelong,Sydney
+2017SF02,9/16/2017,Sydney Showground,Greater Western Sydney,West Coast
+2017PF01,9/22/2017,Adelaide Oval,Adelaide,Geelong
+2017PF02,9/23/2017,MCG,Richmond,Greater Western Sydney
+2017GF01,9/30/2017,MCG,Adelaide,Richmond
+2018R0101,3/22/2018,MCG,Richmond,Carlton
+2018R0102,3/23/2018,Docklands,Essendon,Adelaide
+2018R0103,3/24/2018,Docklands,St Kilda,Brisbane
+2018R0104,3/24/2018,Adelaide Oval,Port Adelaide,Fremantle
+2018R0105,3/24/2018,Cazaly's Stadium,Gold Coast,North Melbourne
+2018R0106,3/24/2018,MCG,Hawthorn,Collingwood
+2018R0107,3/25/2018,Manuka Oval,Greater Western Sydney,Western Bulldogs
+2018R0108,3/25/2018,MCG,Melbourne,Geelong
+2018R0109,3/25/2018,Perth Stadium,West Coast,Sydney
+2018R0201,3/29/2018,Adelaide Oval,Adelaide,Richmond
+2018R0202,3/30/2018,Docklands,North Melbourne,St Kilda
+2018R0203,3/31/2018,Docklands,Carlton,Gold Coast
+2018R0204,3/31/2018,MCG,Collingwood,Greater Western Sydney
+2018R0205,3/31/2018,Gabba,Brisbane,Melbourne
+2018R0206,3/31/2018,Perth Stadium,Fremantle,Essendon
+2018R0207,4/1/2018,Docklands,Western Bulldogs,West Coast
+2018R0208,4/1/2018,SCG,Sydney,Port Adelaide
+2018R0209,4/2/2018,MCG,Geelong,Hawthorn
+2018R0301,4/6/2018,MCG,Carlton,Collingwood
+2018R0302,4/7/2018,Adelaide Oval,Port Adelaide,Brisbane
+2018R0303,4/7/2018,MCG,Melbourne,North Melbourne
+2018R0304,4/7/2018,Perth Stadium,Gold Coast,Fremantle
+2018R0305,4/7/2018,Docklands,St Kilda,Adelaide
+2018R0306,4/7/2018,SCG,Sydney,Greater Western Sydney
+2018R0307,4/8/2018,MCG,Richmond,Hawthorn
+2018R0308,4/8/2018,Docklands,Western Bulldogs,Essendon
+2018R0309,4/8/2018,Perth Stadium,West Coast,Geelong
+2018R0401,4/13/2018,Adelaide Oval,Adelaide,Collingwood
+2018R0402,4/14/2018,Manuka Oval,Greater Western Sydney,Fremantle
+2018R0403,4/14/2018,MCG,Richmond,Brisbane
+2018R0404,4/14/2018,Docklands,Western Bulldogs,Sydney
+2018R0405,4/14/2018,Bellerive Oval,North Melbourne,Carlton
+2018R0406,4/14/2018,Perth Stadium,West Coast,Gold Coast
+2018R0407,4/15/2018,Docklands,Essendon,Port Adelaide
+2018R0408,4/15/2018,MCG,Hawthorn,Melbourne
+2018R0409,4/15/2018,Kardinia Park,Geelong,St Kilda
+2018R0501,4/20/2018,SCG,Sydney,Adelaide
+2018R0502,4/21/2018,Docklands,St Kilda,Greater Western Sydney
+2018R0503,4/21/2018,MCG,Carlton,West Coast
+2018R0504,4/21/2018,Adelaide Oval,Port Adelaide,Geelong
+2018R0505,4/21/2018,Perth Stadium,Fremantle,Western Bulldogs
+2018R0506,4/22/2018,Docklands,North Melbourne,Hawthorn
+2018R0507,4/22/2018,Gabba,Brisbane,Gold Coast
+2018R0508,4/24/2018,MCG,Melbourne,Richmond
+2018R0509,4/25/2018,MCG,Collingwood,Essendon
+2018R0601,4/27/2018,Docklands,Western Bulldogs,Carlton
+2018R0602,4/28/2018,Kardinia Park,Geelong,Sydney
+2018R0603,4/28/2018,Docklands,North Melbourne,Port Adelaide
+2018R0604,4/28/2018,Sydney Showground,Greater Western Sydney,Brisbane
+2018R0605,4/28/2018,York Park,Hawthorn,St Kilda
+2018R0606,4/28/2018,Adelaide Oval,Adelaide,Gold Coast
+2018R0607,4/29/2018,Docklands,Essendon,Melbourne
+2018R0608,4/29/2018,MCG,Collingwood,Richmond
+2018R0609,4/29/2018,Perth Stadium,Fremantle,West Coast
+2018R0701,5/4/2018,Kardinia Park,Geelong,Greater Western Sydney
+2018R0702,5/5/2018,Eureka Stadium,Western Bulldogs,Gold Coast
+2018R0703,5/5/2018,MCG,Essendon,Hawthorn
+2018R0704,5/5/2018,Perth Stadium,West Coast,Port Adelaide
+2018R0705,5/5/2018,SCG,Sydney,North Melbourne
+2018R0706,5/5/2018,Adelaide Oval,Adelaide,Carlton
+2018R0707,5/6/2018,MCG,Richmond,Fremantle
+2018R0708,5/6/2018,Docklands,St Kilda,Melbourne
+2018R0709,5/6/2018,Gabba,Brisbane,Collingwood
+2018R0801,5/11/2018,MCG,Hawthorn,Sydney
+2018R0802,5/12/2018,Sydney Showground,Greater Western Sydney,West Coast
+2018R0803,5/12/2018,MCG,Carlton,Essendon
+2018R0804,5/12/2018,Gabba,Gold Coast,Melbourne
+2018R0805,5/12/2018,Adelaide Oval,Port Adelaide,Adelaide
+2018R0806,5/12/2018,Docklands,Western Bulldogs,Brisbane
+2018R0807,5/12/2018,Perth Stadium,Fremantle,St Kilda
+2018R0808,5/13/2018,Docklands,North Melbourne,Richmond
+2018R0809,5/13/2018,MCG,Collingwood,Geelong
+2018R0901,5/18/2018,Adelaide Oval,Adelaide,Western Bulldogs
+2018R0902,5/19/2018,Bellerive Oval,North Melbourne,Greater Western Sydney
+2018R0903,5/19/2018,Jiangwan Stadium,Gold Coast,Port Adelaide
+2018R0904,5/19/2018,MCG,Essendon,Geelong
+2018R0905,5/19/2018,Docklands,St Kilda,Collingwood
+2018R0906,5/19/2018,SCG,Sydney,Fremantle
+2018R0907,5/20/2018,MCG,Carlton,Melbourne
+2018R0908,5/20/2018,Gabba,Brisbane,Hawthorn
+2018R0909,5/20/2018,Perth Stadium,West Coast,Richmond
+2018R1001,5/25/2018,Docklands,Collingwood,Western Bulldogs
+2018R1002,5/26/2018,MCG,Richmond,St Kilda
+2018R1003,5/26/2018,Gabba,Brisbane,Sydney
+2018R1004,5/26/2018,Kardinia Park,Geelong,Carlton
+2018R1005,5/26/2018,Sydney Showground,Greater Western Sydney,Essendon
+2018R1006,5/27/2018,Docklands,Hawthorn,West Coast
+2018R1007,5/27/2018,Traeger Park,Melbourne,Adelaide
+2018R1008,5/27/2018,Perth Stadium,Fremantle,North Melbourne
+2018R1101,6/1/2018,SCG,Sydney,Carlton
+2018R1102,6/2/2018,Docklands,Western Bulldogs,Melbourne
+2018R1103,6/2/2018,York Park,Hawthorn,Port Adelaide
+2018R1104,6/2/2018,Carrara,Gold Coast,Geelong
+2018R1105,6/2/2018,MCG,Essendon,Richmond
+2018R1106,6/2/2018,Perth Stadium,West Coast,St Kilda
+2018R1107,6/3/2018,Docklands,North Melbourne,Brisbane
+2018R1108,6/3/2018,MCG,Collingwood,Fremantle
+2018R1109,6/3/2018,Adelaide Oval,Adelaide,Greater Western Sydney
+2018R1201,6/8/2018,Adelaide Oval,Port Adelaide,Richmond
+2018R1202,6/9/2018,Kardinia Park,Geelong,North Melbourne
+2018R1203,6/9/2018,Sydney Showground,Greater Western Sydney,Gold Coast
+2018R1204,6/9/2018,Docklands,St Kilda,Sydney
+2018R1205,6/10/2018,Gabba,Brisbane,Essendon
+2018R1206,6/10/2018,Perth Stadium,Fremantle,Adelaide
+2018R1207,6/11/2018,MCG,Melbourne,Collingwood
+2018R1301,6/14/2018,Adelaide Oval,Port Adelaide,Western Bulldogs
+2018R1302,6/15/2018,SCG,Sydney,West Coast
+2018R1303,6/16/2018,Docklands,Carlton,Fremantle
+2018R1304,6/16/2018,Carrara,Gold Coast,St Kilda
+2018R1305,6/16/2018,MCG,Hawthorn,Adelaide
+2018R1306,6/17/2018,MCG,Geelong,Richmond
+2018R1401,6/21/2018,Perth Stadium,West Coast,Essendon
+2018R1402,6/22/2018,Adelaide Oval,Port Adelaide,Melbourne
+2018R1403,6/23/2018,York Park,Hawthorn,Gold Coast
+2018R1404,6/23/2018,Gabba,Brisbane,Greater Western Sydney
+2018R1405,6/23/2018,Docklands,Western Bulldogs,North Melbourne
+2018R1406,6/24/2018,MCG,Collingwood,Carlton
+2018R1501,6/28/2018,Docklands,Richmond,Sydney
+2018R1502,6/29/2018,Docklands,Western Bulldogs,Geelong
+2018R1503,6/30/2018,MCG,Carlton,Port Adelaide
+2018R1504,6/30/2018,Adelaide Oval,Adelaide,West Coast
+2018R1505,6/30/2018,Carrara,Gold Coast,Collingwood
+2018R1506,6/30/2018,Sydney Showground,Greater Western Sydney,Hawthorn
+2018R1507,7/1/2018,MCG,Melbourne,St Kilda
+2018R1508,7/1/2018,Docklands,Essendon,North Melbourne
+2018R1509,7/1/2018,Perth Stadium,Fremantle,Brisbane
+2018R1601,7/5/2018,SCG,Sydney,Geelong
+2018R1602,7/6/2018,MCG,Richmond,Adelaide
+2018R1603,7/7/2018,Gabba,Brisbane,Carlton
+2018R1604,7/7/2018,Adelaide Oval,Port Adelaide,St Kilda
+2018R1605,7/7/2018,Docklands,Western Bulldogs,Hawthorn
+2018R1606,7/7/2018,Marrara Oval,Melbourne,Fremantle
+2018R1607,7/8/2018,Docklands,North Melbourne,Gold Coast
+2018R1608,7/8/2018,MCG,Essendon,Collingwood
+2018R1609,7/8/2018,Perth Stadium,West Coast,Greater Western Sydney
+2018R1701,7/12/2018,Adelaide Oval,Adelaide,Geelong
+2018R1702,7/13/2018,Docklands,St Kilda,Carlton
+2018R1703,7/14/2018,York Park,Hawthorn,Brisbane
+2018R1704,7/14/2018,MCG,Melbourne,Western Bulldogs
+2018R1705,7/14/2018,Carrara,Gold Coast,Essendon
+2018R1706,7/14/2018,Sydney Showground,Greater Western Sydney,Richmond
+2018R1707,7/15/2018,MCG,Collingwood,West Coast
+2018R1708,7/15/2018,Docklands,North Melbourne,Sydney
+2018R1709,7/15/2018,Perth Stadium,Fremantle,Port Adelaide
+2018R1801,7/20/2018,Docklands,St Kilda,Richmond
+2018R1802,7/21/2018,MCG,Collingwood,North Melbourne
+2018R1803,7/21/2018,SCG,Sydney,Gold Coast
+2018R1804,7/21/2018,Docklands,Essendon,Fremantle
+2018R1805,7/21/2018,Gabba,Brisbane,Adelaide
+2018R1806,7/21/2018,Kardinia Park,Geelong,Melbourne
+2018R1807,7/22/2018,Docklands,Carlton,Hawthorn
+2018R1808,7/22/2018,Perth Stadium,West Coast,Western Bulldogs
+2018R1809,7/22/2018,Adelaide Oval,Port Adelaide,Greater Western Sydney
+2018R1901,7/27/2018,Docklands,Essendon,Sydney
+2018R1902,7/28/2018,MCG,Richmond,Collingwood
+2018R1903,7/28/2018,Kardinia Park,Geelong,Brisbane
+2018R1904,7/28/2018,Sydney Showground,Greater Western Sydney,St Kilda
+2018R1905,7/28/2018,Carrara,Gold Coast,Carlton
+2018R1906,7/28/2018,Adelaide Oval,Adelaide,Melbourne
+2018R1907,7/29/2018,Bellerive Oval,North Melbourne,West Coast
+2018R1908,7/29/2018,Eureka Stadium,Western Bulldogs,Port Adelaide
+2018R1909,7/29/2018,Perth Stadium,Fremantle,Hawthorn
+2018R2001,8/3/2018,MCG,Richmond,Geelong
+2018R2002,8/4/2018,MCG,Hawthorn,Essendon
+2018R2003,8/4/2018,Gabba,Brisbane,North Melbourne
+2018R2004,8/4/2018,Adelaide Oval,Adelaide,Port Adelaide
+2018R2005,8/4/2018,SCG,Sydney,Collingwood
+2018R2006,8/4/2018,Docklands,St Kilda,Western Bulldogs
+2018R2007,8/5/2018,Docklands,Carlton,Greater Western Sydney
+2018R2008,8/5/2018,MCG,Melbourne,Gold Coast
+2018R2009,8/5/2018,Perth Stadium,West Coast,Fremantle
+2018R2101,8/10/2018,Docklands,Essendon,St Kilda
+2018R2102,8/11/2018,MCG,Hawthorn,Geelong
+2018R2103,8/11/2018,Carrara,Gold Coast,Richmond
+2018R2104,8/11/2018,Adelaide Oval,Port Adelaide,West Coast
+2018R2105,8/11/2018,Manuka Oval,Greater Western Sydney,Adelaide
+2018R2106,8/11/2018,Docklands,Collingwood,Brisbane
+2018R2107,8/12/2018,Docklands,North Melbourne,Western Bulldogs
+2018R2108,8/12/2018,MCG,Melbourne,Sydney
+2018R2109,8/12/2018,Perth Stadium,Fremantle,Carlton
+2018R2201,8/17/2018,MCG,Richmond,Essendon
+2018R2202,8/18/2018,MCG,Collingwood,Port Adelaide
+2018R2203,8/18/2018,Kardinia Park,Geelong,Fremantle
+2018R2204,8/18/2018,Sydney Showground,Greater Western Sydney,Sydney
+2018R2205,8/18/2018,Docklands,St Kilda,Hawthorn
+2018R2206,8/18/2018,Carrara,Gold Coast,Brisbane
+2018R2207,8/19/2018,Docklands,Carlton,Western Bulldogs
+2018R2208,8/19/2018,Perth Stadium,West Coast,Melbourne
+2018R2209,8/19/2018,Adelaide Oval,Adelaide,North Melbourne
+2018R2301,8/24/2018,Adelaide Oval,Port Adelaide,Essendon
+2018R2302,8/25/2018,Kardinia Park,Geelong,Gold Coast
+2018R2303,8/25/2018,MCG,Richmond,Western Bulldogs
+2018R2304,8/25/2018,Perth Stadium,Fremantle,Collingwood
+2018R2305,8/25/2018,Docklands,Carlton,Adelaide
+2018R2306,8/25/2018,SCG,Sydney,Hawthorn
+2018R2307,8/26/2018,Gabba,Brisbane,West Coast
+2018R2308,8/26/2018,MCG,Melbourne,Greater Western Sydney
+2018R2309,8/26/2018,Docklands,St Kilda,North Melbourne
+2018QF01,9/6/2018,MCG,Richmond,Hawthorn
+2018EF01,9/7/2018,MCG,Melbourne,Geelong
+2018EF02,9/8/2018,SCG,Sydney,Greater Western Sydney
+2018QF02,9/8/2018,Perth Stadium,West Coast,Collingwood
+2018SF01,9/14/2018,MCG,Hawthorn,Melbourne
+2018SF02,9/15/2018,MCG,Collingwood,Greater Western Sydney
+2018PF01,9/21/2018,MCG,Richmond,Collingwood
+2018PF02,9/22/2018,Perth Stadium,West Coast,Melbourne
+2018GF01,9/29/2018,MCG,West Coast,Collingwood
+2019R0101,3/21/2019,MCG,Carlton,Richmond
+2019R0102,3/22/2019,MCG,Collingwood,Geelong
+2019R0103,3/23/2019,MCG,Melbourne,Port Adelaide
+2019R0104,3/23/2019,Adelaide Oval,Adelaide,Hawthorn
+2019R0105,3/23/2019,Docklands,Western Bulldogs,Sydney
+2019R0106,3/23/2019,Gabba,Brisbane,West Coast
+2019R0107,3/24/2019,Docklands,St Kilda,Gold Coast
+2019R0108,3/24/2019,Sydney Showground,Greater Western Sydney,Essendon
+2019R0109,3/24/2019,Perth Stadium,Fremantle,North Melbourne
+2019R0201,3/28/2019,MCG,Richmond,Collingwood
+2019R0202,3/29/2019,SCG,Sydney,Adelaide
+2019R0203,3/30/2019,Docklands,Essendon,St Kilda
+2019R0204,3/30/2019,Adelaide Oval,Port Adelaide,Carlton
+2019R0205,3/30/2019,Kardinia Park,Geelong,Melbourne
+2019R0206,3/30/2019,Perth Stadium,West Coast,Greater Western Sydney
+2019R0207,3/31/2019,Docklands,North Melbourne,Brisbane
+2019R0208,3/31/2019,MCG,Hawthorn,Western Bulldogs
+2019R0209,3/31/2019,Carrara,Gold Coast,Fremantle
+2019R0301,4/4/2019,Adelaide Oval,Adelaide,Geelong
+2019R0302,4/5/2019,MCG,Melbourne,Essendon
+2019R0303,4/6/2019,Docklands,Carlton,Sydney
+2019R0304,4/6/2019,Sydney Showground,Greater Western Sydney,Richmond
+2019R0305,4/6/2019,Gabba,Brisbane,Port Adelaide
+2019R0306,4/6/2019,MCG,Collingwood,West Coast
+2019R0307,4/7/2019,Docklands,Western Bulldogs,Gold Coast
+2019R0308,4/7/2019,MCG,Hawthorn,North Melbourne
+2019R0309,4/7/2019,Perth Stadium,Fremantle,St Kilda
+2019R0401,4/11/2019,SCG,Sydney,Melbourne
+2019R0402,4/12/2019,MCG,Collingwood,Western Bulldogs
+2019R0403,4/13/2019,Kardinia Park,Geelong,Greater Western Sydney
+2019R0404,4/13/2019,MCG,Essendon,Brisbane
+2019R0405,4/13/2019,Adelaide Oval,Port Adelaide,Richmond
+2019R0406,4/13/2019,Docklands,North Melbourne,Adelaide
+2019R0407,4/13/2019,Perth Stadium,West Coast,Fremantle
+2019R0408,4/14/2019,Carrara,Gold Coast,Carlton
+2019R0409,4/14/2019,Docklands,St Kilda,Hawthorn
+2019R0501,4/18/2019,Gabba,Brisbane,Collingwood
+2019R0502,4/19/2019,Docklands,North Melbourne,Essendon
+2019R0503,4/19/2019,Perth Stadium,West Coast,Port Adelaide
+2019R0504,4/20/2019,Manuka Oval,Greater Western Sydney,Fremantle
+2019R0505,4/20/2019,MCG,Melbourne,St Kilda
+2019R0506,4/20/2019,Docklands,Richmond,Sydney
+2019R0507,4/21/2019,Docklands,Western Bulldogs,Carlton
+2019R0508,4/21/2019,Adelaide Oval,Adelaide,Gold Coast
+2019R0509,4/22/2019,MCG,Hawthorn,Geelong
+2019R0601,4/24/2019,MCG,Richmond,Melbourne
+2019R0602,4/25/2019,MCG,Essendon,Collingwood
+2019R0603,4/26/2019,Adelaide Oval,Port Adelaide,North Melbourne
+2019R0604,4/27/2019,Carrara,Gold Coast,Brisbane
+2019R0605,4/27/2019,Docklands,St Kilda,Adelaide
+2019R0606,4/27/2019,SCG,Sydney,Greater Western Sydney
+2019R0607,4/27/2019,Perth Stadium,Fremantle,Western Bulldogs
+2019R0608,4/28/2019,York Park,Hawthorn,Carlton
+2019R0609,4/28/2019,Kardinia Park,Geelong,West Coast
+2019R0701,5/3/2019,Docklands,Collingwood,Port Adelaide
+2019R0702,5/4/2019,MCG,Melbourne,Hawthorn
+2019R0703,5/4/2019,Manuka Oval,Greater Western Sydney,St Kilda
+2019R0704,5/4/2019,Gabba,Brisbane,Sydney
+2019R0705,5/4/2019,Docklands,Western Bulldogs,Richmond
+2019R0706,5/4/2019,Perth Stadium,West Coast,Gold Coast
+2019R0707,5/5/2019,Docklands,Carlton,North Melbourne
+2019R0708,5/5/2019,MCG,Geelong,Essendon
+2019R0709,5/5/2019,Adelaide Oval,Adelaide,Fremantle
+2019R0801,5/10/2019,SCG,Sydney,Essendon
+2019R0802,5/11/2019,MCG,Carlton,Collingwood
+2019R0803,5/11/2019,Eureka Stadium,Western Bulldogs,Brisbane
+2019R0804,5/11/2019,Carrara,Gold Coast,Melbourne
+2019R0805,5/11/2019,Docklands,St Kilda,West Coast
+2019R0806,5/11/2019,Adelaide Oval,Port Adelaide,Adelaide
+2019R0807,5/12/2019,Docklands,North Melbourne,Geelong
+2019R0808,5/12/2019,MCG,Hawthorn,Greater Western Sydney
+2019R0809,5/12/2019,Perth Stadium,Fremantle,Richmond
+2019R0901,5/17/2019,Perth Stadium,West Coast,Melbourne
+2019R0902,5/18/2019,MCG,Collingwood,St Kilda
+2019R0903,5/18/2019,Gabba,Brisbane,Adelaide
+2019R0904,5/18/2019,Kardinia Park,Geelong,Western Bulldogs
+2019R0905,5/18/2019,Docklands,Essendon,Fremantle
+2019R0906,5/18/2019,Bellerive Oval,North Melbourne,Sydney
+2019R0907,5/19/2019,Adelaide Oval,Port Adelaide,Gold Coast
+2019R0908,5/19/2019,MCG,Richmond,Hawthorn
+2019R0909,5/19/2019,Sydney Showground,Greater Western Sydney,Carlton
+2019R1001,5/24/2019,SCG,Sydney,Collingwood
+2019R1002,5/25/2019,York Park,Hawthorn,Port Adelaide
+2019R1003,5/25/2019,Docklands,Western Bulldogs,North Melbourne
+2019R1004,5/25/2019,Adelaide Oval,Adelaide,West Coast
+2019R1005,5/25/2019,MCG,Richmond,Essendon
+2019R1006,5/25/2019,Carrara,Gold Coast,Geelong
+2019R1007,5/26/2019,MCG,Melbourne,Greater Western Sydney
+2019R1008,5/26/2019,Docklands,St Kilda,Carlton
+2019R1009,5/26/2019,Perth Stadium,Fremantle,Brisbane
+2019R1101,5/31/2019,Docklands,North Melbourne,Richmond
+2019R1102,6/1/2019,MCG,Collingwood,Fremantle
+2019R1103,6/1/2019,Sydney Showground,Greater Western Sydney,Gold Coast
+2019R1104,6/1/2019,Kardinia Park,Geelong,Sydney
+2019R1105,6/1/2019,Gabba,Brisbane,Hawthorn
+2019R1106,6/1/2019,Marrara Oval,Melbourne,Adelaide
+2019R1107,6/2/2019,Jiangwan Stadium,St Kilda,Port Adelaide
+2019R1108,6/2/2019,MCG,Essendon,Carlton
+2019R1109,6/2/2019,Perth Stadium,West Coast,Western Bulldogs
+2019R1201,6/7/2019,MCG,Richmond,Geelong
+2019R1202,6/8/2019,Docklands,Carlton,Brisbane
+2019R1203,6/8/2019,Carrara,Gold Coast,North Melbourne
+2019R1204,6/8/2019,Adelaide Oval,Adelaide,Greater Western Sydney
+2019R1205,6/9/2019,SCG,Sydney,West Coast
+2019R1206,6/10/2019,MCG,Collingwood,Melbourne
+2019R1301,6/13/2019,Adelaide Oval,Adelaide,Richmond
+2019R1302,6/14/2019,Docklands,Essendon,Hawthorn
+2019R1303,6/15/2019,Riverway Stadium,Gold Coast,St Kilda
+2019R1304,6/15/2019,Perth Stadium,Fremantle,Port Adelaide
+2019R1305,6/15/2019,Docklands,Carlton,Western Bulldogs
+2019R1306,6/16/2019,Bellerive Oval,North Melbourne,Greater Western Sydney
+2019R1401,6/20/2019,Perth Stadium,West Coast,Essendon
+2019R1402,6/21/2019,SCG,Sydney,Hawthorn
+2019R1403,6/22/2019,MCG,Melbourne,Fremantle
+2019R1404,6/22/2019,Docklands,St Kilda,Brisbane
+2019R1405,6/22/2019,Adelaide Oval,Port Adelaide,Geelong
+2019R1406,6/23/2019,Docklands,Western Bulldogs,Collingwood
+2019R1501,6/27/2019,Docklands,Essendon,Greater Western Sydney
+2019R1502,6/28/2019,Kardinia Park,Geelong,Adelaide
+2019R1503,6/29/2019,MCG,Hawthorn,West Coast
+2019R1504,6/29/2019,SCG,Sydney,Gold Coast
+2019R1505,6/29/2019,Docklands,Collingwood,North Melbourne
+2019R1506,6/29/2019,Adelaide Oval,Port Adelaide,Western Bulldogs
+2019R1507,6/30/2019,Docklands,St Kilda,Richmond
+2019R1508,6/30/2019,Gabba,Brisbane,Melbourne
+2019R1509,6/30/2019,Perth Stadium,Fremantle,Carlton
+2019R1601,7/5/2019,MCG,Hawthorn,Collingwood
+2019R1602,7/6/2019,MCG,Essendon,Sydney
+2019R1603,7/6/2019,Carrara,Gold Coast,Richmond
+2019R1604,7/6/2019,Adelaide Oval,Adelaide,Port Adelaide
+2019R1605,7/6/2019,Docklands,Western Bulldogs,Geelong
+2019R1606,7/6/2019,Perth Stadium,Fremantle,West Coast
+2019R1607,7/7/2019,MCG,Carlton,Melbourne
+2019R1608,7/7/2019,Bellerive Oval,North Melbourne,St Kilda
+2019R1609,7/7/2019,Sydney Showground,Greater Western Sydney,Brisbane
+2019R1701,7/12/2019,Perth Stadium,West Coast,Collingwood
+2019R1702,7/13/2019,SCG,Sydney,Carlton
+2019R1703,7/13/2019,York Park,Hawthorn,Fremantle
+2019R1704,7/13/2019,Docklands,Essendon,North Melbourne
+2019R1705,7/13/2019,Carrara,Gold Coast,Adelaide
+2019R1706,7/13/2019,Kardinia Park,Geelong,St Kilda
+2019R1707,7/14/2019,MCG,Richmond,Greater Western Sydney
+2019R1708,7/14/2019,Docklands,Western Bulldogs,Melbourne
+2019R1709,7/14/2019,Adelaide Oval,Port Adelaide,Brisbane
+2019R1801,7/19/2019,Adelaide Oval,Adelaide,Essendon
+2019R1802,7/20/2019,MCG,Richmond,Port Adelaide
+2019R1803,7/20/2019,Docklands,Carlton,Gold Coast
+2019R1804,7/20/2019,Sydney Showground,Greater Western Sydney,Collingwood
+2019R1805,7/20/2019,Gabba,Brisbane,North Melbourne
+2019R1806,7/20/2019,Perth Stadium,Fremantle,Sydney
+2019R1807,7/21/2019,MCG,Geelong,Hawthorn
+2019R1808,7/21/2019,Traeger Park,Melbourne,West Coast
+2019R1809,7/21/2019,Docklands,St Kilda,Western Bulldogs
+2019R1901,7/26/2019,MCG,Collingwood,Richmond
+2019R1902,7/27/2019,York Park,Hawthorn,Brisbane
+2019R1903,7/27/2019,MCG,Carlton,Adelaide
+2019R1904,7/27/2019,Perth Stadium,West Coast,North Melbourne
+2019R1905,7/27/2019,Docklands,St Kilda,Melbourne
+2019R1906,7/27/2019,Adelaide Oval,Port Adelaide,Greater Western Sydney
+2019R1907,7/28/2019,Docklands,Western Bulldogs,Fremantle
+2019R1908,7/28/2019,SCG,Sydney,Geelong
+2019R1909,7/28/2019,Carrara,Gold Coast,Essendon
+2019R2001,8/2/2019,Docklands,North Melbourne,Hawthorn
+2019R2002,8/3/2019,Docklands,Essendon,Port Adelaide
+2019R2003,8/3/2019,Sydney Showground,Greater Western Sydney,Sydney
+2019R2004,8/3/2019,Perth Stadium,Fremantle,Geelong
+2019R2005,8/3/2019,MCG,Melbourne,Richmond
+2019R2006,8/3/2019,Adelaide Oval,Adelaide,St Kilda
+2019R2007,8/4/2019,MCG,Collingwood,Gold Coast
+2019R2008,8/4/2019,Docklands,Carlton,West Coast
+2019R2009,8/4/2019,Gabba,Brisbane,Western Bulldogs
+2019R2101,8/9/2019,Manuka Oval,Greater Western Sydney,Hawthorn
+2019R2102,8/10/2019,MCG,Melbourne,Collingwood
+2019R2103,8/10/2019,Adelaide Oval,Port Adelaide,Sydney
+2019R2104,8/10/2019,Gabba,Brisbane,Gold Coast
+2019R2105,8/10/2019,Docklands,Essendon,Western Bulldogs
+2019R2106,8/10/2019,Kardinia Park,Geelong,North Melbourne
+2019R2107,8/11/2019,Docklands,St Kilda,Fremantle
+2019R2108,8/11/2019,MCG,Richmond,Carlton
+2019R2109,8/11/2019,Perth Stadium,West Coast,Adelaide
+2019R2201,8/16/2019,MCG,Melbourne,Sydney
+2019R2202,8/17/2019,MCG,Carlton,St Kilda
+2019R2203,8/17/2019,Gabba,Brisbane,Geelong
+2019R2204,8/17/2019,Adelaide Oval,Adelaide,Collingwood
+2019R2205,8/17/2019,Docklands,North Melbourne,Port Adelaide
+2019R2206,8/17/2019,Perth Stadium,Fremantle,Essendon
+2019R2207,8/18/2019,MCG,Richmond,West Coast
+2019R2208,8/18/2019,Sydney Showground,Greater Western Sydney,Western Bulldogs
+2019R2209,8/18/2019,Docklands,Hawthorn,Gold Coast
+2019R2301,8/23/2019,MCG,Collingwood,Essendon
+2019R2302,8/24/2019,SCG,Sydney,St Kilda
+2019R2303,8/24/2019,Bellerive Oval,North Melbourne,Melbourne
+2019R2304,8/24/2019,Kardinia Park,Geelong,Carlton
+2019R2305,8/24/2019,Carrara,Gold Coast,Greater Western Sydney
+2019R2306,8/24/2019,Perth Stadium,West Coast,Hawthorn
+2019R2307,8/25/2019,Eureka Stadium,Western Bulldogs,Adelaide
+2019R2308,8/25/2019,MCG,Richmond,Brisbane
+2019R2309,8/25/2019,Adelaide Oval,Port Adelaide,Fremantle
+2019EF01,9/5/2019,Perth Stadium,West Coast,Essendon
+2019QF01,9/6/2019,MCG,Geelong,Collingwood
+2019EF02,9/7/2019,Sydney Showground,Greater Western Sydney,Western Bulldogs
+2019QF02,9/7/2019,Gabba,Brisbane,Richmond
+2019SF01,9/13/2019,MCG,Geelong,West Coast
+2019SF02,9/14/2019,Gabba,Brisbane,Greater Western Sydney
+2019PF01,9/20/2019,MCG,Richmond,Geelong
+2019PF02,9/21/2019,MCG,Collingwood,Greater Western Sydney
+2019GF01,9/28/2019,MCG,Richmond,Greater Western Sydney
+2020R0101,3/19/2020,MCG,Richmond,Carlton
+2020R0102,3/20/2020,Docklands,Western Bulldogs,Collingwood
+2020R0103,3/21/2020,Docklands,Essendon,Fremantle
+2020R0104,3/21/2020,Adelaide Oval,Adelaide,Sydney
+2020R0105,3/21/2020,Carrara,Gold Coast,Port Adelaide
+2020R0106,3/21/2020,Sydney Showground,Greater Western Sydney,Geelong
+2020R0107,3/22/2020,Docklands,North Melbourne,St Kilda
+2020R0108,3/22/2020,MCG,Hawthorn,Brisbane
+2020R0109,3/22/2020,Perth Stadium,West Coast,Melbourne
+2020R0201,6/11/2020,MCG,Collingwood,Richmond
+2020R0202,6/12/2020,Kardinia Park,Geelong,Hawthorn
+2020R0203,6/13/2020,Gabba,Brisbane,Fremantle
+2020R0204,6/13/2020,Docklands,Carlton,Melbourne
+2020R0205,6/13/2020,Adelaide Oval,Port Adelaide,Adelaide
+2020R0206,6/13/2020,Carrara,Gold Coast,West Coast
+2020R0207,6/14/2020,Sydney Showground,Greater Western Sydney,North Melbourne
+2020R0208,6/14/2020,SCG,Sydney,Essendon
+2020R0209,6/14/2020,Docklands,St Kilda,Western Bulldogs
+2020R0301,6/18/2020,MCG,Richmond,Hawthorn
+2020R0302,6/19/2020,Docklands,Western Bulldogs,Greater Western Sydney
+2020R0303,6/20/2020,Docklands,North Melbourne,Sydney
+2020R0304,6/20/2020,MCG,Collingwood,St Kilda
+2020R0305,6/20/2020,Kardinia Park,Geelong,Carlton
+2020R0306,6/20/2020,Gabba,Brisbane,West Coast
+2020R0307,6/21/2020,Carrara,Gold Coast,Adelaide
+2020R0308,6/21/2020,Carrara,Fremantle,Port Adelaide
+2020R0401,6/25/2020,SCG,Sydney,Western Bulldogs
+2020R0402,6/26/2020,Sydney Showground,Greater Western Sydney,Collingwood
+2020R0403,6/27/2020,Carrara,Port Adelaide,West Coast
+2020R0404,6/27/2020,Docklands,St Kilda,Richmond
+2020R0405,6/27/2020,MCG,Essendon,Carlton
+2020R0406,6/27/2020,Carrara,Gold Coast,Fremantle
+2020R0407,6/28/2020,Gabba,Brisbane,Adelaide
+2020R0408,6/28/2020,MCG,Melbourne,Geelong
+2020R0409,6/28/2020,Docklands,Hawthorn,North Melbourne
+2020R0501,7/2/2020,Docklands,Carlton,St Kilda
+2020R0502,7/3/2020,MCG,Collingwood,Essendon
+2020R0503,7/4/2020,Carrara,West Coast,Sydney
+2020R0504,7/4/2020,Kardinia Park,Geelong,Gold Coast
+2020R0505,7/4/2020,Docklands,Western Bulldogs,North Melbourne
+2020R0506,7/4/2020,Gabba,Brisbane,Port Adelaide
+2020R0507,7/5/2020,Carrara,Adelaide,Fremantle
+2020R0508,7/5/2020,MCG,Melbourne,Richmond
+2020R0509,7/5/2020,Sydney Showground,Greater Western Sydney,Hawthorn
+2020R0601,7/9/2020,SCG,Geelong,Brisbane
+2020R0602,7/10/2020,Sydney Showground,Collingwood,Hawthorn
+2020R0603,7/11/2020,Carrara,Fremantle,St Kilda
+2020R0604,7/11/2020,Gabba,West Coast,Adelaide
+2020R0605,7/11/2020,Sydney Showground,Melbourne,Gold Coast
+2020R0606,7/11/2020,Carrara,Essendon,North Melbourne
+2020R0607,7/12/2020,Carrara,Port Adelaide,Greater Western Sydney
+2020R0608,7/12/2020,Gabba,Richmond,Sydney
+2020R0609,7/12/2020,Carrara,Carlton,Western Bulldogs
+2020R0701,7/16/2020,Perth Stadium,Geelong,Collingwood
+2020R0702,7/17/2020,Carrara,Essendon,Western Bulldogs
+2020R0703,7/18/2020,Sydney Showground,Greater Western Sydney,Brisbane
+2020R0704,7/18/2020,SCG,Sydney,Gold Coast
+2020R0705,7/18/2020,Carrara,Richmond,North Melbourne
+2020R0706,7/19/2020,Gabba,Carlton,Port Adelaide
+2020R0707,7/19/2020,Sydney Showground,Hawthorn,Melbourne
+2020R0708,7/19/2020,Perth Stadium,Fremantle,West Coast
+2020R0709,7/20/2020,Adelaide Oval,Adelaide,St Kilda
+2020R0801,7/23/2020,Carrara,Gold Coast,Western Bulldogs
+2020R0802,7/24/2020,Sydney Showground,Greater Western Sydney,Richmond
+2020R0803,7/25/2020,Gabba,North Melbourne,Carlton
+2020R0804,7/25/2020,SCG,Sydney,Hawthorn
+2020R0805,7/25/2020,Adelaide Oval,Port Adelaide,St Kilda
+2020R0806,7/26/2020,Adelaide Oval,Adelaide,Essendon
+2020R0807,7/26/2020,Perth Stadium,West Coast,Collingwood
+2020R0808,7/26/2020,Carrara,Melbourne,Brisbane
+2020R0809,7/27/2020,Perth Stadium,Fremantle,Geelong
+2020R0901,7/29/2020,Carrara,Western Bulldogs,Richmond
+2020R0902,7/30/2020,Gabba,Melbourne,Port Adelaide
+2020R0903,7/31/2020,Perth Stadium,Carlton,Hawthorn
+2020R0904,7/31/2020,Carrara,Essendon,Brisbane
+2020R0905,8/1/2020,Carrara,North Melbourne,Adelaide
+2020R0906,8/1/2020,Gabba,St Kilda,Sydney
+2020R0907,8/1/2020,Perth Stadium,West Coast,Geelong
+2020R0908,8/2/2020,Carrara,Gold Coast,Greater Western Sydney
+2020R0909,8/2/2020,Perth Stadium,Fremantle,Collingwood
+2020R1001,8/3/2020,Adelaide Oval,Port Adelaide,Western Bulldogs
+2020R1002,8/4/2020,Carrara,Richmond,Brisbane
+2020R1003,8/5/2020,Gabba,Geelong,North Melbourne
+2020R1004,8/5/2020,Adelaide Oval,Adelaide,Melbourne
+2020R1005,8/6/2020,Gabba,Collingwood,Sydney
+2020R1006,8/6/2020,Carrara,Gold Coast,St Kilda
+2020R1007,8/7/2020,Carrara,Essendon,Greater Western Sydney
+2020R1101,8/8/2020,Adelaide Oval,Port Adelaide,Richmond
+2020R1102,8/8/2020,Gabba,Brisbane,Western Bulldogs
+2020R1103,8/9/2020,Perth Stadium,West Coast,Carlton
+2020R1104,8/9/2020,Adelaide Oval,Melbourne,North Melbourne
+2020R1105,8/10/2020,Gabba,St Kilda,Geelong
+2020R1106,8/10/2020,Perth Stadium,Fremantle,Hawthorn
+2020R1107,8/11/2020,Adelaide Oval,Adelaide,Collingwood
+2020R1108,8/12/2020,Carrara,Gold Coast,Essendon
+2020R1201,8/13/2020,Perth Stadium,Sydney,Greater Western Sydney
+2020R1202,8/14/2020,Carrara,Geelong,Port Adelaide
+2020R1203,8/15/2020,Carrara,North Melbourne,Brisbane
+2020R1204,8/15/2020,Gabba,Melbourne,Collingwood
+2020R1205,8/15/2020,Perth Stadium,Fremantle,Carlton
+2020R1206,8/16/2020,Carrara,Western Bulldogs,Adelaide
+2020R1207,8/16/2020,Gabba,St Kilda,Essendon
+2020R1208,8/16/2020,Perth Stadium,West Coast,Hawthorn
+2020R1209,8/17/2020,Gabba,Richmond,Gold Coast
+2020R1301,8/21/2020,Marrara Oval,Gold Coast,Carlton
+2020R1302,8/22/2020,Carrara,Western Bulldogs,Melbourne
+2020R1303,8/22/2020,Adelaide Oval,Port Adelaide,Hawthorn
+2020R1304,8/22/2020,Marrara Oval,Essendon,Richmond
+2020R1305,8/22/2020,Perth Stadium,Fremantle,Sydney
+2020R1306,8/23/2020,Adelaide Oval,Adelaide,Geelong
+2020R1307,8/23/2020,Gabba,Brisbane,St Kilda
+2020R1308,8/23/2020,Perth Stadium,West Coast,Greater Western Sydney
+2020R1309,8/24/2020,Gabba,Collingwood,North Melbourne
+2020R1401,8/27/2020,Adelaide Oval,Hawthorn,Essendon
+2020R1402,8/27/2020,Carrara,Richmond,West Coast
+2020R1403,8/28/2020,Carrara,Western Bulldogs,Geelong
+2020R1404,8/29/2020,Adelaide Oval,Port Adelaide,Sydney
+2020R1405,8/29/2020,Perth Stadium,Fremantle,Greater Western Sydney
+2020R1406,8/29/2020,Traeger Park,Melbourne,St Kilda
+2020R1407,8/30/2020,Gabba,Carlton,Collingwood
+2020R1408,8/30/2020,Carrara,Gold Coast,North Melbourne
+2020R1501,9/1/2020,Adelaide Oval,Hawthorn,Adelaide
+2020R1502,9/1/2020,Gabba,West Coast,Essendon
+2020R1503,9/2/2020,Carrara,Richmond,Fremantle
+2020R1504,9/3/2020,Cazaly's Stadium,Sydney,Melbourne
+2020R1505,9/3/2020,Carrara,Greater Western Sydney,Carlton
+2020R1506,9/4/2020,Gabba,Brisbane,Collingwood
+2020R1601,9/5/2020,Carrara,North Melbourne,Port Adelaide
+2020R1602,9/6/2020,Carrara,St Kilda,Hawthorn
+2020R1603,9/6/2020,Gabba,Geelong,Essendon
+2020R1604,9/6/2020,Carrara,Western Bulldogs,West Coast
+2020R1605,9/7/2020,Cazaly's Stadium,Melbourne,Fremantle
+2020R1606,9/8/2020,Adelaide Oval,Adelaide,Greater Western Sydney
+2020R1607,9/8/2020,Carrara,Carlton,Sydney
+2020R1608,9/9/2020,Gabba,Brisbane,Gold Coast
+2020R1701,9/10/2020,Gabba,St Kilda,West Coast
+2020R1702,9/11/2020,Carrara,Geelong,Richmond
+2020R1703,9/12/2020,Carrara,North Melbourne,Fremantle
+2020R1704,9/12/2020,Adelaide Oval,Port Adelaide,Essendon
+2020R1705,9/12/2020,Gabba,Greater Western Sydney,Melbourne
+2020R1706,9/13/2020,Carrara,Carlton,Adelaide
+2020R1707,9/13/2020,Adelaide Oval,Hawthorn,Western Bulldogs
+2020R1708,9/13/2020,Cazaly's Stadium,Sydney,Brisbane
+2020R1709,9/14/2020,Gabba,Collingwood,Gold Coast
+2020R1801,9/17/2020,Carrara,North Melbourne,West Coast
+2020R1802,9/18/2020,Gabba,St Kilda,Greater Western Sydney
+2020R1803,9/19/2020,Carrara,Essendon,Melbourne
+2020R1804,9/19/2020,Adelaide Oval,Adelaide,Richmond
+2020R1805,9/19/2020,Gabba,Brisbane,Carlton
+2020R1806,9/20/2020,Adelaide Oval,Hawthorn,Gold Coast
+2020R1807,9/20/2020,Carrara,Sydney,Geelong
+2020R1808,9/20/2020,Cazaly's Stadium,Fremantle,Western Bulldogs
+2020R1809,9/21/2020,Gabba,Collingwood,Port Adelaide
+2020QF01,10/1/2020,Adelaide Oval,Port Adelaide,Geelong
+2020QF02,10/2/2020,Gabba,Brisbane,Richmond
+2020EF01,10/3/2020,Gabba,St Kilda,Western Bulldogs
+2020EF02,10/3/2020,Perth Stadium,West Coast,Collingwood
+2020SF01,10/9/2020,Carrara,Richmond,St Kilda
+2020SF02,10/10/2020,Gabba,Geelong,Collingwood
+2020PF01,10/16/2020,Adelaide Oval,Port Adelaide,Richmond
+2020PF02,10/17/2020,Gabba,Brisbane,Geelong
+2020GF01,10/24/2020,Gabba,Richmond,Geelong
+2021R0101,3/18/2021,MCG,Richmond,Carlton
+2021R0102,3/19/2021,MCG,Collingwood,Western Bulldogs
+2021R0103,3/20/2021,MCG,Melbourne,Fremantle
+2021R0104,3/20/2021,Adelaide Oval,Adelaide,Geelong
+2021R0105,3/20/2021,Docklands,Essendon,Hawthorn
+2021R0106,3/20/2021,Gabba,Brisbane,Sydney
+2021R0107,3/21/2021,Docklands,North Melbourne,Port Adelaide
+2021R0108,3/21/2021,Sydney Showground,Greater Western Sydney,St Kilda
+2021R0109,3/21/2021,Perth Stadium,West Coast,Gold Coast
+2021R0201,3/25/2021,MCG,Carlton,Collingwood
+2021R0202,3/26/2021,Kardinia Park,Geelong,Brisbane
+2021R0203,3/27/2021,SCG,Sydney,Adelaide
+2021R0204,3/27/2021,Adelaide Oval,Port Adelaide,Essendon
+2021R0205,3/27/2021,Docklands,St Kilda,Melbourne
+2021R0206,3/27/2021,Carrara,Gold Coast,North Melbourne
+2021R0207,3/28/2021,MCG,Hawthorn,Richmond
+2021R0208,3/28/2021,Docklands,Western Bulldogs,West Coast
+2021R0209,3/28/2021,Perth Stadium,Fremantle,Greater Western Sydney
+2021R0301,4/1/2021,Docklands,Collingwood,Brisbane
+2021R0302,4/2/2021,Docklands,North Melbourne,Western Bulldogs
+2021R0303,4/2/2021,Adelaide Oval,Adelaide,Gold Coast
+2021R0304,4/3/2021,MCG,Richmond,Sydney
+2021R0305,4/3/2021,Docklands,Essendon,St Kilda
+2021R0306,4/3/2021,Perth Stadium,West Coast,Port Adelaide
+2021R0307,4/4/2021,Docklands,Carlton,Fremantle
+2021R0308,4/4/2021,Manuka Oval,Greater Western Sydney,Melbourne
+2021R0309,4/5/2021,MCG,Geelong,Hawthorn
+2021R0401,4/8/2021,SCG,Sydney,Essendon
+2021R0402,4/9/2021,Adelaide Oval,Port Adelaide,Richmond
+2021R0403,4/10/2021,Eureka Stadium,Western Bulldogs,Brisbane
+2021R0404,4/10/2021,Docklands,St Kilda,West Coast
+2021R0405,4/10/2021,Carrara,Gold Coast,Carlton
+2021R0406,4/10/2021,MCG,Collingwood,Greater Western Sydney
+2021R0407,4/11/2021,Docklands,North Melbourne,Adelaide
+2021R0408,4/11/2021,MCG,Melbourne,Geelong
+2021R0409,4/11/2021,Perth Stadium,Fremantle,Hawthorn
+2021R0501,4/15/2021,Docklands,St Kilda,Richmond
+2021R0502,4/16/2021,Perth Stadium,West Coast,Collingwood
+2021R0503,4/17/2021,Docklands,Western Bulldogs,Gold Coast
+2021R0504,4/17/2021,SCG,Sydney,Greater Western Sydney
+2021R0505,4/17/2021,MCG,Carlton,Port Adelaide
+2021R0506,4/17/2021,Gabba,Brisbane,Essendon
+2021R0507,4/18/2021,Adelaide Oval,Adelaide,Fremantle
+2021R0508,4/18/2021,MCG,Hawthorn,Melbourne
+2021R0509,4/18/2021,Kardinia Park,Geelong,North Melbourne
+2021R0601,4/23/2021,Manuka Oval,Greater Western Sydney,Western Bulldogs
+2021R0602,4/24/2021,Kardinia Park,Geelong,West Coast
+2021R0603,4/24/2021,Carrara,Gold Coast,Sydney
+2021R0604,4/24/2021,Docklands,Carlton,Brisbane
+2021R0605,4/24/2021,MCG,Melbourne,Richmond
+2021R0606,4/24/2021,Perth Stadium,Fremantle,North Melbourne
+2021R0607,4/25/2021,York Park,Hawthorn,Adelaide
+2021R0608,4/25/2021,MCG,Collingwood,Essendon
+2021R0609,4/25/2021,Adelaide Oval,Port Adelaide,St Kilda
+2021R0701,4/30/2021,MCG,Richmond,Western Bulldogs
+2021R0702,5/1/2021,MCG,Collingwood,Gold Coast
+2021R0703,5/1/2021,Adelaide Oval,Adelaide,Greater Western Sydney
+2021R0704,5/1/2021,Docklands,St Kilda,Hawthorn
+2021R0705,5/1/2021,SCG,Sydney,Geelong
+2021R0706,5/1/2021,Gabba,Brisbane,Port Adelaide
+2021R0707,5/2/2021,Bellerive Oval,North Melbourne,Melbourne
+2021R0708,5/2/2021,MCG,Essendon,Carlton
+2021R0709,5/2/2021,Perth Stadium,West Coast,Fremantle
+2021R0801,5/7/2021,MCG,Richmond,Geelong
+2021R0802,5/8/2021,Carrara,Gold Coast,St Kilda
+2021R0803,5/8/2021,Sydney Showground,Greater Western Sydney,Essendon
+2021R0804,5/8/2021,Docklands,North Melbourne,Collingwood
+2021R0805,5/8/2021,MCG,Melbourne,Sydney
+2021R0806,5/8/2021,Adelaide Oval,Port Adelaide,Adelaide
+2021R0807,5/9/2021,MCG,Hawthorn,West Coast
+2021R0808,5/9/2021,Docklands,Western Bulldogs,Carlton
+2021R0809,5/9/2021,Gabba,Brisbane,Fremantle
+2021R0901,5/14/2021,Docklands,St Kilda,Geelong
+2021R0902,5/15/2021,SCG,Sydney,Collingwood
+2021R0903,5/15/2021,York Park,Hawthorn,North Melbourne
+2021R0904,5/15/2021,Carrara,Gold Coast,Brisbane
+2021R0905,5/15/2021,Docklands,Richmond,Greater Western Sydney
+2021R0906,5/15/2021,Adelaide Oval,Port Adelaide,Western Bulldogs
+2021R0907,5/16/2021,Docklands,Essendon,Fremantle
+2021R0908,5/16/2021,MCG,Melbourne,Carlton
+2021R0909,5/16/2021,Perth Stadium,West Coast,Adelaide
+2021R1001,5/21/2021,Gabba,Brisbane,Richmond
+2021R1002,5/22/2021,MCG,Carlton,Hawthorn
+2021R1003,5/22/2021,Kardinia Park,Geelong,Gold Coast
+2021R1004,5/22/2021,Adelaide Oval,Adelaide,Melbourne
+2021R1005,5/22/2021,Docklands,Western Bulldogs,St Kilda
+2021R1006,5/22/2021,Perth Stadium,Fremantle,Sydney
+2021R1007,5/23/2021,Sydney Showground,Greater Western Sydney,West Coast
+2021R1008,5/23/2021,MCG,Collingwood,Port Adelaide
+2021R1009,5/23/2021,Docklands,Essendon,North Melbourne
+2021R1101,5/28/2021,Docklands,Western Bulldogs,Melbourne
+2021R1102,5/29/2021,MCG,Collingwood,Geelong
+2021R1103,5/29/2021,Gabba,Brisbane,Greater Western Sydney
+2021R1104,5/29/2021,Docklands,St Kilda,North Melbourne
+2021R1105,5/29/2021,Perth Stadium,West Coast,Essendon
+2021R1106,5/29/2021,SCG,Gold Coast,Hawthorn
+2021R1107,5/30/2021,Sydney Showground,Richmond,Adelaide
+2021R1108,5/30/2021,SCG,Sydney,Carlton
+2021R1109,5/30/2021,Adelaide Oval,Port Adelaide,Fremantle
+2021R1201,6/4/2021,Sydney Showground,Melbourne,Brisbane
+2021R1202,6/5/2021,SCG,Sydney,St Kilda
+2021R1203,6/5/2021,Adelaide Oval,Adelaide,Collingwood
+2021R1204,6/5/2021,Perth Stadium,Essendon,Richmond
+2021R1205,6/6/2021,SCG,Carlton,West Coast
+2021R1206,6/6/2021,Perth Stadium,Fremantle,Western Bulldogs
+2021R1301,6/10/2021,Adelaide Oval,Port Adelaide,Geelong
+2021R1302,6/11/2021,SCG,Sydney,Hawthorn
+2021R1303,6/12/2021,Perth Stadium,Fremantle,Gold Coast
+2021R1304,6/12/2021,Cazaly's Stadium,St Kilda,Adelaide
+2021R1305,6/13/2021,Bellerive Oval,North Melbourne,Greater Western Sydney
+2021R1306,6/13/2021,Perth Stadium,West Coast,Richmond
+2021R1307,6/14/2021,SCG,Melbourne,Collingwood
+2021R1401,6/18/2021,Kardinia Park,Geelong,Western Bulldogs
+2021R1402,6/19/2021,Carrara,Gold Coast,Port Adelaide
+2021R1403,6/19/2021,Bellerive Oval,North Melbourne,Brisbane
+2021R1404,6/19/2021,Sydney Showground,Greater Western Sydney,Carlton
+2021R1405,6/20/2021,York Park,Hawthorn,Essendon
+2021R1501,6/24/2021,Gabba,Brisbane,Geelong
+2021R1502,6/25/2021,MCG,Richmond,St Kilda
+2021R1503,6/26/2021,Docklands,Collingwood,Fremantle
+2021R1504,6/26/2021,Bellerive Oval,North Melbourne,Gold Coast
+2021R1505,6/26/2021,Adelaide Oval,Port Adelaide,Sydney
+2021R1506,6/26/2021,MCG,Essendon,Melbourne
+2021R1507,6/27/2021,MCG,Greater Western Sydney,Hawthorn
+2021R1508,6/27/2021,Perth Stadium,West Coast,Western Bulldogs
+2021R1509,6/27/2021,Docklands,Carlton,Adelaide
+2021R1601,7/1/2021,Docklands,Gold Coast,Richmond
+2021R1602,7/2/2021,Kardinia Park,Geelong,Essendon
+2021R1603,7/3/2021,MCG,Melbourne,Greater Western Sydney
+2021R1604,7/3/2021,Adelaide Oval,Adelaide,Brisbane
+2021R1605,7/3/2021,MCG,Fremantle,Carlton
+2021R1606,7/3/2021,Docklands,Hawthorn,Port Adelaide
+2021R1607,7/4/2021,Kardinia Park,Sydney,West Coast
+2021R1608,7/4/2021,MCG,Collingwood,St Kilda
+2021R1609,7/4/2021,Docklands,Western Bulldogs,North Melbourne
+2021R1701,7/8/2021,Adelaide Oval,Port Adelaide,Melbourne
+2021R1702,7/9/2021,Docklands,Essendon,Adelaide
+2021R1703,7/10/2021,York Park,Hawthorn,Fremantle
+2021R1704,7/10/2021,MCG,Carlton,Geelong
+2021R1705,7/10/2021,Carrara,Brisbane,St Kilda
+2021R1706,7/11/2021,Eureka Stadium,Greater Western Sydney,Gold Coast
+2021R1707,7/11/2021,Docklands,Western Bulldogs,Sydney
+2021R1708,7/11/2021,MCG,Richmond,Collingwood
+2021R1709,7/12/2021,Perth Stadium,West Coast,North Melbourne
+2021R1801,7/15/2021,Perth Stadium,Fremantle,Geelong
+2021R1802,7/16/2021,Carrara,Richmond,Brisbane
+2021R1803,7/17/2021,Docklands,St Kilda,Port Adelaide
+2021R1804,7/17/2021,Carrara,Gold Coast,Western Bulldogs
+2021R1805,7/17/2021,MCG,Melbourne,Hawthorn
+2021R1806,7/18/2021,Carrara,North Melbourne,Essendon
+2021R1807,7/18/2021,MCG,Collingwood,Carlton
+2021R1808,7/18/2021,Adelaide Oval,Adelaide,West Coast
+2021R1809,7/18/2021,Carrara,Greater Western Sydney,Sydney
+2021R1901,7/23/2021,Docklands,Port Adelaide,Collingwood
+2021R1902,7/24/2021,Docklands,Carlton,North Melbourne
+2021R1903,7/24/2021,Gabba,Brisbane,Gold Coast
+2021R1904,7/24/2021,Perth Stadium,West Coast,St Kilda
+2021R1905,7/24/2021,MCG,Melbourne,Western Bulldogs
+2021R1906,7/24/2021,Docklands,Adelaide,Hawthorn
+2021R1907,7/25/2021,Carrara,Sydney,Fremantle
+2021R1908,7/25/2021,MCG,Geelong,Richmond
+2021R1909,7/25/2021,Carrara,Essendon,Greater Western Sydney
+2021R2001,7/30/2021,Docklands,St Kilda,Carlton
+2021R2002,7/31/2021,Eureka Stadium,Western Bulldogs,Adelaide
+2021R2003,7/31/2021,Bellerive Oval,North Melbourne,Geelong
+2021R2004,7/31/2021,MCG,Collingwood,West Coast
+2021R2005,8/1/2021,Docklands,Gold Coast,Melbourne
+2021R2006,8/1/2021,York Park,Hawthorn,Brisbane
+2021R2007,8/1/2021,MCG,Essendon,Sydney
+2021R2008,8/1/2021,Perth Stadium,Fremantle,Richmond
+2021R2009,8/1/2021,Docklands,Greater Western Sydney,Port Adelaide
+2021R2101,8/6/2021,Kardinia Park,Geelong,Greater Western Sydney
+2021R2102,8/7/2021,Docklands,Carlton,Gold Coast
+2021R2103,8/7/2021,MCG,Richmond,North Melbourne
+2021R2104,8/7/2021,Adelaide Oval,Adelaide,Port Adelaide
+2021R2105,8/7/2021,Docklands,St Kilda,Sydney
+2021R2106,8/8/2021,MCG,Hawthorn,Collingwood
+2021R2107,8/8/2021,Docklands,Western Bulldogs,Essendon
+2021R2108,8/8/2021,Perth Stadium,Fremantle,Brisbane
+2021R2109,8/9/2021,Perth Stadium,West Coast,Melbourne
+2021R2201,8/13/2021,Docklands,Greater Western Sydney,Richmond
+2021R2202,8/14/2021,York Park,Hawthorn,Western Bulldogs
+2021R2203,8/14/2021,Adelaide Oval,Port Adelaide,Carlton
+2021R2204,8/14/2021,Kardinia Park,Geelong,St Kilda
+2021R2205,8/14/2021,Gabba,Brisbane,Collingwood
+2021R2206,8/14/2021,Docklands,North Melbourne,Sydney
+2021R2207,8/15/2021,MCG,Melbourne,Adelaide
+2021R2208,8/15/2021,Kardinia Park,Gold Coast,Essendon
+2021R2209,8/15/2021,Perth Stadium,Fremantle,West Coast
+2021R2301,8/20/2021,Docklands,Western Bulldogs,Port Adelaide
+2021R2302,8/21/2021,MCG,Richmond,Hawthorn
+2021R2303,8/21/2021,Docklands,Sydney,Gold Coast
+2021R2304,8/21/2021,Gabba,Brisbane,West Coast
+2021R2305,8/21/2021,Kardinia Park,Geelong,Melbourne
+2021R2306,8/21/2021,Docklands,Carlton,Greater Western Sydney
+2021R2307,8/22/2021,Bellerive Oval,St Kilda,Fremantle
+2021R2308,8/22/2021,MCG,Essendon,Collingwood
+2021R2309,8/22/2021,Adelaide Oval,Adelaide,North Melbourne
+2021QF01,8/27/2021,Adelaide Oval,Port Adelaide,Geelong
+2021EF01,8/28/2021,York Park,Sydney,Greater Western Sydney
+2021QF02,8/28/2021,Adelaide Oval,Melbourne,Brisbane
+2021EF02,8/29/2021,York Park,Western Bulldogs,Essendon
+2021SF01,9/3/2021,Perth Stadium,Geelong,Greater Western Sydney
+2021SF02,9/4/2021,Gabba,Brisbane,Western Bulldogs
+2021PF01,9/10/2021,Perth Stadium,Melbourne,Geelong
+2021PF02,9/11/2021,Adelaide Oval,Port Adelaide,Western Bulldogs
+2021GF01,9/25/2021,Perth Stadium,Melbourne,Western Bulldogs
+2022R0101,3/16/2022,MCG,Melbourne,Western Bulldogs
+2022R0102,3/17/2022,MCG,Carlton,Richmond
+2022R0103,3/18/2022,Docklands,St Kilda,Collingwood
+2022R0104,3/19/2022,MCG,Geelong,Essendon
+2022R0105,3/19/2022,Stadium Australia,Greater Western Sydney,Sydney
+2022R0106,3/19/2022,Gabba,Brisbane,Port Adelaide
+2022R0107,3/20/2022,MCG,Hawthorn,North Melbourne
+2022R0108,3/20/2022,Adelaide Oval,Adelaide,Fremantle
+2022R0109,3/20/2022,Perth Stadium,West Coast,Gold Coast
+2022R0201,3/24/2022,Docklands,Western Bulldogs,Carlton
+2022R0202,3/25/2022,SCG,Sydney,Geelong
+2022R0203,3/26/2022,MCG,Collingwood,Adelaide
+2022R0204,3/26/2022,Docklands,Essendon,Brisbane
+2022R0205,3/26/2022,Adelaide Oval,Port Adelaide,Hawthorn
+2022R0206,3/26/2022,Carrara,Gold Coast,Melbourne
+2022R0207,3/27/2022,Docklands,North Melbourne,West Coast
+2022R0208,3/27/2022,MCG,Richmond,Greater Western Sydney
+2022R0209,3/27/2022,Perth Stadium,Fremantle,St Kilda
+2022R0301,3/31/2022,Docklands,Western Bulldogs,Sydney
+2022R0302,4/1/2022,MCG,Melbourne,Essendon
+2022R0303,4/1/2022,Adelaide Oval,Adelaide,Port Adelaide
+2022R0304,4/2/2022,Sydney Showground,Greater Western Sydney,Gold Coast
+2022R0305,4/2/2022,MCG,Collingwood,Geelong
+2022R0306,4/2/2022,Gabba,Brisbane,North Melbourne
+2022R0307,4/3/2022,MCG,Carlton,Hawthorn
+2022R0308,4/3/2022,Docklands,St Kilda,Richmond
+2022R0309,4/3/2022,Perth Stadium,West Coast,Fremantle
+2022R0401,4/7/2022,Adelaide Oval,Port Adelaide,Melbourne
+2022R0402,4/8/2022,Kardinia Park,Geelong,Brisbane
+2022R0403,4/9/2022,SCG,Sydney,North Melbourne
+2022R0404,4/9/2022,Docklands,Collingwood,West Coast
+2022R0405,4/9/2022,Perth Stadium,Fremantle,Greater Western Sydney
+2022R0406,4/9/2022,MCG,Richmond,Western Bulldogs
+2022R0407,4/10/2022,Docklands,Essendon,Adelaide
+2022R0408,4/10/2022,MCG,Hawthorn,St Kilda
+2022R0409,4/10/2022,Carrara,Gold Coast,Carlton
+2022R0501,4/14/2022,Gabba,Brisbane,Collingwood
+2022R0502,4/15/2022,Docklands,North Melbourne,Western Bulldogs
+2022R0503,4/15/2022,Perth Stadium,West Coast,Sydney
+2022R0504,4/16/2022,Docklands,St Kilda,Gold Coast
+2022R0505,4/16/2022,Adelaide Oval,Adelaide,Richmond
+2022R0506,4/16/2022,MCG,Melbourne,Greater Western Sydney
+2022R0507,4/17/2022,MCG,Carlton,Port Adelaide
+2022R0508,4/17/2022,Docklands,Essendon,Fremantle
+2022R0509,4/18/2022,MCG,Hawthorn,Geelong
+2022R0601,4/22/2022,Manuka Oval,Greater Western Sydney,St Kilda
+2022R0602,4/23/2022,Eureka Stadium,Western Bulldogs,Adelaide
+2022R0603,4/23/2022,Adelaide Oval,Port Adelaide,West Coast
+2022R0604,4/23/2022,Perth Stadium,Fremantle,Carlton
+2022R0605,4/24/2022,Bellerive Oval,North Melbourne,Geelong
+2022R0606,4/24/2022,Carrara,Gold Coast,Brisbane
+2022R0607,4/24/2022,MCG,Richmond,Melbourne
+2022R0608,4/25/2022,York Park,Hawthorn,Sydney
+2022R0609,4/25/2022,MCG,Essendon,Collingwood
+2022R0701,4/29/2022,Perth Stadium,West Coast,Richmond
+2022R0702,4/30/2022,Kardinia Park,Geelong,Fremantle
+2022R0703,4/30/2022,Adelaide Oval,Adelaide,Greater Western Sydney
+2022R0704,4/30/2022,MCG,Melbourne,Hawthorn
+2022R0705,4/30/2022,Docklands,Carlton,North Melbourne
+2022R0706,4/30/2022,Cazaly's Stadium,St Kilda,Port Adelaide
+2022R0707,5/1/2022,MCG,Collingwood,Gold Coast
+2022R0708,5/1/2022,Docklands,Western Bulldogs,Essendon
+2022R0709,5/1/2022,SCG,Sydney,Brisbane
+2022R0801,5/6/2022,Adelaide Oval,Port Adelaide,Western Bulldogs
+2022R0802,5/6/2022,Perth Stadium,Fremantle,North Melbourne
+2022R0803,5/7/2022,MCG,Richmond,Collingwood
+2022R0804,5/7/2022,SCG,Sydney,Gold Coast
+2022R0805,5/7/2022,Manuka Oval,Greater Western Sydney,Geelong
+2022R0806,5/7/2022,Docklands,Essendon,Hawthorn
+2022R0807,5/7/2022,Gabba,Brisbane,West Coast
+2022R0808,5/8/2022,MCG,Melbourne,St Kilda
+2022R0809,5/8/2022,Docklands,Carlton,Adelaide
+2022R0901,5/13/2022,Docklands,Collingwood,Western Bulldogs
+2022R0902,5/14/2022,MCG,Hawthorn,Richmond
+2022R0903,5/14/2022,Bellerive Oval,North Melbourne,Port Adelaide
+2022R0904,5/14/2022,Docklands,St Kilda,Geelong
+2022R0905,5/14/2022,SCG,Sydney,Essendon
+2022R0906,5/14/2022,Adelaide Oval,Adelaide,Brisbane
+2022R0907,5/15/2022,Carrara,Gold Coast,Fremantle
+2022R0908,5/15/2022,Sydney Showground,Greater Western Sydney,Carlton
+2022R0909,5/15/2022,Perth Stadium,West Coast,Melbourne
+2022R1001,5/20/2022,Docklands,Carlton,Sydney
+2022R1002,5/21/2022,Eureka Stadium,Western Bulldogs,Gold Coast
+2022R1003,5/21/2022,Kardinia Park,Geelong,Port Adelaide
+2022R1004,5/21/2022,Docklands,North Melbourne,Melbourne
+2022R1005,5/21/2022,Adelaide Oval,Adelaide,St Kilda
+2022R1006,5/21/2022,MCG,Richmond,Essendon
+2022R1007,5/22/2022,Sydney Showground,Greater Western Sydney,West Coast
+2022R1008,5/22/2022,York Park,Hawthorn,Brisbane
+2022R1009,5/22/2022,Perth Stadium,Fremantle,Collingwood
+2022R1101,5/27/2022,SCG,Sydney,Richmond
+2022R1102,5/28/2022,Kardinia Park,Geelong,Adelaide
+2022R1103,5/28/2022,Gabba,Brisbane,Greater Western Sydney
+2022R1104,5/28/2022,MCG,Melbourne,Fremantle
+2022R1105,5/28/2022,Perth Stadium,West Coast,Western Bulldogs
+2022R1106,5/28/2022,Marrara Oval,Gold Coast,Hawthorn
+2022R1107,5/29/2022,Docklands,St Kilda,North Melbourne
+2022R1108,5/29/2022,MCG,Collingwood,Carlton
+2022R1109,5/29/2022,Adelaide Oval,Port Adelaide,Essendon
+2022R1201,6/3/2022,Docklands,Western Bulldogs,Geelong
+2022R1202,6/4/2022,Adelaide Oval,Adelaide,West Coast
+2022R1203,6/4/2022,Marrara Oval,Gold Coast,North Melbourne
+2022R1204,6/4/2022,MCG,Melbourne,Sydney
+2022R1205,6/5/2022,MCG,Hawthorn,Collingwood
+2022R1206,6/5/2022,Perth Stadium,Fremantle,Brisbane
+2022R1301,6/9/2022,MCG,Richmond,Port Adelaide
+2022R1302,6/10/2022,MCG,Essendon,Carlton
+2022R1303,6/11/2022,Perth Stadium,Fremantle,Hawthorn
+2022R1304,6/11/2022,Gabba,Brisbane,St Kilda
+2022R1305,6/12/2022,Docklands,North Melbourne,Greater Western Sydney
+2022R1306,6/13/2022,MCG,Collingwood,Melbourne
+2022R1401,6/16/2022,MCG,Richmond,Carlton
+2022R1402,6/17/2022,Docklands,St Kilda,Essendon
+2022R1403,6/18/2022,Adelaide Oval,Port Adelaide,Sydney
+2022R1404,6/18/2022,Perth Stadium,West Coast,Geelong
+2022R1405,6/18/2022,Sydney Showground,Greater Western Sydney,Western Bulldogs
+2022R1406,6/19/2022,Carrara,Gold Coast,Adelaide
+2022R1501,6/23/2022,MCG,Melbourne,Brisbane
+2022R1502,6/24/2022,Docklands,Western Bulldogs,Hawthorn
+2022R1503,6/24/2022,Perth Stadium,West Coast,Essendon
+2022R1504,6/25/2022,Docklands,Carlton,Fremantle
+2022R1505,6/25/2022,MCG,Geelong,Richmond
+2022R1506,6/25/2022,SCG,Sydney,St Kilda
+2022R1507,6/26/2022,Bellerive Oval,North Melbourne,Adelaide
+2022R1508,6/26/2022,MCG,Collingwood,Greater Western Sydney
+2022R1509,6/26/2022,Adelaide Oval,Port Adelaide,Gold Coast
+2022R1601,6/30/2022,Gabba,Brisbane,Western Bulldogs
+2022R1602,7/1/2022,Docklands,Carlton,St Kilda
+2022R1603,7/2/2022,MCG,Essendon,Sydney
+2022R1604,7/2/2022,Adelaide Oval,Adelaide,Melbourne
+2022R1605,7/2/2022,Carrara,Gold Coast,Collingwood
+2022R1606,7/2/2022,Kardinia Park,Geelong,North Melbourne
+2022R1607,7/3/2022,MCG,Richmond,West Coast
+2022R1608,7/3/2022,Sydney Showground,Greater Western Sydney,Hawthorn
+2022R1609,7/3/2022,Perth Stadium,Fremantle,Port Adelaide
+2022R1701,7/7/2022,Kardinia Park,Geelong,Melbourne
+2022R1702,7/8/2022,SCG,Sydney,Western Bulldogs
+2022R1703,7/9/2022,MCG,Collingwood,North Melbourne
+2022R1704,7/9/2022,Carrara,Gold Coast,Richmond
+2022R1705,7/9/2022,Docklands,St Kilda,Fremantle
+2022R1706,7/9/2022,Adelaide Oval,Port Adelaide,Greater Western Sydney
+2022R1707,7/10/2022,Gabba,Brisbane,Essendon
+2022R1708,7/10/2022,Docklands,Hawthorn,Adelaide
+2022R1709,7/10/2022,Perth Stadium,West Coast,Carlton
+2022R1801,7/15/2022,Docklands,Western Bulldogs,St Kilda
+2022R1802,7/16/2022,Adelaide Oval,Adelaide,Collingwood
+2022R1803,7/16/2022,Manuka Oval,Greater Western Sydney,Brisbane
+2022R1804,7/16/2022,Docklands,North Melbourne,Richmond
+2022R1805,7/16/2022,MCG,Carlton,Geelong
+2022R1806,7/16/2022,Perth Stadium,Fremantle,Sydney
+2022R1807,7/17/2022,MCG,Hawthorn,West Coast
+2022R1808,7/17/2022,Traeger Park,Melbourne,Port Adelaide
+2022R1809,7/17/2022,Docklands,Essendon,Gold Coast
+2022R1901,7/22/2022,Docklands,Richmond,Fremantle
+2022R1902,7/23/2022,SCG,Sydney,Adelaide
+2022R1903,7/23/2022,Bellerive Oval,North Melbourne,Hawthorn
+2022R1904,7/23/2022,Adelaide Oval,Port Adelaide,Geelong
+2022R1905,7/23/2022,Gabba,Brisbane,Gold Coast
+2022R1906,7/23/2022,Docklands,Western Bulldogs,Melbourne
+2022R1907,7/24/2022,Docklands,Carlton,Greater Western Sydney
+2022R1908,7/24/2022,MCG,Collingwood,Essendon
+2022R1909,7/24/2022,Perth Stadium,West Coast,St Kilda
+2022R2001,7/29/2022,Perth Stadium,Fremantle,Melbourne
+2022R2002,7/30/2022,MCG,Collingwood,Port Adelaide
+2022R2003,7/30/2022,SCG,Sydney,Greater Western Sydney
+2022R2004,7/30/2022,Docklands,St Kilda,Hawthorn
+2022R2005,7/30/2022,Kardinia Park,Geelong,Western Bulldogs
+2022R2006,7/30/2022,Adelaide Oval,Adelaide,Carlton
+2022R2007,7/31/2022,Carrara,Gold Coast,West Coast
+2022R2008,7/31/2022,MCG,Richmond,Brisbane
+2022R2009,7/31/2022,Docklands,Essendon,North Melbourne
+2022R2101,8/5/2022,MCG,Melbourne,Collingwood
+2022R2102,8/6/2022,York Park,Hawthorn,Gold Coast
+2022R2103,8/6/2022,Sydney Showground,Greater Western Sydney,Essendon
+2022R2104,8/6/2022,Docklands,Western Bulldogs,Fremantle
+2022R2105,8/6/2022,Kardinia Park,Geelong,St Kilda
+2022R2106,8/6/2022,Adelaide Oval,Port Adelaide,Richmond
+2022R2107,8/7/2022,Docklands,North Melbourne,Sydney
+2022R2108,8/7/2022,Gabba,Brisbane,Carlton
+2022R2109,8/7/2022,Perth Stadium,West Coast,Adelaide
+2022R2201,8/12/2022,Docklands,St Kilda,Brisbane
+2022R2202,8/13/2022,Docklands,Western Bulldogs,Greater Western Sydney
+2022R2203,8/13/2022,Adelaide Oval,Adelaide,North Melbourne
+2022R2204,8/13/2022,Carrara,Gold Coast,Geelong
+2022R2205,8/13/2022,MCG,Melbourne,Carlton
+2022R2206,8/13/2022,Perth Stadium,Fremantle,West Coast
+2022R2207,8/14/2022,MCG,Richmond,Hawthorn
+2022R2208,8/14/2022,SCG,Sydney,Collingwood
+2022R2209,8/14/2022,Docklands,Essendon,Port Adelaide
+2022R2301,8/19/2022,Gabba,Brisbane,Melbourne
+2022R2302,8/20/2022,Manuka Oval,Greater Western Sydney,Fremantle
+2022R2303,8/20/2022,Docklands,North Melbourne,Gold Coast
+2022R2304,8/20/2022,Kardinia Park,Geelong,West Coast
+2022R2305,8/20/2022,MCG,Essendon,Richmond
+2022R2306,8/20/2022,Adelaide Oval,Port Adelaide,Adelaide
+2022R2307,8/21/2022,York Park,Hawthorn,Western Bulldogs
+2022R2308,8/21/2022,MCG,Carlton,Collingwood
+2022R2309,8/21/2022,Docklands,St Kilda,Sydney
+2022EF01,9/1/2022,Gabba,Brisbane,Richmond
+2022QF01,9/2/2022,MCG,Melbourne,Sydney
+2022EF02,9/3/2022,Perth Stadium,Fremantle,Western Bulldogs
+2022QF02,9/3/2022,MCG,Geelong,Collingwood
+2022SF01,9/9/2022,MCG,Melbourne,Brisbane
+2022SF02,9/10/2022,MCG,Collingwood,Fremantle
+2022PF01,9/16/2022,MCG,Geelong,Brisbane
+2022PF02,9/17/2022,SCG,Sydney,Collingwood
+2022GF01,9/24/2022,MCG,Geelong,Sydney
+2023R0101,3/16/2023,MCG,Richmond,Carlton
+2023R0102,3/17/2023,MCG,Geelong,Collingwood
+2023R0103,3/18/2023,Docklands,North Melbourne,West Coast
+2023R0104,3/18/2023,Adelaide Oval,Port Adelaide,Brisbane
+2023R0105,3/18/2023,MCG,Melbourne,Western Bulldogs
+2023R0106,3/18/2023,Carrara,Gold Coast,Sydney
+2023R0107,3/19/2023,Sydney Showground,Greater Western Sydney,Adelaide
+2023R0108,3/19/2023,MCG,Hawthorn,Essendon
+2023R0109,3/19/2023,Docklands,St Kilda,Fremantle
+2023R0201,3/23/2023,MCG,Carlton,Geelong
+2023R0202,3/24/2023,Gabba,Brisbane,Melbourne
+2023R0203,3/25/2023,MCG,Collingwood,Port Adelaide
+2023R0204,3/25/2023,Adelaide Oval,Adelaide,Richmond
+2023R0205,3/25/2023,Docklands,Western Bulldogs,St Kilda
+2023R0206,3/25/2023,Perth Stadium,Fremantle,North Melbourne
+2023R0207,3/26/2023,SCG,Sydney,Hawthorn
+2023R0208,3/26/2023,Docklands,Essendon,Gold Coast
+2023R0209,3/26/2023,Perth Stadium,West Coast,Greater Western Sydney
+2023R0301,3/30/2023,Docklands,Western Bulldogs,Brisbane
+2023R0302,3/31/2023,MCG,Collingwood,Richmond
+2023R0303,4/1/2023,York Park,Hawthorn,North Melbourne
+2023R0304,4/1/2023,Sydney Showground,Greater Western Sydney,Carlton
+2023R0305,4/1/2023,MCG,St Kilda,Essendon
+2023R0306,4/1/2023,Adelaide Oval,Port Adelaide,Adelaide
+2023R0307,4/2/2023,Carrara,Gold Coast,Geelong
+2023R0308,4/2/2023,MCG,Melbourne,Sydney
+2023R0309,4/2/2023,Perth Stadium,Fremantle,West Coast
+2023R0401,4/6/2023,Gabba,Brisbane,Collingwood
+2023R0402,4/7/2023,Docklands,North Melbourne,Carlton
+2023R0403,4/8/2023,Adelaide Oval,Adelaide,Fremantle
+2023R0404,4/8/2023,MCG,Richmond,Western Bulldogs
+2023R0405,4/8/2023,SCG,Sydney,Port Adelaide
+2023R0406,4/8/2023,Docklands,St Kilda,Gold Coast
+2023R0407,4/9/2023,Docklands,Essendon,Greater Western Sydney
+2023R0408,4/9/2023,Perth Stadium,West Coast,Melbourne
+2023R0409,4/10/2023,MCG,Geelong,Hawthorn
+2023R0501,4/13/2023,Adelaide Oval,Adelaide,Carlton
+2023R0502,4/14/2023,Norwood Oval,Fremantle,Gold Coast
+2023R0503,4/14/2023,Adelaide Oval,Richmond,Sydney
+2023R0504,4/15/2023,Summit Sports Park,Brisbane,North Melbourne
+2023R0505,4/15/2023,Adelaide Oval,Essendon,Melbourne
+2023R0506,4/15/2023,Adelaide Oval,Port Adelaide,Western Bulldogs
+2023R0507,4/16/2023,Adelaide Oval,Geelong,West Coast
+2023R0508,4/16/2023,Norwood Oval,Greater Western Sydney,Hawthorn
+2023R0509,4/16/2023,Adelaide Oval,Collingwood,St Kilda
+2023R0601,4/21/2023,Perth Stadium,Fremantle,Western Bulldogs
+2023R0602,4/22/2023,Adelaide Oval,Port Adelaide,West Coast
+2023R0603,4/22/2023,Manuka Oval,Greater Western Sydney,Brisbane
+2023R0604,4/22/2023,Kardinia Park,Geelong,Sydney
+2023R0605,4/23/2023,York Park,Hawthorn,Adelaide
+2023R0606,4/23/2023,Docklands,Carlton,St Kilda
+2023R0607,4/23/2023,Carrara,Gold Coast,North Melbourne
+2023R0608,4/24/2023,MCG,Melbourne,Richmond
+2023R0609,4/25/2023,MCG,Collingwood,Essendon
+2023R0701,4/28/2023,Docklands,St Kilda,Port Adelaide
+2023R0702,4/29/2023,Gabba,Brisbane,Fremantle
+2023R0703,4/29/2023,SCG,Sydney,Greater Western Sydney
+2023R0704,4/29/2023,Docklands,Western Bulldogs,Hawthorn
+2023R0705,4/29/2023,MCG,Melbourne,North Melbourne
+2023R0706,4/29/2023,Perth Stadium,West Coast,Carlton
+2023R0707,4/30/2023,MCG,Essendon,Geelong
+2023R0708,4/30/2023,Docklands,Richmond,Gold Coast
+2023R0709,4/30/2023,Adelaide Oval,Adelaide,Collingwood
+2023R0801,5/5/2023,Docklands,Carlton,Brisbane
+2023R0802,5/6/2023,MCG,Richmond,West Coast
+2023R0803,5/6/2023,Kardinia Park,Geelong,Adelaide
+2023R0804,5/6/2023,Carrara,Gold Coast,Melbourne
+2023R0805,5/6/2023,Perth Stadium,Fremantle,Hawthorn
+2023R0806,5/6/2023,Manuka Oval,Greater Western Sydney,Western Bulldogs
+2023R0807,5/7/2023,Adelaide Oval,Port Adelaide,Essendon
+2023R0808,5/7/2023,MCG,Collingwood,Sydney
+2023R0809,5/7/2023,Docklands,North Melbourne,St Kilda
+2023R0901,5/12/2023,MCG,Richmond,Geelong
+2023R0902,5/12/2023,Perth Stadium,West Coast,Gold Coast
+2023R0903,5/13/2023,SCG,Sydney,Fremantle
+2023R0904,5/13/2023,Bellerive Oval,North Melbourne,Port Adelaide
+2023R0905,5/13/2023,MCG,Hawthorn,Melbourne
+2023R0906,5/13/2023,Gabba,Brisbane,Essendon
+2023R0907,5/13/2023,Docklands,Carlton,Western Bulldogs
+2023R0908,5/14/2023,Adelaide Oval,Adelaide,St Kilda
+2023R0909,5/14/2023,MCG,Collingwood,Greater Western Sydney
+2023R1001,5/19/2023,Adelaide Oval,Port Adelaide,Melbourne
+2023R1002,5/20/2023,Docklands,North Melbourne,Sydney
+2023R1003,5/20/2023,Eureka Stadium,Western Bulldogs,Adelaide
+2023R1004,5/20/2023,Perth Stadium,Fremantle,Geelong
+2023R1005,5/20/2023,Gabba,Brisbane,Gold Coast
+2023R1006,5/20/2023,MCG,Essendon,Richmond
+2023R1007,5/21/2023,York Park,Hawthorn,West Coast
+2023R1008,5/21/2023,MCG,Carlton,Collingwood
+2023R1009,5/21/2023,Sydney Showground,Greater Western Sydney,St Kilda
+2023R1101,5/26/2023,SCG,Sydney,Carlton
+2023R1102,5/27/2023,Docklands,St Kilda,Hawthorn
+2023R1103,5/27/2023,MCG,Melbourne,Fremantle
+2023R1104,5/27/2023,Kardinia Park,Geelong,Greater Western Sydney
+2023R1105,5/27/2023,Marrara Oval,Gold Coast,Western Bulldogs
+2023R1106,5/27/2023,Perth Stadium,West Coast,Essendon
+2023R1107,5/28/2023,MCG,Richmond,Port Adelaide
+2023R1108,5/28/2023,Docklands,Collingwood,North Melbourne
+2023R1109,5/28/2023,Adelaide Oval,Adelaide,Brisbane
+2023R1201,6/2/2023,MCG,Melbourne,Carlton
+2023R1202,6/3/2023,Adelaide Oval,Port Adelaide,Hawthorn
+2023R1203,6/3/2023,Perth Stadium,West Coast,Collingwood
+2023R1204,6/3/2023,Docklands,Western Bulldogs,Geelong
+2023R1205,6/3/2023,Marrara Oval,Gold Coast,Adelaide
+2023R1206,6/4/2023,Sydney Showground,Greater Western Sydney,Richmond
+2023R1207,6/4/2023,Docklands,Essendon,North Melbourne
+2023R1301,6/8/2023,SCG,Sydney,St Kilda
+2023R1302,6/9/2023,Docklands,Western Bulldogs,Port Adelaide
+2023R1303,6/10/2023,MCG,Hawthorn,Brisbane
+2023R1304,6/10/2023,Adelaide Oval,Adelaide,West Coast
+2023R1305,6/10/2023,Perth Stadium,Fremantle,Richmond
+2023R1306,6/11/2023,Bellerive Oval,North Melbourne,Greater Western Sydney
+2023R1307,6/11/2023,MCG,Carlton,Essendon
+2023R1308,6/12/2023,MCG,Melbourne,Collingwood
+2023R1401,6/15/2023,Adelaide Oval,Port Adelaide,Geelong
+2023R1402,6/16/2023,Gabba,Brisbane,Sydney
+2023R1403,6/17/2023,Sydney Showground,Greater Western Sydney,Fremantle
+2023R1404,6/17/2023,MCG,Richmond,St Kilda
+2023R1405,6/18/2023,MCG,Carlton,Gold Coast
+2023R1406,6/18/2023,Docklands,North Melbourne,Western Bulldogs
+2023R1501,6/22/2023,Kardinia Park,Geelong,Melbourne
+2023R1502,6/23/2023,Docklands,St Kilda,Brisbane
+2023R1503,6/24/2023,SCG,Sydney,West Coast
+2023R1504,6/24/2023,Perth Stadium,Fremantle,Essendon
+2023R1505,6/25/2023,MCG,Collingwood,Adelaide
+2023R1506,6/25/2023,Carrara,Gold Coast,Hawthorn
+2023R1601,6/29/2023,Gabba,Brisbane,Richmond
+2023R1602,6/30/2023,SCG,Sydney,Geelong
+2023R1603,7/1/2023,Adelaide Oval,Adelaide,North Melbourne
+2023R1604,7/1/2023,Docklands,Western Bulldogs,Fremantle
+2023R1605,7/1/2023,Carrara,Gold Coast,Collingwood
+2023R1606,7/1/2023,MCG,Essendon,Port Adelaide
+2023R1607,7/2/2023,MCG,Hawthorn,Carlton
+2023R1608,7/2/2023,Traeger Park,Melbourne,Greater Western Sydney
+2023R1609,7/2/2023,Perth Stadium,West Coast,St Kilda
+2023R1701,7/6/2023,MCG,Richmond,Sydney
+2023R1702,7/7/2023,Docklands,Western Bulldogs,Collingwood
+2023R1703,7/8/2023,Gabba,Brisbane,West Coast
+2023R1704,7/8/2023,Sydney Showground,Greater Western Sydney,Hawthorn
+2023R1705,7/8/2023,Docklands,St Kilda,Melbourne
+2023R1706,7/8/2023,Adelaide Oval,Port Adelaide,Gold Coast
+2023R1707,7/9/2023,Kardinia Park,Geelong,North Melbourne
+2023R1708,7/9/2023,Docklands,Essendon,Adelaide
+2023R1709,7/9/2023,Perth Stadium,Fremantle,Carlton
+2023R1801,7/13/2023,SCG,Sydney,Western Bulldogs
+2023R1802,7/14/2023,MCG,Melbourne,Brisbane
+2023R1803,7/15/2023,MCG,Collingwood,Fremantle
+2023R1804,7/15/2023,Carrara,Gold Coast,St Kilda
+2023R1805,7/15/2023,Docklands,Carlton,Port Adelaide
+2023R1806,7/15/2023,Kardinia Park,Geelong,Essendon
+2023R1807,7/15/2023,Adelaide Oval,Adelaide,Greater Western Sydney
+2023R1808,7/16/2023,Docklands,North Melbourne,Hawthorn
+2023R1809,7/16/2023,Perth Stadium,West Coast,Richmond
+2023R1901,7/21/2023,Docklands,Essendon,Western Bulldogs
+2023R1902,7/22/2023,MCG,Richmond,Hawthorn
+2023R1903,7/22/2023,Docklands,Carlton,West Coast
+2023R1904,7/22/2023,Gabba,Brisbane,Geelong
+2023R1905,7/22/2023,Perth Stadium,Fremantle,Sydney
+2023R1906,7/22/2023,Adelaide Oval,Port Adelaide,Collingwood
+2023R1907,7/23/2023,Manuka Oval,Greater Western Sydney,Gold Coast
+2023R1908,7/23/2023,MCG,Melbourne,Adelaide
+2023R1909,7/23/2023,Docklands,St Kilda,North Melbourne
+2023R2001,7/28/2023,MCG,Collingwood,Carlton
+2023R2002,7/29/2023,Eureka Stadium,Western Bulldogs,Greater Western Sydney
+2023R2003,7/29/2023,Kardinia Park,Geelong,Fremantle
+2023R2004,7/29/2023,Carrara,Gold Coast,Brisbane
+2023R2005,7/29/2023,Docklands,Essendon,Sydney
+2023R2006,7/29/2023,Adelaide Oval,Adelaide,Port Adelaide
+2023R2007,7/30/2023,Docklands,Hawthorn,St Kilda
+2023R2008,7/30/2023,MCG,Richmond,Melbourne
+2023R2009,7/30/2023,Perth Stadium,West Coast,North Melbourne
+2023R2101,8/4/2023,Docklands,Western Bulldogs,Richmond
+2023R2102,8/5/2023,Docklands,Essendon,West Coast
+2023R2103,8/5/2023,Adelaide Oval,Adelaide,Gold Coast
+2023R2104,8/5/2023,MCG,Hawthorn,Collingwood
+2023R2105,8/5/2023,Kardinia Park,Geelong,Port Adelaide
+2023R2106,8/5/2023,Sydney Showground,Greater Western Sydney,Sydney
+2023R2107,8/6/2023,Bellerive Oval,North Melbourne,Melbourne
+2023R2108,8/6/2023,Docklands,St Kilda,Carlton
+2023R2109,8/6/2023,Perth Stadium,Fremantle,Brisbane
+2023R2201,8/11/2023,MCG,Collingwood,Geelong
+2023R2202,8/12/2023,Docklands,North Melbourne,Essendon
+2023R2203,8/12/2023,SCG,Sydney,Gold Coast
+2023R2204,8/12/2023,Gabba,Brisbane,Adelaide
+2023R2205,8/12/2023,MCG,Carlton,Melbourne
+2023R2206,8/12/2023,Perth Stadium,West Coast,Fremantle
+2023R2207,8/13/2023,York Park,Hawthorn,Western Bulldogs
+2023R2208,8/13/2023,Docklands,St Kilda,Richmond
+2023R2209,8/13/2023,Adelaide Oval,Port Adelaide,Greater Western Sydney
+2023R2301,8/18/2023,Docklands,Collingwood,Brisbane
+2023R2302,8/19/2023,MCG,Richmond,North Melbourne
+2023R2303,8/19/2023,Carrara,Gold Coast,Carlton
+2023R2304,8/19/2023,Sydney Showground,Greater Western Sydney,Essendon
+2023R2305,8/19/2023,Docklands,St Kilda,Geelong
+2023R2306,8/19/2023,Adelaide Oval,Adelaide,Sydney
+2023R2307,8/20/2023,Docklands,Western Bulldogs,West Coast
+2023R2308,8/20/2023,MCG,Melbourne,Hawthorn
+2023R2309,8/20/2023,Perth Stadium,Fremantle,Port Adelaide
+2023R2401,8/25/2023,MCG,Essendon,Collingwood
+2023R2402,8/26/2023,MCG,Hawthorn,Fremantle
+2023R2403,8/26/2023,Bellerive Oval,North Melbourne,Gold Coast
+2023R2404,8/26/2023,Gabba,Brisbane,St Kilda
+2023R2405,8/26/2023,Kardinia Park,Geelong,Western Bulldogs
+2023R2406,8/26/2023,Perth Stadium,West Coast,Adelaide
+2023R2407,8/27/2023,Adelaide Oval,Port Adelaide,Richmond
+2023R2408,8/27/2023,SCG,Sydney,Melbourne
+2023R2409,8/27/2023,Docklands,Carlton,Greater Western Sydney
+2023QF01,9/7/2023,MCG,Collingwood,Melbourne
+2023EF01,9/8/2023,MCG,Carlton,Sydney
+2023EF02,9/9/2023,MCG,St Kilda,Greater Western Sydney
+2023QF02,9/9/2023,Gabba,Brisbane,Port Adelaide
+2023SF01,9/15/2023,MCG,Melbourne,Carlton
+2023SF02,9/16/2023,Adelaide Oval,Port Adelaide,Greater Western Sydney
+2023PF01,9/22/2023,MCG,Collingwood,Greater Western Sydney
+2023PF02,9/23/2023,Gabba,Brisbane,Carlton
+2023GF01,9/30/2023,MCG,Collingwood,Brisbane
+2024OOR,3/7/2024,SCG,Sydney,Melbourne
+2024OR01,3/8/2024,Gabba,Brisbane,Carlton
+2024OR02,3/9/2024,Carrara,Gold Coast,Richmond
+2024OR03,3/9/2024,Sydney Showground,Greater Western Sydney,Collingwood
+2024OR01,3/14/2024,MCG,Carlton,Richmond
+2024OR02,3/15/2024,MCG,Collingwood,Sydney
+2024OR03,3/16/2024,MCG,Essendon,Hawthorn
+2024OR04,3/16/2024,Sydney Showground,Greater Western Sydney,North Melbourne
+2024OR05,3/16/2024,Kardinia Park,Geelong,St Kilda
+2024OR06,3/16/2024,Carrara,Gold Coast,Adelaide
+2024OR07,3/17/2024,MCG,Melbourne,Western Bulldogs
+2024OR08,3/17/2024,Adelaide Oval,Port Adelaide,West Coast
+2024OR09,3/17/2024,Perth Stadium,Fremantle,Brisbane
+2024R0101,3/21/2024,MCG,St Kilda,Collingwood
+2024R0102,3/22/2024,Adelaide Oval,Adelaide,Geelong
+2024R0103,3/23/2024,Docklands,North Melbourne,Fremantle
+2024R0104,3/23/2024,MCG,Hawthorn,Melbourne
+2024R0105,3/23/2024,SCG,Sydney,Essendon
+2024R0106,3/24/2024,Eureka Stadium,Western Bulldogs,Gold Coast
+2024R0107,3/24/2024,MCG,Richmond,Port Adelaide
+2024R0108,3/24/2024,Perth Stadium,West Coast,Greater Western Sydney
+2024R0201,3/28/2024,Gabba,Brisbane,Collingwood
+2024R0202,3/29/2024,Docklands,North Melbourne,Carlton
+2024R0203,3/29/2024,Perth Stadium,Fremantle,Adelaide
+2024R0204,3/30/2024,Docklands,Essendon,St Kilda
+2024R0205,3/30/2024,Adelaide Oval,Port Adelaide,Melbourne
+2024R0206,3/31/2024,Docklands,Western Bulldogs,West Coast
+2024R0207,3/31/2024,MCG,Richmond,Sydney
+2024R0208,4/1/2024,MCG,Hawthorn,Geelong
+2024R0301,4/4/2024,Adelaide Oval,Adelaide,Melbourne
+2024R0302,4/5/2024,Norwood Oval,Brisbane,North Melbourne
+2024R0303,4/5/2024,Adelaide Oval,Port Adelaide,Essendon
+2024R0304,4/6/2024,Summit Sports Park,West Coast,Sydney
+2024R0305,4/6/2024,Adelaide Oval,Fremantle,Carlton
+2024R0306,4/6/2024,Adelaide Oval,Western Bulldogs,Geelong
+2024R0307,4/7/2024,Summit Sports Park,Gold Coast,Greater Western Sydney
+2024R0308,4/7/2024,Norwood Oval,Richmond,St Kilda
+2024R0309,4/7/2024,Adelaide Oval,Collingwood,Hawthorn
+2024R0401,4/11/2024,MCG,Melbourne,Brisbane
+2024R0402,4/12/2024,Docklands,Western Bulldogs,Essendon
+2024R0403,4/13/2024,Manuka Oval,Greater Western Sydney,St Kilda
+2024R0404,4/13/2024,Docklands,Carlton,Adelaide
+2024R0405,4/13/2024,Adelaide Oval,Port Adelaide,Fremantle
+2024R0406,4/13/2024,Carrara,Gold Coast,Hawthorn
+2024R0407,4/14/2024,Kardinia Park,Geelong,North Melbourne
+2024R0408,4/14/2024,Perth Stadium,West Coast,Richmond
+2024R0501,4/18/2024,Docklands,St Kilda,Western Bulldogs
+2024R0502,4/19/2024,Adelaide Oval,Adelaide,Essendon
+2024R0503,4/20/2024,MCG,Collingwood,Port Adelaide
+2024R0504,4/20/2024,Docklands,Carlton,Greater Western Sydney
+2024R0505,4/20/2024,Gabba,Brisbane,Geelong
+2024R0506,4/20/2024,Perth Stadium,West Coast,Fremantle
+2024R0507,4/21/2024,SCG,Sydney,Gold Coast
+2024R0508,4/21/2024,Docklands,North Melbourne,Hawthorn
+2024R0601,4/24/2024,MCG,Richmond,Melbourne
+2024R0602,4/25/2024,MCG,Essendon,Collingwood
+2024R0603,4/25/2024,Manuka Oval,Greater Western Sydney,Brisbane
+2024R0604,4/26/2024,Adelaide Oval,Port Adelaide,St Kilda
+2024R0605,4/27/2024,Bellerive Oval,North Melbourne,Adelaide
+2024R0606,4/27/2024,MCG,Geelong,Carlton
+2024R0607,4/27/2024,Perth Stadium,Fremantle,Western Bulldogs
+2024R0608,4/28/2024,Carrara,Gold Coast,West Coast
+2024R0609,4/28/2024,MCG,Hawthorn,Sydney
+2024R0701,5/2/2024,Adelaide Oval,Adelaide,Port Adelaide
+2024R0702,5/3/2024,MCG,Carlton,Collingwood
+2024R0703,5/4/2024,SCG,Sydney,Greater Western Sydney
+2024R0704,5/4/2024,Docklands,St Kilda,North Melbourne
+2024R0705,5/4/2024,MCG,Melbourne,Geelong
+2024R0706,5/4/2024,Perth Stadium,West Coast,Essendon
+2024R0707,5/5/2024,MCG,Richmond,Fremantle
+2024R0708,5/5/2024,Docklands,Western Bulldogs,Hawthorn
+2024R0709,5/5/2024,Gabba,Brisbane,Gold Coast
+2024R0801,5/9/2024,MCG,Carlton,Melbourne
+2024R0802,5/10/2024,Kardinia Park,Geelong,Port Adelaide
+2024R0803,5/10/2024,Perth Stadium,Fremantle,Sydney
+2024R0804,5/11/2024,York Park,Hawthorn,St Kilda
+2024R0805,5/11/2024,Docklands,Essendon,Greater Western Sydney
+2024R0806,5/11/2024,Marrara Oval,Gold Coast,North Melbourne
+2024R0807,5/11/2024,MCG,Richmond,Western Bulldogs
+2024R0808,5/12/2024,Docklands,Collingwood,West Coast
+2024R0809,5/12/2024,Adelaide Oval,Adelaide,Brisbane
+2024R0901,5/16/2024,Marrara Oval,Gold Coast,Geelong
+2024R0902,5/17/2024,SCG,Sydney,Carlton
+2024R0903,5/18/2024,MCG,Collingwood,Adelaide
+2024R0904,5/18/2024,Sydney Showground,Greater Western Sydney,Western Bulldogs
+2024R0905,5/18/2024,Docklands,St Kilda,Fremantle
+2024R0906,5/18/2024,Gabba,Brisbane,Richmond
+2024R0907,5/19/2024,Docklands,Essendon,North Melbourne
+2024R0908,5/19/2024,Adelaide Oval,Port Adelaide,Hawthorn
+2024R0909,5/19/2024,Perth Stadium,West Coast,Melbourne
+2024R1001,5/23/2024,Docklands,Western Bulldogs,Sydney
+2024R1002,5/24/2024,Perth Stadium,Fremantle,Collingwood
+2024R1003,5/25/2024,Docklands,Carlton,Gold Coast
+2024R1004,5/25/2024,Bellerive Oval,North Melbourne,Port Adelaide
+2024R1005,5/25/2024,Kardinia Park,Geelong,Greater Western Sydney
+2024R1006,5/25/2024,MCG,Richmond,Essendon
+2024R1007,5/26/2024,Docklands,Hawthorn,Brisbane
+2024R1008,5/26/2024,MCG,Melbourne,St Kilda
+2024R1009,5/26/2024,Adelaide Oval,Adelaide,West Coast
+2024R1101,5/30/2024,Adelaide Oval,Port Adelaide,Carlton
+2024R1102,5/31/2024,Docklands,Collingwood,Western Bulldogs
+2024R1103,6/1/2024,MCG,Hawthorn,Adelaide
+2024R1104,6/1/2024,Perth Stadium,West Coast,St Kilda
+2024R1105,6/1/2024,Kardinia Park,Geelong,Richmond
+2024R1106,6/2/2024,Traeger Park,Melbourne,Fremantle
+2024R1107,6/2/2024,Carrara,Gold Coast,Essendon
+2024R1201,6/6/2024,Adelaide Oval,Adelaide,Richmond
+2024R1202,6/7/2024,Docklands,Western Bulldogs,Brisbane
+2024R1203,6/8/2024,York Park,Hawthorn,Greater Western Sydney
+2024R1204,6/8/2024,Perth Stadium,West Coast,North Melbourne
+2024R1205,6/8/2024,Docklands,St Kilda,Gold Coast
+2024R1206,6/9/2024,SCG,Sydney,Geelong
+2024R1207,6/9/2024,MCG,Essendon,Carlton
+2024R1208,6/10/2024,MCG,Collingwood,Melbourne
+2024R1301,6/14/2024,Gabba,Brisbane,St Kilda
+2024R1302,6/15/2024,Docklands,Western Bulldogs,Fremantle
+2024R1303,6/15/2024,MCG,Richmond,Hawthorn
+2024R1304,6/15/2024,Adelaide Oval,Adelaide,Sydney
+2024R1305,6/16/2024,Docklands,North Melbourne,Collingwood
+2024R1306,6/16/2024,Sydney Showground,Greater Western Sydney,Port Adelaide
+2024R1401,6/21/2024,MCG,Carlton,Geelong
+2024R1402,6/22/2024,Adelaide Oval,Port Adelaide,Brisbane
+2024R1403,6/22/2024,Sydney Showground,Greater Western Sydney,Sydney
+2024R1404,6/22/2024,MCG,Melbourne,North Melbourne
+2024R1405,6/23/2024,Docklands,Essendon,West Coast
+2024R1406,6/23/2024,Perth Stadium,Fremantle,Gold Coast
+2024R1501,6/28/2024,Gabba,Brisbane,Melbourne
+2024R1502,6/29/2024,Docklands,North Melbourne,Western Bulldogs
+2024R1503,6/29/2024,SCG,Sydney,Fremantle
+2024R1504,6/29/2024,Carrara,Gold Coast,Collingwood
+2024R1505,6/29/2024,Adelaide Oval,Adelaide,Greater Western Sydney
+2024R1506,6/29/2024,MCG,Geelong,Essendon
+2024R1507,6/30/2024,Docklands,St Kilda,Port Adelaide
+2024R1508,6/30/2024,MCG,Richmond,Carlton
+2024R1509,6/30/2024,Perth Stadium,West Coast,Hawthorn
+2024R1601,7/5/2024,MCG,Collingwood,Essendon
+2024R1602,7/6/2024,Adelaide Oval,Port Adelaide,Western Bulldogs
+2024R1603,7/6/2024,Docklands,North Melbourne,Gold Coast
+2024R1604,7/6/2024,Kardinia Park,Geelong,Hawthorn
+2024R1605,7/6/2024,Sydney Showground,Greater Western Sydney,Carlton
+2024R1606,7/6/2024,Perth Stadium,Fremantle,Richmond
+2024R1607,7/7/2024,MCG,Melbourne,West Coast
+2024R1608,7/7/2024,Docklands,St Kilda,Sydney
+2024R1609,7/7/2024,Gabba,Brisbane,Adelaide
+2024R1701,7/12/2024,MCG,Collingwood,Geelong
+2024R1702,7/13/2024,York Park,Hawthorn,Fremantle
+2024R1703,7/13/2024,SCG,Sydney,North Melbourne
+2024R1704,7/13/2024,Docklands,Western Bulldogs,Carlton
+2024R1705,7/13/2024,Adelaide Oval,Adelaide,St Kilda
+2024R1706,7/13/2024,MCG,Melbourne,Essendon
+2024R1707,7/14/2024,Carrara,Gold Coast,Port Adelaide
+2024R1708,7/14/2024,MCG,Richmond,Greater Western Sydney
+2024R1709,7/14/2024,Perth Stadium,West Coast,Brisbane
+2024R1801,7/19/2024,Docklands,Essendon,Adelaide
+2024R1802,7/20/2024,Docklands,St Kilda,West Coast
+2024R1803,7/20/2024,Sydney Showground,Greater Western Sydney,Gold Coast
+2024R1804,7/20/2024,MCG,Hawthorn,Collingwood
+2024R1805,7/20/2024,Adelaide Oval,Port Adelaide,Richmond
+2024R1806,7/20/2024,Kardinia Park,Geelong,Western Bulldogs
+2024R1807,7/21/2024,Gabba,Brisbane,Sydney
+2024R1808,7/21/2024,Perth Stadium,Fremantle,Melbourne
+2024R1809,7/21/2024,Docklands,Carlton,North Melbourne
+2024R1901,7/26/2024,Docklands,Carlton,Port Adelaide
+2024R1902,7/27/2024,Bellerive Oval,North Melbourne,Geelong
+2024R1903,7/27/2024,Docklands,St Kilda,Essendon
+2024R1904,7/27/2024,Carrara,Gold Coast,Brisbane
+2024R1905,7/27/2024,MCG,Melbourne,Greater Western Sydney
+2024R1906,7/27/2024,Perth Stadium,Fremantle,West Coast
+2024R1907,7/28/2024,MCG,Collingwood,Richmond
+2024R1908,7/28/2024,SCG,Sydney,Western Bulldogs
+2024R1909,7/28/2024,Adelaide Oval,Adelaide,Hawthorn
+2024R2001,8/2/2024,Docklands,Western Bulldogs,Melbourne
+2024R2002,8/2/2024,Perth Stadium,West Coast,Gold Coast
+2024R2003,8/3/2024,Docklands,North Melbourne,Richmond
+2024R2004,8/3/2024,Kardinia Park,Geelong,Adelaide
+2024R2005,8/3/2024,Adelaide Oval,Port Adelaide,Sydney
+2024R2006,8/3/2024,MCG,Collingwood,Carlton
+2024R2007,8/4/2024,Manuka Oval,Greater Western Sydney,Hawthorn
+2024R2008,8/4/2024,MCG,Essendon,Fremantle
+2024R2009,8/4/2024,Docklands,St Kilda,Brisbane
+2024R2101,8/9/2024,SCG,Sydney,Collingwood
+2024R2102,8/10/2024,Bellerive Oval,North Melbourne,West Coast
+2024R2103,8/10/2024,Gabba,Brisbane,Greater Western Sydney
+2024R2104,8/10/2024,Perth Stadium,Fremantle,Geelong
+2024R2105,8/10/2024,Docklands,Essendon,Gold Coast
+2024R2106,8/10/2024,MCG,Melbourne,Port Adelaide
+2024R2107,8/11/2024,MCG,Carlton,Hawthorn
+2024R2108,8/11/2024,Docklands,Richmond,St Kilda
+2024R2109,8/11/2024,Adelaide Oval,Adelaide,Western Bulldogs
+2024R2201,8/16/2024,Docklands,Essendon,Sydney
+2024R2202,8/17/2024,Sydney Showground,Greater Western Sydney,Fremantle
+2024R2203,8/17/2024,Carrara,Gold Coast,Melbourne
+2024R2204,8/17/2024,MCG,Collingwood,Brisbane
+2024R2205,8/17/2024,Adelaide Oval,Port Adelaide,Adelaide
+2024R2206,8/17/2024,Docklands,St Kilda,Geelong
+2024R2207,8/18/2024,Docklands,Western Bulldogs,North Melbourne
+2024R2208,8/18/2024,MCG,Hawthorn,Richmond
+2024R2209,8/18/2024,Perth Stadium,West Coast,Carlton
+2024R2301,8/23/2024,MCG,Melbourne,Collingwood
+2024R2302,8/24/2024,York Park,Hawthorn,North Melbourne
+2024R2303,8/24/2024,Kardinia Park,Geelong,West Coast
+2024R2304,8/24/2024,MCG,Richmond,Gold Coast
+2024R2305,8/24/2024,Gabba,Brisbane,Essendon
+2024R2306,8/24/2024,SCG,Sydney,Adelaide
+2024R2307,8/25/2024,Eureka Stadium,Western Bulldogs,Greater Western Sydney
+2024R2308,8/25/2024,Docklands,Carlton,St Kilda
+2024R2309,8/25/2024,Perth Stadium,Fremantle,Port Adelaide
+2024QF01,9/5/2024,Adelaide Oval,Port Adelaide,Geelong
+2024EF01,9/6/2024,MCG,Western Bulldogs,Hawthorn
+2024EF02,9/7/2024,Gabba,Brisbane,Carlton
+2024QF02,9/7/2024,SCG,Sydney,Greater Western Sydney
+2024SF01,9/13/2024,Adelaide Oval,Port Adelaide,Hawthorn
+2024SF02,9/14/2024,Sydney Showground,Greater Western Sydney,Brisbane
+2024PF01,9/20/2024,SCG,Sydney,Port Adelaide
+2024PF02,9/21/2024,MCG,Geelong,Brisbane
+2024GF01,9/28/2024,MCG,Sydney,Brisbane
+2025OR01,3/7/2025,SCG,Sydney,Hawthorn
+2025OR02,3/9/2025,Sydney Showground,Greater Western Sydney,Collingwood
+2025R0101,3/13/2025,MCG,Richmond,Carlton
+2025R0102,3/14/2025,MCG,Hawthorn,Essendon
+2025R0103,3/15/2025,Kardinia Park,Geelong,Fremantle
+2025R0104,3/15/2025,SCG,Sydney,Brisbane
+2025R0105,3/15/2025,MCG,Collingwood,Port Adelaide
+2025R0106,3/15/2025,Docklands,Western Bulldogs,North Melbourne
+2025R0107,3/16/2025,Adelaide Oval,Adelaide,St Kilda
+2025R0108,3/16/2025,MCG,Melbourne,Greater Western Sydney
+2025R0109,3/16/2025,Perth Stadium,West Coast,Gold Coast
+2025R0201,3/20/2025,MCG,Carlton,Hawthorn
+2025R0202,3/21/2025,MCG,Western Bulldogs,Collingwood
+2025R0203,3/22/2025,MCG,Essendon,Adelaide
+2025R0204,3/22/2025,Adelaide Oval,Port Adelaide,Richmond
+2025R0205,3/22/2025,Docklands,St Kilda,Geelong
+2025R0206,3/23/2025,Gabba,Brisbane,West Coast
+2025R0207,3/23/2025,Docklands,North Melbourne,Melbourne
+2025R0208,3/23/2025,Perth Stadium,Fremantle,Sydney
+2025R0301,3/27/2025,Docklands,Essendon,Port Adelaide
+2025R0302,3/28/2025,Docklands,Carlton,Western Bulldogs
+2025OR03,3/29/2025,Gabba,Brisbane,Geelong
+2025R0303,3/29/2025,MCG,Melbourne,Gold Coast
+2025R0304,3/29/2025,Docklands,St Kilda,Richmond
+2025R0305,3/29/2025,York Park,Hawthorn,Greater Western Sydney
+2025R0306,3/30/2025,Adelaide Oval,Adelaide,North Melbourne
+2025R0307,3/30/2025,Perth Stadium,West Coast,Fremantle
+2025R0401,4/3/2025,MCG,Collingwood,Carlton
+2025R0402,4/4/2025,Kardinia Park,Geelong,Melbourne
+2025R0403,4/5/2025,Carrara,Gold Coast,Adelaide
+2025R0404,4/5/2025,MCG,Richmond,Brisbane
+2025R0405,4/5/2025,Docklands,North Melbourne,Sydney
+2025R0406,4/6/2025,Sydney Showground,Greater Western Sydney,West Coast
+2025R0407,4/6/2025,Adelaide Oval,Port Adelaide,St Kilda
+2025R0408,4/6/2025,Perth Stadium,Fremantle,Western Bulldogs
+2025R0501,4/10/2025,Adelaide Oval,Adelaide,Geelong
+2025R0502,4/11/2025,Adelaide Oval,Collingwood,Sydney
+2025R0503,4/12/2025,Barossa Oval,North Melbourne,Gold Coast
+2025R0504,4/12/2025,Adelaide Oval,Carlton,West Coast
+2025R0505,4/12/2025,Norwood Oval,Western Bulldogs,Brisbane
+2025R0506,4/12/2025,Adelaide Oval,Melbourne,Essendon
+2025R0507,4/13/2025,Barossa Oval,Richmond,Fremantle
+2025R0508,4/13/2025,Norwood Oval,St Kilda,Greater Western Sydney
+2025R0509,4/13/2025,Adelaide Oval,Port Adelaide,Hawthorn
+2025R0601,4/17/2025,Gabba,Brisbane,Collingwood
+2025R0602,4/18/2025,Docklands,North Melbourne,Carlton
+2025R0603,4/18/2025,Perth Stadium,West Coast,Essendon
+2025R0604,4/19/2025,MCG,Melbourne,Fremantle
+2025R0605,4/19/2025,Adelaide Oval,Adelaide,Greater Western Sydney
+2025R0606,4/19/2025,Docklands,Richmond,Gold Coast
+2025R0607,4/20/2025,SCG,Sydney,Port Adelaide
+2025R0608,4/20/2025,Docklands,Western Bulldogs,St Kilda
+2025R0609,4/21/2025,MCG,Geelong,Hawthorn
+2025R0701,4/24/2025,MCG,Melbourne,Richmond
+2025R0702,4/25/2025,MCG,Collingwood,Essendon
+2025R0703,4/25/2025,Perth Stadium,Fremantle,Adelaide
+2025R0704,4/26/2025,Docklands,St Kilda,Brisbane
+2025R0705,4/26/2025,Adelaide Oval,Port Adelaide,North Melbourne
+2025R0706,4/26/2025,Manuka Oval,Greater Western Sydney,Western Bulldogs
+2025R0707,4/27/2025,Carrara,Gold Coast,Sydney
+2025R0708,4/27/2025,MCG,Carlton,Geelong
+2025R0709,4/27/2025,Docklands,Hawthorn,West Coast
+2025R0801,5/1/2025,Docklands,Essendon,North Melbourne
+2025R0802,5/2/2025,Docklands,St Kilda,Fremantle
+2025R0803,5/3/2025,Eureka Stadium,Western Bulldogs,Port Adelaide
+2025R0804,5/3/2025,Adelaide Oval,Adelaide,Carlton
+2025R0805,5/3/2025,Perth Stadium,West Coast,Melbourne
+2025R0806,5/3/2025,MCG,Collingwood,Geelong
+2025R0807,5/4/2025,SCG,Sydney,Greater Western Sydney
+2025R0808,5/4/2025,MCG,Hawthorn,Richmond
+2025R0809,5/4/2025,Gabba,Brisbane,Gold Coast
+2025R0901,5/8/2025,Perth Stadium,Fremantle,Collingwood
+2025R0902,5/9/2025,MCG,St Kilda,Carlton
+2025R0903,5/10/2025,MCG,Melbourne,Hawthorn
+2025R0904,5/10/2025,Docklands,Essendon,Sydney
+2025R0905,5/10/2025,Marrara Oval,Gold Coast,Western Bulldogs
+2025R0906,5/10/2025,Adelaide Oval,Port Adelaide,Adelaide
+2025R0907,5/11/2025,MCG,Richmond,West Coast
+2025R0908,5/11/2025,Kardinia Park,Geelong,Greater Western Sydney
+2025R0909,5/11/2025,Bellerive Oval,North Melbourne,Brisbane
+2025R1001,5/15/2025,Marrara Oval,Gold Coast,Hawthorn
+2025R1002,5/16/2025,SCG,Sydney,Carlton
+2025R1003,5/17/2025,MCG,Collingwood,Adelaide
+2025R1004,5/17/2025,Adelaide Oval,Port Adelaide,Geelong
+2025R1005,5/17/2025,Sydney Showground,Greater Western Sydney,Fremantle
+2025R1006,5/17/2025,Docklands,Western Bulldogs,Essendon
+2025R1007,5/18/2025,MCG,Richmond,North Melbourne
+2025R1008,5/18/2025,Gabba,Brisbane,Melbourne
+2025R1009,5/18/2025,Perth Stadium,West Coast,St Kilda
+2025R1101,5/22/2025,Kardinia Park,Geelong,Western Bulldogs
+2025R1102,5/23/2025,MCG,Essendon,Richmond
+2025R1103,5/24/2025,Docklands,Carlton,Greater Western Sydney
+2025R1104,5/24/2025,MCG,Hawthorn,Brisbane
+2025R1105,5/24/2025,Docklands,North Melbourne,Collingwood
+2025R1106,5/24/2025,Perth Stadium,Fremantle,Port Adelaide
+2025R1107,5/25/2025,Adelaide Oval,Adelaide,West Coast
+2025R1108,5/25/2025,MCG,Melbourne,Sydney
+2025R1109,5/25/2025,Docklands,St Kilda,Gold Coast
+2025R1201,5/29/2025,Gabba,Brisbane,Essendon
+2025R1202,5/30/2025,MCG,Collingwood,Hawthorn
+2025R1203,5/31/2025,Carrara,Gold Coast,Fremantle
+2025R1204,5/31/2025,Sydney Showground,Greater Western Sydney,Richmond
+2025R1205,5/31/2025,SCG,Sydney,Adelaide
+2025R1206,6/1/2025,Traeger Park,Melbourne,St Kilda
+2025R1207,6/1/2025,Perth Stadium,West Coast,Geelong
+2025R1301,6/5/2025,Docklands,Western Bulldogs,Hawthorn
+2025R1302,6/6/2025,Adelaide Oval,Adelaide,Brisbane
+2025R1303,6/7/2025,MCG,Richmond,Sydney
+2025R1304,6/7/2025,Kardinia Park,Geelong,Gold Coast
+2025R1305,6/7/2025,Manuka Oval,Greater Western Sydney,Port Adelaide
+2025R1306,6/8/2025,Hands Oval,North Melbourne,West Coast
+2025R1307,6/8/2025,MCG,Carlton,Essendon
+2025R1308,6/9/2025,MCG,Melbourne,Collingwood
+2025R1401,6/12/2025,Docklands,St Kilda,Western Bulldogs
+2025R1402,6/13/2025,York Park,Hawthorn,Adelaide
+2025R1403,6/14/2025,Gabba,Brisbane,Greater Western Sydney
+2025R1404,6/14/2025,MCG,Essendon,Geelong
+2025R1405,6/14/2025,Perth Stadium,North Melbourne,Fremantle
+2025R1406,6/15/2025,Adelaide Oval,Port Adelaide,Melbourne
+2025R1407,6/15/2025,Perth Stadium,West Coast,Carlton
+2025R1501,6/19/2025,Perth Stadium,Fremantle,Essendon
+2025R1502,6/20/2025,Kardinia Park,Geelong,Brisbane
+2025R1503,6/21/2025,MCG,Carlton,North Melbourne
+2025R1504,6/21/2025,Adelaide Oval,Port Adelaide,Sydney
+2025R1505,6/21/2025,Docklands,Collingwood,St Kilda
+2025R1506,6/22/2025,Sydney Showground,Greater Western Sydney,Gold Coast
+2025R1507,6/22/2025,Docklands,Western Bulldogs,Richmond
+2025R1601,6/26/2025,Adelaide Oval,Port Adelaide,Carlton
+2025R1602,6/27/2025,SCG,Sydney,Western Bulldogs
+2025R1603,6/28/2025,Carrara,Gold Coast,Melbourne
+2025R1604,6/28/2025,York Park,Hawthorn,North Melbourne
+2025R1605,6/28/2025,Docklands,Collingwood,West Coast
+2025R1606,6/29/2025,MCG,Richmond,Adelaide
+2025R1607,6/29/2025,Perth Stadium,Fremantle,St Kilda
+2025R1701,7/3/2025,Docklands,North Melbourne,Western Bulldogs
+2025R1702,7/4/2025,MCG,Carlton,Collingwood
+2025R1703,7/4/2025,Perth Stadium,West Coast,Greater Western Sydney
+2025R1704,7/5/2025,Docklands,Essendon,Gold Coast
+2025R1705,7/5/2025,Kardinia Park,Geelong,Richmond
+2025R1706,7/5/2025,Gabba,Brisbane,Port Adelaide
+2025R1707,7/5/2025,Docklands,St Kilda,Hawthorn
+2025R1708,7/6/2025,SCG,Sydney,Fremantle
+2025R1709,7/6/2025,Adelaide Oval,Adelaide,Melbourne
+2025R1801,7/10/2025,Docklands,Carlton,Brisbane
+2025R1802,7/11/2025,Carrara,Gold Coast,Collingwood
+2025R1803,7/12/2025,Docklands,Western Bulldogs,Adelaide
+2025R1804,7/12/2025,Sydney Showground,Greater Western Sydney,Geelong
+2025R1805,7/12/2025,MCG,Richmond,Essendon
+2025R1806,7/12/2025,Perth Stadium,Fremantle,Hawthorn
+2025R1807,7/13/2025,MCG,Melbourne,North Melbourne
+2025R1808,7/13/2025,Docklands,St Kilda,Sydney
+2025R1809,7/13/2025,Adelaide Oval,Port Adelaide,West Coast
+2025R1901,7/17/2025,Docklands,Essendon,Greater Western Sydney
+2025R1902,7/18/2025,Gabba,Brisbane,Western Bulldogs
+2025R1903,7/19/2025,York Park,Hawthorn,Port Adelaide
+2025R1904,7/19/2025,SCG,Sydney,North Melbourne
+2025R1905,7/19/2025,MCG,Carlton,Melbourne
+2025R1906,7/19/2025,Perth Stadium,West Coast,Richmond
+2025R1907,7/20/2025,Kardinia Park,Geelong,St Kilda
+2025R1908,7/20/2025,MCG,Collingwood,Fremantle
+2025R1909,7/20/2025,Adelaide Oval,Adelaide,Gold Coast
+2025R2001,7/24/2025,MCG,Hawthorn,Carlton
+2025R2002,7/25/2025,Docklands,Essendon,Western Bulldogs
+2025R2003,7/25/2025,Sydney Showground,Greater Western Sydney,Sydney
+2025R2004,7/26/2025,Carrara,Gold Coast,Brisbane
+2025R2005,7/26/2025,Perth Stadium,Fremantle,West Coast
+2025R2006,7/26/2025,Docklands,North Melbourne,Geelong
+2025R2007,7/26/2025,Adelaide Oval,Adelaide,Port Adelaide
+2025R2008,7/27/2025,MCG,Richmond,Collingwood
+2025R2009,7/27/2025,Docklands,St Kilda,Melbourne
+2025R2101,7/31/2025,Docklands,Western Bulldogs,Greater Western Sydney
+2025R2102,8/1/2025,Adelaide Oval,Adelaide,Hawthorn
+2025R2103,8/2/2025,Docklands,Melbourne,West Coast
+2025R2104,8/2/2025,Carrara,Gold Coast,Richmond
+2025R2105,8/2/2025,SCG,Sydney,Essendon
+2025R2106,8/2/2025,MCG,Collingwood,Brisbane
+2025R2107,8/3/2025,Docklands,St Kilda,North Melbourne
+2025R2108,8/3/2025,Kardinia Park,Geelong,Port Adelaide
+2025R2109,8/3/2025,Perth Stadium,Fremantle,Carlton
+2025R2201,8/7/2025,MCG,Hawthorn,Collingwood
+2025R2202,8/8/2025,Kardinia Park,Geelong,Essendon
+2025R2203,8/9/2025,MCG,Richmond,St Kilda
+2025R2204,8/9/2025,Gabba,Brisbane,Sydney
+2025R2205,8/9/2025,Docklands,Carlton,Gold Coast
+2025R2206,8/9/2025,Adelaide Oval,Port Adelaide,Fremantle
+2025R2207,8/10/2025,Manuka Oval,Greater Western Sydney,North Melbourne
+2025R2208,8/10/2025,MCG,Melbourne,Western Bulldogs
+2025R2209,8/10/2025,Perth Stadium,West Coast,Adelaide
+2025R2301,8/15/2025,Docklands,Essendon,St Kilda
+2025R2302,8/15/2025,Perth Stadium,Fremantle,Brisbane
+2025R2303,8/16/2025,Carrara,Gold Coast,Greater Western Sydney
+2025R2304,8/16/2025,Docklands,Carlton,Port Adelaide
+2025R2305,8/16/2025,MCG,Hawthorn,Melbourne
+2025R2306,8/16/2025,Adelaide Oval,Adelaide,Collingwood
+2025R2307,8/17/2025,Bellerive Oval,North Melbourne,Richmond
+2025R2308,8/17/2025,SCG,Sydney,Geelong
+2025R2309,8/17/2025,Docklands,Western Bulldogs,West Coast
+2025R2401,8/21/2025,MCG,Essendon,Carlton
+2025R2402,8/22/2025,MCG,Collingwood,Melbourne
+2025R2403,8/22/2025,Adelaide Oval,Port Adelaide,Gold Coast
+2025R2404,8/23/2025,Docklands,North Melbourne,Adelaide
+2025R2405,8/23/2025,MCG,Richmond,Geelong
+2025R2406,8/23/2025,Perth Stadium,West Coast,Sydney
+2025R2407,8/24/2025,Sydney Showground,Greater Western Sydney,St Kilda
+2025R2408,8/24/2025,Docklands,Western Bulldogs,Fremantle
+2025R2409,8/24/2025,Gabba,Brisbane,Hawthorn
+2025OR04,8/27/2025,Carrara,Gold Coast,Essendon
+2025QF01,9/4/2025,Adelaide Oval,Adelaide,Collingwood
+2025QF02,9/5/2025,MCG,Geelong,Brisbane
+2025EF01,9/6/2025,Sydney Showground,Greater Western Sydney,Hawthorn
+2025EF02,9/6/2025,Perth Stadium,Fremantle,Gold Coast
+2025SF01,9/12/2025,Adelaide Oval,Adelaide,Hawthorn
+2025SF02,9/13/2025,Gabba,Brisbane,Gold Coast
+2025PF01,9/19/2025,MCG,Geelong,Hawthorn
+2025PF02,9/20/2025,MCG,Collingwood,Brisbane
+2025GF01,9/27/2025,MCG,Geelong,Brisbane
